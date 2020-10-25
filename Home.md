@@ -1,1 +1,1 @@
-Welcome to the CheezyCraftWiki wiki!
+Welcome to the Project Amethyst Wiki!
