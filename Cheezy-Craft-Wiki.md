@@ -11,4 +11,5 @@ Tags in the wiki are currently marked as follows:
 * [TOOL] - Tool (Axe, Pickaxe, Shovel, Hoe, Shears)
 * [ARMR] - Armor (Helmet, Chestplate, Leggings, Boots, Elytra)
 * [MISC] - Other items that do not fit into these categories
-* [SKIL] - Skills
+* [SKIL] - Skills and their abilities
+* [ROLE] - Roles and their associated permissions
