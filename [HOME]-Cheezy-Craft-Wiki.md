@@ -6,7 +6,7 @@ Happy Crafting!
 
 Tags in the wiki are currently marked as follows:
 
-_* [HOME] - Brings up this homepage_
+* [HOME] - Brings up this homepage_
 * [ENCH] - Enchantment (Enchanted Books)
 * [WEPN] - Weapon (Sword, Bow, Crossbow, Shield, Axe, Pickaxe, Shovel, Hoe, Trident, Shield)
 * [TOOL] - Tool (Axe, Pickaxe, Shovel, Hoe, Shears)
