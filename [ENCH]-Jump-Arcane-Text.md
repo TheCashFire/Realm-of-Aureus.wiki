@@ -1,0 +1,6 @@
+![](---IMG---)
+***
+The Jump enchantment is a Tier 1 enchantment. It has a maximum level of 3. It has a 100% chance to activate when an item is worn, and the formula for effect duration is (%level% * 5.0). The effect level is (%level%). This enchantment may be added to boots only.
+***
+This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
+
