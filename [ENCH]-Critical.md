@@ -1,4 +1,4 @@
-![](---IMG---)
+![](https://i.imgur.com/zYtFZWF.png)
 ***
 The Critical enchantment is a Tier 3 enchantment. It has a maximum level of 3. It has a (33.3 * %level%)% chance to activate when a critical strike with a melee weapon is rolled. This enchantment may be added to melee weapons only. 
 
