@@ -1,1 +1,1 @@
-**IP**: cheezycraft.net
+**Server IP**: cheezycraft.net
