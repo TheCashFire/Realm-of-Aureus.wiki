@@ -10,9 +10,9 @@ The Wise enchantment is a Tier 1 enchantment. It has a maximum level of 5. It ha
 
 This enchantment may be added to all melee weapons.
 
-***This enchantment only applies to creatures that drop experience orb entities, not experience bottles. This includes;
-* Endermen
-* Guardians
+This enchantment only applies to creatures that drop experience orb entities, not experience bottles. This includes the following creatures;
+* Enderman
+* Guardian
 * Blaze
 * Ender Dragon
 * Elder Guardian
