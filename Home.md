@@ -7,10 +7,10 @@ Happy Crafting!
 Tags in the wiki are currently marked as follows:
 
 * [!] - General Knowledge about a specific area
-* [ENCH] - Enchantment (Enchanted Books)
-* [WEPN] - Weapon (Sword, Bow, Crossbow, Shield, Axe, Pickaxe, Shovel, Hoe, Trident, Shield)
-* [TOOL] - Tool (Axe, Pickaxe, Shovel, Hoe, Shears)
-* [ARMR] - Armor (Helmet, Chestplate, Leggings, Boots, Elytra)
+* [ENCH] - Enchantments (Enchanted Books)
+* [WEPN] - Weapons (Sword, Bow, Crossbow, Shield, Axe, Pickaxe, Shovel, Hoe, Trident, Shield)
+* [TOOL] - Tools (Axe, Pickaxe, Shovel, Hoe, Shears)
+* [ARMR] - Armors (Helmet, Chestplate, Leggings, Boots, Elytra)
 * [MISC] - Other items that do not fit into these categories
 * [SKIL] - Skills and their abilities
 * [ROLE] - Roles and their associated permissions
