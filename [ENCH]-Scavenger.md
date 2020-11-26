@@ -5,6 +5,7 @@ The Scavenger enchantment is a Tier 4 enchantment. It has a maximum level of 5. 
 The list of creatures and their scavenger drops is seen below;
 * Blaze (_Brick_ (item))
 * Creeper (_TNT_)
+* Elder Guardian (_Trident_)
 * Hoglin (_Gold Ingot_)
 * Piglin (_Golden Sword_)
 * Piglin Brute (_Golden Axe_)
