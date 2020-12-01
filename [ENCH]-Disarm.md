@@ -5,3 +5,4 @@ The Disarm enchantment is a Tier 3 enchantment. It has a maximum level of 5. It 
 This enchantment is powerful against highly-armored opponents, as a successful roll will likely remove a piece of their armor, allowing for an easier fight.
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
+* Drowned - (1/150) (0.667% / kill)
