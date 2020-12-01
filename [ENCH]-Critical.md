@@ -7,3 +7,4 @@ The Critical enchantment is a Tier 3 enchantment. It has a maximum level of 3. I
 * At level 3, critical strikes will do 1.2x damage.
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
+* Vex - (1/20) (5% / kill)
