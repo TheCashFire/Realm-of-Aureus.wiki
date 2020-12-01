@@ -10,3 +10,4 @@ The ores that apply to this enchantment are;
 * Emerald Ore
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
+* Lapis Lazuli Ore - (1/50) (2% / ore)
