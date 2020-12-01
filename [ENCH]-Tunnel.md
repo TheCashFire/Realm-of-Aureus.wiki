@@ -7,3 +7,4 @@ The Tunnel enchantment is a Tier 3 enchantment. It has a maximum level of 3. It 
 * At level 3, a 3x3 tunnel will be dug, in a square. 9 blocks will be broken per swing.
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
+* Silverfish - (1/125) (0.8% / kill)
