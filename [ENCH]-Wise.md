@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/fwGvgeF.png)
 ***
-The Wise enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a 100% chance to activate per kill. When an entity*** is killed by a weapon with this enchantment, it will drop an increased amount of experience based on the enchantment level. The level is as follows;
+The Wise enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a 100% chance to activate per kill. When an entity (see list below) is killed by a weapon with this enchantment, it will drop an increased amount of experience based on the enchantment level. The level is as follows;
 
 * At level 1, experience is multiplied by 1.1x.
 * At level 2, experience is multiplied by 1.2x.
