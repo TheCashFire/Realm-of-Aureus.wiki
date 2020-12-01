@@ -18,3 +18,4 @@ There is a list of creatures you _cannot_ obtain eggs from. They are;
 * Wither Skeleton
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
+* Evoker - (1/10) (10% / kill)
