@@ -20,3 +20,4 @@ This enchantment only applies to creatures that drop experience orb entities, no
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
+* Salmon - (1/50) (2% / kill)
