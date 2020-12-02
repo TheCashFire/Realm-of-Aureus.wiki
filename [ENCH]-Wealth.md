@@ -20,3 +20,4 @@ The list of items and their associated drops are seen below;
 * Pumpkin (_Pumpkin_)
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
+* Fishing (with a rod) - (1/400) (0.25% / successful catch)
