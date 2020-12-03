@@ -7,7 +7,7 @@ Happy Crafting!
 Tags in the wiki are currently marked as follows:
 
 * [!] - General Knowledge about a specific area
-* [ENCH] - Enchantments (Enchanted Books)
+* _[ENCH] - Enchantments (Enchanted Books)_
 * [INGR] - Ingredient or Material
 * [WEPN] - Weapons (Sword, Bow, Crossbow, Shield, Axe, Pickaxe, Shovel, Hoe, Trident, Shield)
 * [TOOL] - Tools (Axe, Pickaxe, Shovel, Hoe, Shears)
