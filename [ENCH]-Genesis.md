@@ -6,6 +6,7 @@ Spawn eggs are able to be used on spawners to create a spawner of that type of m
 
 There is a list of creatures you _cannot_ obtain eggs from. They are;
 * Blaze
+* Creeper
 * Enderman
 * Ender Dragon
 * Elder Guardian
