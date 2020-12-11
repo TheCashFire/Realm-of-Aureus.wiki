@@ -7,6 +7,7 @@ Happy Crafting!
 Tags in the wiki are currently marked as follows:
 
 * [!] - General Knowledge about a specific area
+* [B] - Indicates an item that can only be obtained through a contest or as a prize
 * _[ENCH] - Enchantments (Enchanted Books)_
 * [INGR] - Ingredient or Material
 * [WEPN] - Weapons (Sword, Bow, Crossbow, Shield, Axe, Pickaxe, Shovel, Hoe, Trident, Shield)
