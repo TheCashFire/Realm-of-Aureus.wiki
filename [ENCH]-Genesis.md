@@ -1,6 +1,8 @@
 ![](https://i.imgur.com/WKWB1mB.png)
 ***
-The Genesis enchantment is a Tier 4 enchantment. It has a maximum level of 5. It has a (0.4 * %level%)% chance to activate when killing an entity. When successfully rolled, the creature will drop a spawn egg of that creatures type. This enchantment may be added to swords and axes.
+The Genesis enchantment is a Tier 4 enchantment. It has a maximum level of 5. It has a (0.4 * %level%)% chance to activate when killing an entity. When successfully rolled, the creature will drop a spawn egg of that creatures type. This enchantment may be added to swords and axes. 
+
+Eggs cannot be obtained from creatures that spawn from spawner blocks.
 
 Spawn eggs are able to be used on spawners to create a spawner of that type of mob.
 
