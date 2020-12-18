@@ -1,13 +1,13 @@
 Welcome to the Project Amethyst Wiki!
 
-Information on any custom item or enchantment can be found here, by searching for its name in the search box on the right. If you come across any errors or believe something is missing, please let TheCashFire (ign: Divine_Mine) know.
+Information on any custom item, enchantment, or other special process can be found here, by searching for its name in the search box on the right. If you come across any errors or believe something is missing, please let TheCashFire (ign: Divine_Mine) know.
 
 Happy Crafting!
 
 Tags in the wiki are currently marked as follows:
 
 **Preceding Tags**
-* _[ENCH] - Enchantments (Enchanted Books)_
+* [ENCH] - Enchantments (Enchanted Books)
 * [INGR] - Ingredient or Material
 * [WEPN] - Weapons (Sword, Bow, Crossbow, Shield, Axe, Pickaxe, Shovel, Hoe, Trident, Shield)
 * [TOOL] - Tools (Axe, Pickaxe, Shovel, Hoe, Shears)
@@ -20,6 +20,3 @@ Tags in the wiki are currently marked as follows:
 **Trailing Tags**
 * [!] - General Knowledge about a specific area
 * [B] - Indicates an item that can only be obtained through a contest or as a prize
-
-* [SKIL] - Skills and their abilities
-* [ROLE] - Roles and their associated permissions
