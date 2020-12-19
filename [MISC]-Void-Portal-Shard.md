@@ -9,4 +9,4 @@ The correct way to build an end portal is as follows;
 You _must_ stand in the center of the portal and build the frame around yourself; Visually, there is no difference in the frame texture; The game, on the other hand, recognizes a front and a back to the portal frame so this is the way it must be done to successfully create an end portal. Once the frames are in place, the order in which they are filled with Eyes of Ender does not matter.
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
-* Fishing (with a rod) - (1/400) (0.25%/successful catch)
+* Fishing (with a rod) - (1/400) (0.25% / successful catch)
