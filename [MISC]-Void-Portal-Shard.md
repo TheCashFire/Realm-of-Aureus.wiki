@@ -1,4 +1,4 @@
-![](https://i.imgur.com/UVpjXCA.png)
+![](https://i.imgur.com/LzwxIW6.png)
 ***
 A Void Portal Shard is an end portal frame block used in the creation of new end portals. In order to make a personal end portal, you need 12 frame pieces and must assemble them in the proper order. These frames are unbreakable except by a [Quintessence](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Quintessence), and great caution should be taken when building your own portal.
 ***
