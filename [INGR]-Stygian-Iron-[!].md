@@ -31,3 +31,4 @@ Raw Stygian Iron Slag can be crafted using any of the following items below as t
 * Zephyr's Zipper
 
 It can also be crafted by smelting a Stygian Dragon Egg in a blast furnace, producing 1 Raw Stygian Iron Slag.
+![](https://i.imgur.com/heJQdcA.png)
