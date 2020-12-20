@@ -1,0 +1,29 @@
+![](https://i.imgur.com/lvKxSoR.png)
+
+![](https://i.imgur.com/b6IBrQO.png)
+
+![](https://i.imgur.com/tRZpxPO.png)
+***
+Earthen Emerald is the Tier 3 material. To create a Earthen Emerald, you must either smelt down an [Earthen Dragon Egg](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Dragon-Egg) or craft it using a full durability, unmodified red essence item and some regular emeralds. Only a blast furnace will allow you to heat this gem hot enough to cut it. The method and crafting recipe for doing this can be seen below;
+
+![](https://i.imgur.com/bU430Nf.png)
+
+***
+Uncut Earthen Emerald can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
+* A Fool's Errand
+* Bloodthirster
+* Crystalline Greaves
+* Death's Bardiche
+* Deev's Penetrator
+* Dherek's Greataxe
+* Heartpiercer
+* Khalisti's Rapier
+* Mortal Reminder
+* Wings of Icarus
+* Pickaxe of the Divine
+* Soulfire Boots
+* Backbiter
+
+It can also be crafted by smelting an Earthen Dragon Egg in a blast furnace, producing 1 Uncut Earthen Emerald.
+
+![](https://i.imgur.com/DtxYFL8.png)
