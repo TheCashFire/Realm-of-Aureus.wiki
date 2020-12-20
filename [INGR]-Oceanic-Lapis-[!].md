@@ -20,7 +20,7 @@ Uncut Oceanic Lapis can be crafted using any of the following items below as the
 * Block of Limitless Gravel
 * Block of Limitless Soul Sand
 * Meisner's Dust
-* Golden slice
+* Golden Slice
 * Tear of Manamune
 * Looch Cream
 * Lucky Rabbit's Foot
