@@ -1,0 +1,29 @@
+![](https://i.imgur.com/iEXaqrn.png)
+
+![](https://i.imgur.com/hIEzkbD.png)
+
+![](https://i.imgur.com/P9G7yXW.png)
+***
+Astral Diamond is the Tier 4 material. To create an Astral Diamond, you must either smelt down an [Astral Dragon Egg](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Dragon-Egg) or craft it using a full durability, unmodified gold essence item and some regular emeralds. Only a blast furnace will allow you to heat this gem hot enough to cut it. The method and crafting recipe for doing this can be seen below;
+
+![](https://i.imgur.com/vF6Zl6D.png)
+
+***
+Uncut Astral Diamond can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
+* Ancient Greatplate
+* Brose's Paxel
+* Chrysalis
+* Helm of Neezniot
+* Living Net
+* Wing of the Dragon
+* Aspect of the Bastion
+* Malachai's Pickaxe
+* Tassets of the Solari
+* Trident of Oceanus
+* Twisted Bow
+* Trinity's Crossbow
+* Eldritch Crossbow
+
+It can also be crafted by smelting an Earthen Dragon Egg in a blast furnace, producing 1 Uncut Earthen Emerald.
+
+![](https://i.imgur.com/1jyoLrY.png)
