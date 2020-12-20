@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/SOKVcTf.png)
 ***
-A Bascinet of Neezniot is the upgraded version of the Helm of Neezniot. It retains all of the previous enchantments and is given some added benefits, including heightened durability from the netherite. Below, you can compare the two
+A Bascinet of Neezniot is the upgraded version of the Helm of Neezniot. It retains all of the previous enchantments and is given some added benefits, including heightened durability from the netherite. Below, you can compare the two;
 
 ![](https://i.imgur.com/n68ksJJ.png)
 
