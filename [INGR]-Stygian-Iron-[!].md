@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/XkGluR1.png)
 ***
-Stygian Iron is the Tier 1 material. To create a Stygian Iron Ingot, you must either smelt down a [Stygian Dragon Egg](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Stygian-Dragon-Egg) or craft it using a full-durability, unmodified green essence item and some regular iron ingots. The method and crafting recipe for doing this can be seen below;
+Stygian Iron is the Tier 1 material. To create a Stygian Iron Ingot, you must either smelt down a [Stygian Dragon Egg](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Stygian-Dragon-Egg) or craft it using a full durability, unmodified green essence item and some regular iron ingots. The method and crafting recipe for doing this can be seen below;
 
 ![](https://i.imgur.com/WnZoOO3.png)
 
