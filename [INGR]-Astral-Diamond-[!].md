@@ -24,6 +24,6 @@ Uncut Astral Diamond can be crafted using any of the following items below as th
 * Trinity's Crossbow
 * Eldritch Crossbow
 
-It can also be crafted by smelting an Earthen Dragon Egg in a blast furnace, producing 1 Uncut Astral Diamond.
+It can also be crafted by smelting an Astral Dragon Egg in a blast furnace, producing 1 Uncut Astral Diamond.
 
 ![](https://i.imgur.com/1jyoLrY.png)
