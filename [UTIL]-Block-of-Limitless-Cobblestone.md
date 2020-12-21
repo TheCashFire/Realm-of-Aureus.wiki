@@ -4,4 +4,4 @@ A Block of Limitless Cobblestone is a magical item that grants the redeemer the 
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Sand - (1/2000) (0.05% / block break)
+* Cobblestone - (1/2000) (0.05% / block break)
