@@ -9,4 +9,4 @@ To craft a Trinket of Life, use the crafting placement below. The required ingre
 * 1 [Earthen Emerald](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Meisner's-Dust)
 * 1 [Earthen Binding Stone](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Binding-Stone-%5B!%5D)
 
-![](https://i.imgur.com/DvOjWGJ.png)
+![](https://i.imgur.com/p1zTGlR.png)
