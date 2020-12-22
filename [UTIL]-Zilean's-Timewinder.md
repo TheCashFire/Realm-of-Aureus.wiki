@@ -1,0 +1,10 @@
+![](https://i.imgur.com/L3eGwfy.png)
+***
+Zilean's Timewinder is a utility item that will periodically grant you experience points when used. It has a 3 minute cooldown, and grants 75 xp per use.
+
+To craft a Zilean's Timewinder, use the crafting placement below. The required ingredients are;
+* 2 [Imperial Gold Ingots](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D)
+* 1 [Earthen Emerald](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D)
+* 1 Clock
+
+![](https://i.imgur.com/8Jww9uh.png)
