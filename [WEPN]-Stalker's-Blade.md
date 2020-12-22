@@ -5,4 +5,4 @@ A Stalker's Blade is a Tier 2 iron sword. It can be used to craft [Raw Imperial 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* salmon - (1/250) (4% / kill)
+* Salmon - (1/250) (4% / kill)
