@@ -4,6 +4,9 @@ Information on any custom item, enchantment, or other special process can be fou
 
 Happy Crafting!
 
+Store - store.cheezycraft.net
+Server IP - cheezycraft.net
+
 Tags in the wiki are currently marked as follows:
 
 **Preceding Tags**
