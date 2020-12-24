@@ -6,6 +6,7 @@ Happy Crafting!
 
 ***
 Store - store.cheezycraft.net
+
 Server IP - cheezycraft.net
 ***
 
