@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/oHojrda.png)
 ***
-The Amethyst Title Token is a reward for being active within the first month of server launch, which was December 25th, 2020.
+The Amethyst Title Token is a reward for being active within the first month of server launch. It will unlock the Amethyst special title.
 
 ***
-This item can only be obtained by having a token given directly to you from an admin.
+This item can only be obtained by logging into the server between December 25th, 2020 and January 25th, 2021.
