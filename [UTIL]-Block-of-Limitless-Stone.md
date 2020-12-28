@@ -4,4 +4,4 @@ A Block of Limitless Stone is a magical item that grants the redeemer the abilit
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Stone - (1/2000) (0.05% / block break)
+* Stone - (1/4000) (0.025% / block break)
