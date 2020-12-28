@@ -1,4 +1,4 @@
-![](https://i.imgur.com/gTC1dDB.png)
+![](https://i.imgur.com/GEidMq2.png)
 ***
 Tavia's Fishing Rod is a Tier 2 fishing rod. It can be used to craft [Raw Imperial Gold](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D).
 
