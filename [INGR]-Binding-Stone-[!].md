@@ -24,4 +24,4 @@ This recipe, using an Earthen Binding Stone, an Astral Diamond, and a Nether Sta
 The Stygian Binding Stone base ingredient can be obtained from the following sources with the corresponding drop rate;
 * Piglin - (1/1000) (0.1% / kill)
 * Guardian - (1/1000) (0.1% / kill)
-* Enderman - (1/1000) (0.1% / kill)
+* Enderman - (1/2000) (0.05% / kill)
