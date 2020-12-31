@@ -3,7 +3,7 @@
 The Exhaust enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a 25% chance to activate per hit, and the formula for effect duration is (%level% * 2). The effect level is 2. When successfully rolled, the enemy hit will have the effect hunger applied to them for the duration. Should this reduce hunger to 0, the affected player will begin taking hunger damage. This enchantment may be added to all melee weapons.
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Exhaust - (1/50) (2% / kill)
+* Pufferfish - (1/50) (2% / kill)
 
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling a book with a special enchantment is 20%, meaning 1 in 5 books found will have a special enchantment.
 After successfully rolling the 20% chance for a special enchantment, the probability of getting a specific tier book is outlined below;
