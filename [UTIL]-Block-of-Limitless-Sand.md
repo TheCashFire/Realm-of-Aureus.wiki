@@ -4,4 +4,4 @@ A Block of Limitless Sand is a magical item that grants the redeemer the ability
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Sand - (1/2000) (0.05% / block break)
+* Sand - (1/2000) (0.05% / block break) (only applies to naturally generated material, not placed by a player)
