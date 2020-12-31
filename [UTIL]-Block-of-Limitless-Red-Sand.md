@@ -4,4 +4,4 @@ A Block of Limitless Red Sand is a magical item that grants the redeemer the abi
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Red Sand - (1/2000) (0.05% / block break)
+* Red Sand - (1/2000) (0.05% / block break) (only applies to naturally generated material, not placed by a player)
