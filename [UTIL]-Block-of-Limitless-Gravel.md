@@ -4,4 +4,4 @@ A Block of Limitless Gravel is a magical item that grants the redeemer the abili
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Gravel - (1/2000) (0.05% / block break)
+* Gravel - (1/2000) (0.05% / block break) (only applies to naturally generated material, not placed by a player)
