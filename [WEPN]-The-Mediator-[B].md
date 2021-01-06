@@ -1,4 +1,4 @@
-![](https://i.imgur.com/IgZgx8a.png)
+![](https://i.imgur.com/ROIRjpE.png)
 ***
 The Mediator is an extremely rare, contest-won shield. It is unbreakable, grants a 20% stackable boost to maximum health, and grants you a high degree of knockback resistance; These boosts only apply when the shield is in the off-hand slot. Considering its rarity, seeing this shield outside of a museum would be rare.
 ***
