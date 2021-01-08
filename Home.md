@@ -22,6 +22,8 @@ Tags in the wiki are currently marked as follows:
 * [UTIL] - Utility items, QOL items
 * [TOKN] - Title tokens
 * [MISC] - Other items that do not fit into these categories
+* [KEYS] - Crate Keys
+* [CRTE] - Crates
 
 **Trailing Tags**
 * [!] - General Knowledge about a specific area
