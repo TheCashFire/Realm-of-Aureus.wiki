@@ -5,7 +5,7 @@ The Crystal Key is a craftable key that opens the Crystal Crate. Each key will o
 ***
 This key cannot be crafted by any conventional means. The only way to obtain this key is listed below;
 
-* Common Crate (2% chance)
-* Uncommon Crate (3% chance)
-* Rare Crate (5% chance)
-* Legendary Crate (10% chance)
+* Common Crate - (2% / crate)
+* Uncommon Crate - (3% / crate)
+* Rare Crate - (5% / crate)
+* Legendary Crate - (10% / crate)
