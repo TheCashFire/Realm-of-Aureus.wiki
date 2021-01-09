@@ -6,8 +6,8 @@ Zilean's Timewinder is a utility item that will periodically grant you experienc
 
 To craft a Zilean's Timewinder, use the crafting placement below. The required ingredients are;
 
+![](https://i.imgur.com/8Jww9uh.png)
+
 * 2 [Imperial Gold Ingots](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D)
 * 1 [Earthen Emerald](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D)
 * 1 Clock
-
-![](https://i.imgur.com/8Jww9uh.png)
