@@ -25,4 +25,4 @@ By combining one of these items with a Pure Netherite Ingot in a smithing table,
 ![](https://i.imgur.com/o3lC9jp.png)
 
 ***
-This ingredient is currently unobtainable by conventional means. The only way to obtain this enchantment is to be awarded it as a contest prize, or given to you personally by an admin.
+This item can be obtained from an [Artifact Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Artifact-Crate).
