@@ -4,4 +4,4 @@ The Scroll of Teleportation is a consumable scroll that will teach the user how 
 
 ***
 
-The item can be obtained from an [Rare Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Rare-Crate).
+The item can be obtained from a [Rare Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Rare-Crate).
