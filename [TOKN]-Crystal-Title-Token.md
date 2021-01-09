@@ -1,4 +1,4 @@
-![](https://i.imgur.com/oHojrda.png)
+![](https://i.imgur.com/zgBOpEQ.png)
 ***
 The Crystal Title Token is a rare reward from the Crystal Crate. It will unlock the Crystal special title. This title was the first in the game to utilize RGB colors in its name.
 
