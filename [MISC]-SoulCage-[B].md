@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/nHEinpR.png)
 ***
-The SoulCage is a extremely rare, contest-won spawner block. When placed, it acts as a regular spawner and will break if broken. When placed, it will default to a pig spawner which can then be changed with spawn eggs as normal.
+The SoulCage is an extremely rare spawner block. When placed, it acts as a regular spawner and will break if broken. When placed, it will default to a pig spawner which can then be changed with spawn eggs as normal.
 ***
-This item is currently unobtainable by conventional means. The only way to obtain this item is to be awarded it as a contest prize, or given to you personally by an admin.
+This item can be obtained from an [Artifact Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Artifact-Crate).
