@@ -2,15 +2,16 @@
 ***
 The Rare Crate is a crate that can be opened with a Rare Key. Each crate consumes one key. The list of items this crate drops can be seen below;
 
-* Crystal Key
-* Legendary Key
-* Scroll of Remembrance
-* The Second Skin
-* Unbreakable Trident
-* Unbreakable Crossbow
-* Unbreakable Fishing Rod
-* Unbreakable Shield
-* Unbreakable Bow
+* [Crystal Key](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BKEYS%5D-Crystal-Key) (5% / roll)
+* [Legendary Key](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BKEYS%5D-Legendary-Key) (7% / roll)
+* Scroll of Remembrance (5% / roll)
+* The Second Skin (13% / roll)
+* Tessa's Voidripper (5% / roll)
+* Unbreakable Trident (13% / roll)
+* Unbreakable Crossbow (13% / roll)
+* Unbreakable Fishing Rod (13% / roll)
+* Unbreakable Shield (13% / roll)
+* Unbreakable Bow (13% / roll)
 
 ***
 This crate can be obtained from the following sources;
