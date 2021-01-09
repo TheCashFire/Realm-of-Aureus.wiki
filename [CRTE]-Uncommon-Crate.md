@@ -11,7 +11,7 @@ The Uncommon Crate is a crate that can be opened with an [Uncommon Key](https://
 * 1 Totem of Undying
 * The Honeypot
 * Tight Spring
-* Volcanic Fragment
+* [Volcanic Fragment](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Volcanic-Fragment) (10% / roll)
 
 ***
 This crate can be obtained from the following sources;
