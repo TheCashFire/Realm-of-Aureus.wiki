@@ -7,7 +7,7 @@ The Crystal Crate is a crate that can be opened with a Crystal Key. Each crate c
 * [Crystal Crest](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Crystal-Crest) (10% / roll)
 * [Crystal Greaves](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Crystal-Greaves) (10% / roll)
 * [Crystal Bracers](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Crystal-Bracers) (10% / roll)
-* VIP Token (10% / roll)
+* [VIP Token](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOKN%5D-VIP-Token) (10% / roll)
 * [SoulCage](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-SoulCage-%5BB%5D) (10% / roll)
 * [$1,000 Note](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-$1,000-Note) (10% / roll)
 * Enchanted Golden Apples (15% / roll)
