@@ -9,12 +9,12 @@ The Common Crate is a crate that can be opened with an Common Key. Each crate co
 * [Violet's Catstaff](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Violet's-Catstaff) (10% / roll)
 * [Vira's Mount](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Vira's-Mount) (10% / roll)
 * [Bee Divine](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Bee-Divine) (10% / roll)
-* 1 Blaze Spawn Egg
-* 1 Creeper Spawn Egg
-* 1 Enderman Spawn Egg
-* 1 Panda Spawn Egg
-* 1 Skeleton Horse Spawn Egg
-* 3 Wither Skeleton Skulls
+* 1 Blaze Spawn Egg (5% / roll)
+* 1 Creeper Spawn Egg (5% / roll)
+* 1 Enderman Spawn Egg (5% / roll)
+* 1 Panda Spawn Egg (10% / roll)
+* 1 Skeleton Horse Spawn Egg (10% / roll)
+* 3 Wither Skeleton Skulls (8% / roll)
 
 ***
 This crate can be obtained from the following sources;
