@@ -2,6 +2,8 @@
 ***
 Zilean's Hourglass is the upgraded form of Zilean's Timewinder. Similarly to Zilean's Timewinder, this new tool will grant 60 xp points every minute for 10 minutes before needing to be reactivated. This is best used passively when performing other tasks. 
 
+***
+
 It can be crafted using the following recipe;
 
 ![](https://i.imgur.com/VWPpzf7.png)
