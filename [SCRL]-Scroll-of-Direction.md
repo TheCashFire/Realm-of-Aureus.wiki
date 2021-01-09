@@ -4,4 +4,4 @@ The Scroll of Direction is a consumable scroll that will teach the user how to u
 
 ***
 
-The item can be obtained from an [Rare Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Rare-Crate).
+The item can be obtained from a [Legendary Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Legendary-Crate).
