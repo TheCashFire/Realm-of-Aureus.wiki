@@ -23,6 +23,7 @@ Tags in the wiki are currently marked as follows:
 * [TOKN] - Title tokens
 * [KEYS] - Crate Keys
 * [CRTE] - Crates
+* [SCRL] - Scrolls
 * [MISC] - Other items that do not fit into these categories
 
 **Trailing Tags**
