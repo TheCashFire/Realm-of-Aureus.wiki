@@ -1,7 +1,8 @@
 ![](https://i.imgur.com/naQDPYb.png)
 
 ***
-A Pure Netherite Ingot is the Tier 6 Material. It is uncraftable; The only way to obtain this material is to have it given to you by an admin or by winning it in a contest. It can be used to upgrade a short list of Tier 4 armors, including;
+A Pure Netherite Ingot is the Tier 6 Material. It is uncraftable, but can be used to upgrade a short list of Tier 4 armors, including;
+
 * Helm of Neezniot
 * Ancient Greatplate
 * Tassets of the Solari
