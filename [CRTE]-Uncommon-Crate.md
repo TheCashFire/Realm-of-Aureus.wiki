@@ -10,7 +10,7 @@ The Uncommon Crate is a crate that can be opened with an [Uncommon Key](https://
 * Gemini Compounder
 * 1 Totem of Undying
 * The Honeypot
-* Tight Spring
+* [Tight Spring](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Tight-Spring) (8% / roll))
 * [Volcanic Fragment](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Volcanic-Fragment) (10% / roll)
 
 ***
