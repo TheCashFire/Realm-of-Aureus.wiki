@@ -2,10 +2,10 @@
 ***
 The Legendary Crate is a crate that can be opened with a Legendary Key. Each crate consumes one key. The list of items this crate drops can be seen below;
 
-* Crystal Key
-* Cheezy Key
-* Scroll of Teleportation
-* Scroll of Direction
+* [Crystal Key](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BKEYS%5D-Crystal-Key) (10% / roll)
+* [Cheezy Key](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Cheezy-Crate) (5% / roll)
+* [Scroll of Teleportation](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BSCRL%5D-Scroll-of-Teleportation) (5% / roll)
+* [Scroll of Direction](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BSCRL%5D-Scroll-of-Direction) (5% / roll)
 * Unbreakable Diamond Sword
 * Unbreakable Diamond Pickaxe
 * Unbreakable Diamond Axe
