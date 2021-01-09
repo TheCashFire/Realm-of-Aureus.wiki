@@ -9,7 +9,7 @@ The crafting recipe for this key is seen below. This recipe is shapeless, meanin
 
 Required material;
 * 1 Tripwire Hook
-* 1 [Stygian Iron Ingot] (https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D)
-* 1 [Stygian Binding Stone] (https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Binding-Stone-%5B!%5D)
+* 1 [Stygian Iron Ingot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D) 
+* 1 Stygian [Binding Stone](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Binding-Stone-%5B!%5D)
 ***
 
