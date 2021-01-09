@@ -6,11 +6,11 @@ The Legendary Crate is a crate that can be opened with a Legendary Key. Each cra
 * [Cheezy Key](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Cheezy-Crate) (5% / roll)
 * [Scroll of Teleportation](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BSCRL%5D-Scroll-of-Teleportation) (5% / roll)
 * [Scroll of Direction](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BSCRL%5D-Scroll-of-Direction) (5% / roll)
-* Unbreakable Diamond Sword
-* Unbreakable Diamond Pickaxe
-* Unbreakable Diamond Axe
-* Unbreakable Diamond Hoe
-* Unbreakable Diamond Shovel
+* Unbreakable Diamond Sword (15% / roll)
+* Unbreakable Diamond Pickaxe (15% / roll)
+* Unbreakable Diamond Axe (15% / roll)
+* Unbreakable Diamond Hoe (15% / roll)
+* Unbreakable Diamond Shovel (15% / roll)
 
 ***
 This crate can be obtained from the following sources;
