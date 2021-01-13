@@ -8,13 +8,13 @@ This recipe, using a Stygian Binding Stone, an Imperial Gold Ingot, and a Nether
 
 ![](https://i.imgur.com/Z4PAYHz.png)
 
-This recipe, using an Imperial Binding Stone, an Earthen Emerald, and a Nether Star will create an Earthen Binding Stone.
+This recipe, using an Stygian Binding Stone, an Earthen Emerald, and a Nether Star will create an Earthen Binding Stone.
 
 ![](https://i.imgur.com/uWMTPml.png)
 
 ![](https://i.imgur.com/Ufpcr7L.png)
 
-This recipe, using an Earthen Binding Stone, an Astral Diamond, and a Nether Star will create an Astral Binding Stone.
+This recipe, using an Stygian Binding Stone, an Astral Diamond, and a Nether Star will create an Astral Binding Stone.
 
 ![](https://i.imgur.com/jleJHcV.png)
 
