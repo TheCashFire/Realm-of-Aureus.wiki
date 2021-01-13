@@ -2,6 +2,15 @@ Welcome to the Cheezy Craft 4 Wiki!
 
 Information on any custom item, enchantment, or other special process can be found here, by searching for its name in the search box on the right. If you come across any errors or believe something is missing, please let TheCashFire (ign: Divine_Mine) know.
 
+For reference, the rarity scale is as follows;
+* Unspecial - White
+* Common - Lime Green
+* Uncommon - Pink
+* Rare - Red
+* Epic - Yellow
+* Legendary - Gold
+* Artifact - Light Blue
+
 Happy Crafting!
 
 ***
