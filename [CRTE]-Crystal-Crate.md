@@ -17,4 +17,4 @@ The Crystal Crate is a crate that can be opened with a Crystal Key. Each crate c
 This crate can be obtained from the following sources;
 * Ravager - (1/2) (50% / kill)
 * Guardian - (1/100) (1% / kill)
-* Wither Skeleton - (1/10) (10% / kill)
+* Wither Skeleton - (1/100) (1% / kill)
