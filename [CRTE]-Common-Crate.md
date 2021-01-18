@@ -18,6 +18,6 @@ The Common Crate is a crate that can be opened with an Common Key. Each crate co
 
 ***
 This crate can be obtained from the following sources;
-* Pig - (1/25) (4% / kill)
-* Zombie - (1/25) (4% / kill)
-* Magma Cube - (1/20) (5% / kill)
+* Pig - (1/50) (2% / kill)
+* Zombie - (1/50) (2% / kill)
+* Magma Cube - (1/40) (2.5% / kill)
