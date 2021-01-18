@@ -14,6 +14,6 @@ The Legendary Crate is a crate that can be opened with a Legendary Key. Each cra
 
 ***
 This crate can be obtained from the following sources;
-* Ghast - (1/10) (10% / kill)
-* Ender Dragon - (1/1) (100% / kill)
-* Elder Guardian - (1/1) (100% / kill)
+* Ghast - (1/25) (4% / kill)
+* Ender Dragon - (1/2) (50% / kill)
+* Elder Guardian - (1/2) (50% / kill)
