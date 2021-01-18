@@ -15,6 +15,6 @@ The Uncommon Crate is a crate that can be opened with an [Uncommon Key](https://
 
 ***
 This crate can be obtained from the following sources;
-* Salmon - (1/25) (4% / kill)
-* Creeper - (1/25) (4% / kill)
-* Drowned - (1/20) (5% / kill)
+* Salmon - (1/50) (2% / kill)
+* Creeper - (1/33) (3.333% / kill)
+* Drowned - (1/40) (2.5% / kill)
