@@ -17,6 +17,6 @@ The Cheezy Crate is a crate that can be opened with a Cheezy Key. Each crate con
 
 ***
 This crate can be obtained from the following sources;
-* Squid - (1/50) (2% / kill)
+* Squid - (1/250) (0.4% / kill)
 * Wandering Trader - (1/1) (100% / kill)
-* Bat - (1/20) (5% / kill)
+* Bat - (1/100) (1% / kill)
