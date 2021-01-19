@@ -5,8 +5,6 @@ The Artifact Crate is a crate that can be opened with a Artifact Key. Each crate
 * Arcane Text ([Divine's Touch](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BENCH%5D-Divine's-Touch-%5BB%5D)) (10% / roll)
 * [Pure Netherite Ingot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Pure-Netherite-Ingot-%5BB%5D) (10% / roll)
 * [SoulCage](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-SoulCage-%5BB%5D) (10% / roll)
-* [Yin Arrow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Yin-Arrow-%5BB%5D) (10% / roll)
-* [Yang Arrow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Yang-Arrow-%5BB%5D) (10% / roll)
 * [Tier 4 XP Bottle](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Tier-4-XP-Bottle-%5BB%5D) (10% / roll)
 * [Koristo's Broadsword](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Koristo's-Broadsword-%5BB%5D) (10% / roll)
 * [The Mediator](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-The-Mediator-%5BB%5D) (10% / roll)
