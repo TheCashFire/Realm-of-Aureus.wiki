@@ -9,8 +9,10 @@ The Legendary Crate is a crate that can be opened with a Legendary Key. Each cra
 * Unbreakable Diamond Sword (15% / roll)
 * Unbreakable Diamond Pickaxe (15% / roll)
 * Unbreakable Diamond Axe (15% / roll)
-* Unbreakable Diamond Hoe (15% / roll)
-* Unbreakable Diamond Shovel (15% / roll)
+* Unbreakable Diamond Hoe (10% / roll)
+* Unbreakable Diamond Shovel (10% / roll)
+* [Yin Arrow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Yin-Arrow-%5BB%5D) (5% / roll)
+* [Yang Arrow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Yang-Arrow-%5BB%5D) (5% / roll)
 
 ***
 This crate can be obtained from the following sources;
