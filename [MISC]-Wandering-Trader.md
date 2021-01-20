@@ -1,0 +1,1 @@
+The Wandering Trader has been modified to make it less useless and more like an actual villager. Every 60 minutes, the Wandering Trader's inventory will change, resulting in a different inventory loadout of what the trader is actually selling. 
