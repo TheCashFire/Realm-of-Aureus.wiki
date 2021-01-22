@@ -14,7 +14,4 @@ The Crystal Crate is a crate that can be opened with a Crystal Key. Each crate c
 * [Crystal Title Token](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOKN%5D-Crystal-Title-Token) (10% / roll)
 
 ***
-This crate can be obtained from the following sources;
-* Ravager - (1/5) (20% / kill)
-* Guardian - (1/200) (0.5% / kill)
-* Wither Skeleton - (1/200) (0.5% / kill)
+This crate can be opened in the Cave of Destiny at spawn.
