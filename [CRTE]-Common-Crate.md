@@ -21,7 +21,4 @@ The Common Crate is a crate that can be opened with an Common Key. Each crate co
 * 3 Wither Skeleton Skulls (8% / roll)
 
 ***
-This crate can be obtained from the following sources;
-* Pig - (1/50) (2% / kill)
-* Zombie - (1/50) (2% / kill)
-* Magma Cube - (1/40) (2.5% / kill)
+This crate can be opened in the Cave of Destiny at spawn.
