@@ -15,7 +15,4 @@ The Legendary Crate is a crate that can be opened with a Legendary Key. Each cra
 * [Yang Arrow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Yang-Arrow-%5BB%5D) (5% / roll)
 
 ***
-This crate can be obtained from the following sources;
-* Ghast - (1/25) (4% / kill)
-* Ender Dragon - (1/2) (50% / kill)
-* Elder Guardian - (1/2) (50% / kill)
+This crate can be opened in the Cave of Destiny at spawn.
