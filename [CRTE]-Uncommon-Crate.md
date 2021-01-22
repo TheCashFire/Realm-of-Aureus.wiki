@@ -14,7 +14,4 @@ The Uncommon Crate is a crate that can be opened with an [Uncommon Key](https://
 * [Volcanic Fragment](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Volcanic-Fragment) (10% / roll)
 
 ***
-This crate can be obtained from the following sources;
-* Salmon - (1/50) (2% / kill)
-* Creeper - (1/33) (3.333% / kill)
-* Drowned - (1/40) (2.5% / kill)
+This crate can be opened in the Cave of Destiny at spawn.
