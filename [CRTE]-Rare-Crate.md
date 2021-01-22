@@ -14,7 +14,4 @@ The Rare Crate is a crate that can be opened with a Rare Key. Each crate consume
 * Unbreakable Bow (13% / roll)
 
 ***
-This crate can be obtained from the following sources;
-* Blaze - (1/200) (0.5% / kill)
-* Witch - (1/33) (3.333% / kill)
-* Guardian - (1/100) (1% / kill)
+This crate can be opened in the Cave of Destiny at spawn.
