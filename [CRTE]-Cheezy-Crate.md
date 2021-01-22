@@ -16,7 +16,4 @@ The Cheezy Crate is a crate that can be opened with a Cheezy Key. Each crate con
 * 2 [Legendary Crate Keys](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BKEYS%5D-Legendary-Key) (5% / roll)
 
 ***
-This crate can be obtained from the following sources;
-* Squid - (1/250) (0.4% / kill)
-* Wandering Trader - (1/1) (100% / kill)
-* Bat - (1/100) (1% / kill)
+This crate can be opened in the Cave of Destiny at spawn.
