@@ -5,4 +5,4 @@ Static Shiv is a Tier 2 iron sword. It can be used to craft [Raw Imperial Gold](
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Enderman - (1/500) (0.2% / kill)
+* Enderman - (1/666) (0.15% / kill)
