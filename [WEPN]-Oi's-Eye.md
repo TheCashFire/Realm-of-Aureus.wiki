@@ -5,4 +5,4 @@ Oi's Eye is a Tier 2 bow. It can be used to craft [Raw Imperial Gold](https://gi
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Enderman - (1/500) (0.2% / kill)
+* Enderman - (1/666) (0.15% / kill)
