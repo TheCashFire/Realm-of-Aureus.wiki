@@ -1,4 +1,4 @@
-![](https://i.imgur.com/jE8Gj6p.png)
+![](https://i.imgur.com/ut1uvvC.png)
 ***
 The Crystal Crate is a crate that can be opened with a Crystal Key. Each crate consumes one key. The list of items this crate drops can be seen below;
 
@@ -15,3 +15,7 @@ The Crystal Crate is a crate that can be opened with a Crystal Key. Each crate c
 
 ***
 This crate can be opened in the Cave of Destiny at spawn.
+***
+In the early days of the server, crates were dropped as an item instead of a stationary object. These crates look like the one below. As they are no longer obtainable, these are fewer and fewer of these in existence today.
+
+![](https://i.imgur.com/jE8Gj6p.png)
