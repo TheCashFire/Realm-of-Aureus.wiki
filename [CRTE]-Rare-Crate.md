@@ -1,4 +1,4 @@
-![](https://i.imgur.com/G81BQtH.png)
+![](https://i.imgur.com/wPY41ae.png)
 ***
 The Rare Crate is a crate that can be opened with a Rare Key. Each crate consumes one key. The list of items this crate drops can be seen below;
 
@@ -15,3 +15,7 @@ The Rare Crate is a crate that can be opened with a Rare Key. Each crate consume
 
 ***
 This crate can be opened in the Cave of Destiny at spawn.
+***
+In the early days of the server, crates were dropped as an item instead of a stationary object. These crates look like the one below. As they are no longer obtainable, these are fewer and fewer of these in existence today.
+
+![](https://i.imgur.com/G81BQtH.png)
