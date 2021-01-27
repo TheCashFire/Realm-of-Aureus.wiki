@@ -1,4 +1,4 @@
-![](https://i.imgur.com/5kkb8Q8.png)
+![](https://i.imgur.com/whY8WcC.png)
 ***
 The Legendary Crate is a crate that can be opened with a Legendary Key. Each crate consumes one key. The list of items this crate drops can be seen below;
 
@@ -16,3 +16,7 @@ The Legendary Crate is a crate that can be opened with a Legendary Key. Each cra
 
 ***
 This crate can be opened in the Cave of Destiny at spawn.
+***
+In the early days of the server, crates were dropped as an item instead of a stationary object. These crates look like the one below. As they are no longer obtainable, these are fewer and fewer of these in existence today.
+
+![](https://i.imgur.com/5kkb8Q8.png)
