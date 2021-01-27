@@ -1,4 +1,4 @@
-![](https://i.imgur.com/bvGXdtp.png)
+![](https://i.imgur.com/8ceemcB.png)
 ***
 The Uncommon Crate is a crate that can be opened with an [Uncommon Key](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BKEYS%5D-Uncommon-Key). Each crate consumes one key. The list of items this crate drops can be seen below;
 
@@ -15,3 +15,7 @@ The Uncommon Crate is a crate that can be opened with an [Uncommon Key](https://
 
 ***
 This crate can be opened in the Cave of Destiny at spawn.
+***
+In the early days of the server, crates were dropped as an item instead of a stationary object. These crates look like the one below. As they are no longer obtainable, these are fewer and fewer of these in existence today.
+
+![](https://i.imgur.com/bvGXdtp.png)
