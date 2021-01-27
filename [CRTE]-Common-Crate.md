@@ -1,4 +1,4 @@
-![](https://i.imgur.com/RK59mSd.png)
+![](https://i.imgur.com/oObDg1P.png)
 ***
 The Common Crate is a crate that can be opened with an Common Key. Each crate consumes one key. The list of items this crate drops can be seen below;
 
@@ -22,3 +22,7 @@ The Common Crate is a crate that can be opened with an Common Key. Each crate co
 
 ***
 This crate can be opened in the Cave of Destiny at spawn.
+***
+In the early days of the server, crates were dropped as an item instead of a stationary object. These crates look like the one below. As they are no longer obtainable, these are fewer and fewer of these in existence today.
+
+![](https://i.imgur.com/RK59mSd.png)
