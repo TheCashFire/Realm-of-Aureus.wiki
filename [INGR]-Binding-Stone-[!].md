@@ -20,6 +20,12 @@ This recipe, using an Stygian Binding Stone, an Astral Diamond, and a Nether Sta
 
 ![](https://i.imgur.com/rhwJ7j6.png)
 
+This recipe, using an Stygian Binding Stone, an Oceanic Lapis, and a Nether Star will create an Oceanic Binding Stone.
+
+![](https://i.imgur.com/5DlsxHX.png)
+
+![](https://i.imgur.com/KYJg9NJ.png)
+
 ***
 The Stygian Binding Stone base ingredient can be obtained from the following sources with the corresponding drop rate;
 * Piglin - (1/800) (0.125% / kill)
