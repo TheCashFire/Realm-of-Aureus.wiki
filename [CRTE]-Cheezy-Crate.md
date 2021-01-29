@@ -21,3 +21,5 @@ This crate can be opened in the Cave of Destiny at spawn.
 In the early days of the server, crates were dropped as an item instead of a stationary object. These crates look like the one below. As they are no longer obtainable, these are fewer and fewer of these in existence today.
 
 ![](https://i.imgur.com/ufWh9xJ.png)
+
+**The first Cheezy Crate ever opened was opened by Creemie on January 29th, 2020, 33 days after the server opened. The first item received from the Cheezy Crate was the Caseus Crown, and was signed and dated by Divine_Mine himself. There is only one of these in existence.**
