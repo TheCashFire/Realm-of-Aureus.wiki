@@ -1,45 +1,56 @@
 This is a comprehensive list of all items actively sellable to the server (does not include Night Market events or Auction House trades);
 
-* Wheat: 0.065
-* Coal: 0.06
-* Cod: 0.07
-* Leather: 0.07
-* Experience Bottle: 0.025
-* Rotten Flesh: 0.04
-* Wool: 0.04
-* Sugarcane: 0.055
-* Paper: 0.06
-* Bamboo: 0.03
-* Iron Ingot: 0.15
-* Beetroot: 0.065
-* String: 0.06
-* Carrot: 0.04
-* Salmon: 0.11
-* Redstone: 0.10
-* Brick: 0.10
-* Arrow: 0.045
-* Slimeball: 0.055
-* Pufferfish: 0.26
-* TNT: 0.45
-* Lapis Lazuli: 0.16
-* Potato: 0.06
-* Gold Ingot: 0.33
-* Melon Slice: 0.04
-* Netherwart: 0.08
-* Quartz: 0.065
-* Bone: 0.045
-* Pumpkin: 0.08
-* Diamond: 1.75
-* Dragon Egg: 16
-* Tropical Fish: 0.50
-* Nether Star: 10.00
-* Netherite Ingot: 6.50
-* Obsidian: 0.45
-* Ender Eye: 0.12
-* End Portal Frame: 20
-* Egg: 0.035
-* Bonemeal: 0.04
-* Emerald: 1.00
-* Rabbit Foot: 0.35
-* Apple: 0.10
-* Nametag: 0.15
+  wheat: 0.065
+  cod: 0.07
+  leather: 0.07
+  experiencebottle: 0.025
+  rottenflesh: 0.04
+  wool: 0.04
+  sugarcane: 0.055
+  paper: 0.06
+  bamboo: 0.03
+  beetroot: 0.065
+  string: 0.06
+  carrot: 0.04
+  salmon: 0.11
+  brick: 0.10
+  arrow: 0.045
+  slimeball: 0.055
+  pufferfish: 0.26
+  tnt: 0.45
+  potato: 0.06
+  melonslice: 0.04
+  netherwart: 0.08
+  bone: 0.045
+  pumpkin: 0.08
+  dragonegg: 16
+  tropicalfish: 0.50
+  obsidian: 0.45
+  endereye: 0.12
+  endportalframe: 1
+  egg: 0.035
+  bonemeal: 0.04
+  rabbitfoot: 0.35
+  apple: 0.10
+  nametag: 0.15
+  honeyblock: 0.44
+  nautilusshell: 0.35
+  emerald: 1.00
+  emeraldblock: 9.00
+  diamond: 1.75
+  diamondblock: 15.75
+  quartz: 0.065
+  quartzblock: 0.585
+  lapislazuli: 0.16
+  lapisblock: 1.44
+  redstone: 0.10
+  redstoneblock: 0.90
+  coal: 0.06
+  coalblock: 0.54
+  ironingot: 0.15
+  ironblock: 1.35
+  goldingot: 0.33
+  goldblock: 2.97
+  netherstar: 13.00
+  netheriteingot: 6.50
+  netheriteblock: 58.50
