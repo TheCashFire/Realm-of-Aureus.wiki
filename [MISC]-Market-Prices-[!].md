@@ -1,4 +1,4 @@
-This is a comprehensive list of all items actively sellable to the server (does not include Night Market events or Auction House trades);
+This is a comprehensive list of all items actively sellable to the server, in coins (does not include Night Market events or Auction House trades);
 
 * wheat: 0.065
 * cod: 0.07
