@@ -26,4 +26,4 @@ By combining one of these items with a Pure Netherite Ingot in a smithing table,
 ![](https://i.imgur.com/o3lC9jp.png)
 
 ***
-This item can be obtained from an [Artifact Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Artifact-Crate).
+This item can be obtained from the [Artifact Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Artifact-Crate) and the [Crystal Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Crystal-Crate). 
