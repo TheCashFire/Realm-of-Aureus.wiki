@@ -7,11 +7,12 @@ The Rare Crate is a crate that can be opened with a Rare Key. Each crate consume
 * [Scroll of Remembrance](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BSCRL%5D-Scroll-of-Remembrance) (5% / roll)
 * [The Second Skin](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-The-Second-Skin) (13% / roll)
 * [Tessa's Voidripper](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Tessa's-Voidripper) (5% / roll)
-* Unbreakable Trident (13% / roll)
-* Unbreakable Crossbow (13% / roll)
-* Unbreakable Fishing Rod (13% / roll)
-* Unbreakable Shield (13% / roll)
-* Unbreakable Bow (13% / roll)
+* [The Collector](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-The-Collector) (10% / roll)
+* Unbreakable Trident (11% / roll)
+* Unbreakable Crossbow (11% / roll)
+* Unbreakable Fishing Rod (11% / roll)
+* Unbreakable Shield (11% / roll)
+* Unbreakable Bow (11% / roll)
 
 ***
 This crate can be opened in the Cave of Destiny at spawn.
