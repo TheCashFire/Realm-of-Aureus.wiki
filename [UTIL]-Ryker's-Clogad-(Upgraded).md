@@ -1,4 +1,4 @@
-![](https://i.imgur.com/j0h6pDq.png)
+![](https://i.imgur.com/9mPNe7Q.png)
 ***
 Ryker's Clogad (Upgraded) is an upgraded version of the Ryker's Clogad that allows the user to fly slowly for 5 minutes at a time. The helmet is also made of diamond, an improvement over iron. When in use, user flying and walking speed is set to 0.5, whereas the normal speed is 1.0. At the end of use, both walking and flying speeds are returned for 1.0.
 
