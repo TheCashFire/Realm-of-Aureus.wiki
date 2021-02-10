@@ -1,4 +1,4 @@
-![](https://i.imgur.com/9R5crMv.png)
+![](https://i.imgur.com/xajwkaj.png)
 ***
 A Trinket of Emberskin is an enchanted item that grants the user an infinite-use potion with a short cooldown. The cooldown on a Trinket of Emberskin is 2 minutes, and it applies Fire Resistance to the user for 2 minutes.
 
