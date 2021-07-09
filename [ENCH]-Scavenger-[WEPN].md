@@ -13,7 +13,7 @@ The list of creatures and their scavenger drops is seen below;
 * Piglin Brute (_Golden Axe_)
 * Pillager (_Crossbow_)
 * Shulker (_Shulker Shell_)
-* Silverfish (_Raw Copper _(35%)_, Raw Iron _(30%)_, Raw Gold _(20%)_, Amethyst Shard _(5%)_, Emerald _(5%)_, Diamond _(5%)_)
+* Silverfish (_Cobblestone_ (40%)_, Raw Copper_ (25%)_, Raw Iron_ (15%)_, Raw Gold_ (10%)_, Amethyst Shard_ (4%)_, Emerald_ (3.5%)_, Diamond_ (2.5%)_)
 * Turtle (_Turtle Egg_)
 * Villager (_Emerald_)
 * Vindicator (_Iron Axe_)
