@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/5QVDiMJ.png)
 ***
-The Flame Walker enchantment is a Tier 2 enchantment. It has a maximum level of 2. It has a 100% chance to activate when wearing boots and walking over lava. When walking over lava, a radius of (%level% + 1) blocks will turn into cobblestone permanently. This enchantment may be added to boots only.
+The Flame Walker enchantment is a Tier 2 enchantment. It has a maximum level of 2. It has a 100% chance to activate when wearing boots and walking over lava. It also activates when dropping vertically onto lava blocks. It will only allow passage over lava source blocks, and will do nothing over lava flows. When walking over lava, a radius of (%level% + 1) blocks will turn into cobblestone temporarily. Similarly to the Frost Walker enchantment, standing still will result in the floor falling away under you, so remember to keep running! This enchantment may be added to boots only.
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Strider - (1/50) (2% / kill)
