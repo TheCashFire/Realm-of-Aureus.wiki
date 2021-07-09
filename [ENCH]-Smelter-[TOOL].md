@@ -18,6 +18,8 @@ The list of affected blocks can be seen below. Each block will drop one of its a
 * Jungle Log (_Charcoal_)
 * Acacia Log (_Charcoal_)
 * Dark Oak Log (_Charcoal_)
+* Crimson Stem (_Charcoal_)
+* Warped Stem (_Charcoal_)
 * Clay (block) (_Bricks (block)_)
 * Netherrack (_Nether Bricks (block)_)
 * Stone (_Stone_)
