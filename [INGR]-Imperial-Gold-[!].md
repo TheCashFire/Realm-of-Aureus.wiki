@@ -16,8 +16,8 @@ It can also be crafted by smelting an Imperial Dragon Egg in a blast furnace, pr
 Raw Imperial Gold Slag can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * Armedea's Chainskirt
 * Averik's Battleskirt
-* Audrei's Lochaber
-* Brozco's Hurricane
+* [Audrei's Lochaber](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Audrei's-Lochaber)
+* [Brozco's Hurricane](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Brozco's-Hurricane)
 * Caretta's Snelm
 * Crook of Ivandis
 * Death's Scythe
