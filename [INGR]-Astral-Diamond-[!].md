@@ -8,22 +8,21 @@ Astral Diamond is the Tier 5 material. To create an Astral Diamond, you must eit
 
 ![](https://i.imgur.com/vF6Zl6D.png)
 
-***
-Uncut Astral Diamond can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
-* Ancient Greatplate
-* Brose's Paxel
-* Chrysalis
-* Helm of Neezniot
-* Living Net
-* Wing of the Dragon
-* Aspect of the Bastion
-* Malachai's Pickaxe
-* Tassets of the Solari
-* Trident of Oceanus
-* Twisted Bow
-* Trinity's Crossbow
-* Eldritch Crossbow
-
 It can also be crafted by smelting an Astral Dragon Egg in a blast furnace, producing 1 Uncut Astral Diamond.
 
 ![](https://i.imgur.com/1jyoLrY.png)
+***
+Uncut Astral Diamond can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
+* Ancient Greatplate
+* Aspect of the Bastion
+* Brose's Paxel
+* Chrysalis
+* Eldritch Crossbow
+* Helm of Neezniot
+* Living Net
+* Malachai's Pickaxe
+* Tassets of the Solari
+* Trident of Oceanus
+* Trinity's Crossbow
+* Twisted Bow
+* Wing of the Dragon
