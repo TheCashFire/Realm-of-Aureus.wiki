@@ -30,6 +30,6 @@ Raw Stygian Iron Slag can be crafted using any of the following items below as t
 * [Spirit Shield](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Spirit-Shield)
 * [Stephen's Stiletto](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Stephen's-Stiletto)
 * The Golden Shovel
-* The Reckoner
+* [The Reckoner](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-The-Reckoner)
 * Xera's Boots
-* Zephyr's Zipper
+* [Zephyr's Zipper](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Zephyr's-Zipper)
