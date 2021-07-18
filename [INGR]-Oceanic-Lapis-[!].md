@@ -8,24 +8,24 @@ Oceanic Lapis is the Tier 4 material. To create an Oceanic Lapis, you must eithe
 
 ![](https://i.imgur.com/tRjCqwZ.png)
 
-***
-Uncut Oceanic Lapis can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
-* Void Portal Shard
-* Block of Limitless Grass
-* Block of Limitless Dirt
-* Block of Limitless Cobblestone
-* Block of Limitless Stone
-* Block of Limitless Sand
-* Block of Limitless Red Sand
-* Block of Limitless Gravel
-* Block of Limitless Soul Sand
-* Meisner's Dust
-* Golden Slice
-* Tear of Manamune
-* Looch Cream
-* Lucky Rabbit's Foot
-* Notch's Apple
-
 It can also be crafted by smelting an Oceanic Dragon Egg in a blast furnace, producing 1 Uncut Oceanic Lapis.
 
 ![](https://i.imgur.com/Ep94PMl.png)
+
+***
+Uncut Oceanic Lapis can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
+* Block of Limitless Cobblestone
+* Block of Limitless Dirt
+* Block of Limitless Grass
+* Block of Limitless Gravel
+* Block of Limitless Red Sand
+* Block of Limitless Sand
+* Block of Limitless Soul Sand
+* Block of Limitless Stone
+* Golden Slice
+* Looch Cream
+* Lucky Rabbit's Foot
+* Meisner's Dust
+* Notch's Apple
+* Tear of Manamune
+* Void Portal Shard
