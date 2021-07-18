@@ -5,4 +5,5 @@ Iceborn Cudgel is a Tier 1 wooden battleaxe. It can be used to craft [Raw Stygia
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
+* Polar Bear - (1/200) (0.5% / kill)
 * Snow Golem - (1/200) (0.5% / kill)
