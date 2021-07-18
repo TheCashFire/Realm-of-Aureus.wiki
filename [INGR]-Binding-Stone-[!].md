@@ -29,5 +29,5 @@ This recipe, using an Stygian Binding Stone, an Oceanic Lapis, and a Nether Star
 ***
 The Stygian Binding Stone base ingredient can be obtained from the following sources with the corresponding drop rate;
 * Piglin - (1/800) (0.125% / kill)
-* Guardian - (1/800) (0.125% / kill)
+* Guardian - (1/1000) (0.10% / kill)
 * Enderman - (1/1500) (0.067% / kill)
