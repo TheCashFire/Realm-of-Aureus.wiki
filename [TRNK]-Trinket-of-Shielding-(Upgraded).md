@@ -1,4 +1,4 @@
-![](https://i.imgur.com/nRbsi5t.png)
+![](https://i.imgur.com/ph3a67q.png)
 ***
 A Trinket of Shielding (Upgraded) is an enchanted item that grants the user an infinite-use potion with a short cooldown. The cooldown on a Trinket of Shielding (Upgraded) is 5 minutes, and it applies the Glowing and Absorption potion effect for 3 minutes. It grants the user 15 hearts of temporary, non-regenerative health.
 
