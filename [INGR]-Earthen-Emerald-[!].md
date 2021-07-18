@@ -15,8 +15,8 @@ It can also be crafted by smelting an Earthen Dragon Egg in a blast furnace, pro
 ***
 Uncut Earthen Emerald can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * A Fool's Errand
-* Backbiter
-* Bloodthirster
+* [Backbiter](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Backbiter)
+* [Bloodthirster](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Bloodthirster)
 * Crystalline Greaves
 * Death's Bardiche
 * Deev's Penetrator
