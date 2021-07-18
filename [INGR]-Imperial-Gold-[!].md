@@ -19,7 +19,7 @@ Raw Imperial Gold Slag can be crafted using any of the following items below as 
 * [Audrei's Lochaber](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Audrei's-Lochaber)
 * [Brozco's Hurricane](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Brozco's-Hurricane)
 * Caretta's Snelm
-* Crook of Ivandis
+* [Crook of Ivandis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Crook-of-Ivandis)
 * Death's Scythe
 * Diana's Snowshoes
 * Guthen's Chestplate
