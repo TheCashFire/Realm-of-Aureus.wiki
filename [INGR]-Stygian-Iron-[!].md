@@ -8,6 +8,10 @@ Stygian Iron is the Tier 1 material. To create a Stygian Iron Ingot, you must ei
 
 ![](https://i.imgur.com/WnZoOO3.png)
 
+It can also be crafted by smelting a Stygian Dragon Egg in a blast furnace, producing 1 Raw Stygian Iron Slag.
+
+![](https://i.imgur.com/heJQdcA.png)
+
 ***
 Raw Stygian Iron Slag can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * Allihu's Deathvest
@@ -21,15 +25,11 @@ Raw Stygian Iron Slag can be crafted using any of the following items below as t
 * Mercury Treads
 * Miner's Trousers
 * Miner's Tunic
-* Spirit Shield
 * Shears of Polyphemus
 * Spellthief's Edge
+* Spirit Shield
 * Stephen's Stiletto
 * The Golden Shovel
 * The Reckoner
 * Xera's Boots
 * Zephyr's Zipper
-
-It can also be crafted by smelting a Stygian Dragon Egg in a blast furnace, producing 1 Raw Stygian Iron Slag.
-
-![](https://i.imgur.com/heJQdcA.png)
