@@ -8,31 +8,31 @@ Stygian Iron is the Tier 2 material. To create an Imperial Gold Ingot, you must 
 
 ![](https://i.imgur.com/egmgJyh.png)
 
+It can also be crafted by smelting an Imperial Dragon Egg in a blast furnace, producing 1 Raw Imperial Gold Slag.
+
+![](https://i.imgur.com/lyorfx2.png)
+
 ***
 Raw Imperial Gold Slag can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * Armedea's Chainskirt
+* Averik's Battleskirt
+* Audrei's Lochaber
 * Brozco's Hurricane
 * Caretta's Snelm
+* Crook of Ivandis
 * Death's Scythe
-* Guthen's Chestplate
 * Diana's Snowshoes
+* Guthen's Chestplate
 * Katril's Coif
-* Tavia's Fishing Rod
 * Merethiel's Spear
+* Oi's Eye
 * Phantom's Wing
 * Pharaoh's Scepter
 * Ravager's Bulwark
 * Serrated Dirk
 * Stalker's Blade
 * Static Shiv
-* Oi's Eye
 * Sun Saber
 * Sunwoven Breastplate
+* Tavia's Fishing Rod
 * Torek's Boots
-* Averik's Battleskirt
-* Crook of Ivandis
-* Audrei's Lochaber
-
-It can also be crafted by smelting an Imperial Dragon Egg in a blast furnace, producing 1 Raw Imperial Gold Slag.
-
-![](https://i.imgur.com/lyorfx2.png)
