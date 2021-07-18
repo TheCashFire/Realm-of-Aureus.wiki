@@ -23,7 +23,7 @@ Tags in the wiki are currently marked as follows:
 
 **Preceding Tags**
 * [ENCH] - Enchantments (Enchanted Books)
-* [INGR] - Ingredient or Material
+* [INGR] - Ingredient, Material, Catalyst
 * [WEPN] - Weapons (Sword, Bow, Crossbow, Shield, Axe, Pickaxe, Shovel, Hoe, Trident, Shield)
 * [TOOL] - Tools (Axe, Pickaxe, Shovel, Hoe, Shears)
 * [ARMR] - Armors (Helmet, Chestplate, Leggings, Boots, Elytra)
