@@ -24,15 +24,15 @@ Raw Imperial Gold Slag can be crafted using any of the following items below as 
 * Diana's Snowshoes
 * Guthen's Chestplate
 * Katril's Coif
-* Merethiel's Spear
-* Oi's Eye
+* [Merethiel's Spear](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Merethiel's-Spear)
+* [Oi's Eye](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Oi's-Eye)
 * Phantom's Wing
-* Pharaoh's Scepter
-* Ravager's Bulwark
-* Serrated Dirk
-* Stalker's Blade
-* Static Shiv
-* Sun Saber
+* [Pharaoh's Scepter](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Pharaoh's-Scepter)
+* [Ravager's Bulwark](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Ravager's-Bulwark)
+* [Serrated Dirk](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Serrated-Dirk)
+* [Stalker's Blade](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Stalker's-Blade)
+* [Static Shiv](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Static-Shiv)
+* [Sun Saber](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Sun-Saber)
 * Sunwoven Breastplate
 * Tavia's Fishing Rod
 * Torek's Boots
