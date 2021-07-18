@@ -21,8 +21,8 @@ Uncut Earthen Emerald can be crafted using any of the following items below as t
 * [Death's Bardiche](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Death's-Bardiche)
 * [Deev's Penetrator](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Deev's-Penetrator)
 * [Dherek's Greataxe](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Dherek's-Greataxe)
-* Heartpiercer
-* Khalisti's Rapier
+* [Heartpiercer](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Heartpiercer)
+* [Khalisti's Rapier](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Khalisti's-Rapier)
 * Mortal Reminder
 * Pickaxe of the Divine
 * Soulfire Boots
