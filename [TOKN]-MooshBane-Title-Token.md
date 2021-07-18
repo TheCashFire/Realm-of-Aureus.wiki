@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/rRcjQep.png)
 ***
-The MooshBane Title Token is an uncraftable token unlock that will grant the consumer the MooshBane Title in the /titles and /profile menu.
+The MooshBane Title Token is an uncraftable token unlock that will grant the consumer the MooshBane Title in the /titles menu.
 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
