@@ -2,4 +2,4 @@
 ***
 Koristo's Broadsword is an extremely rare, netherite sword. It is one of the strongest named weapons in the game. It has both an on-hand and an off-hand use; When in the right hand, it will act as a sword and buff your attack damage and maximum health. When in the left hand, it will act as a mini-shield and boost your armor rating and armor toughness. It is enchanted with three special enchantments; [Whirlwind](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BENCH%5D-Whirlwind) III, [Genesis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BENCH%5D-Genesis) III, and [Scavenger](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BENCH%5D-Scavenger) III. Considering its rarity, seeing this sword on the battlefield would be a rare treat; Taking it by force would make it an even better trophy.
 ***
-This item can be obtained from an [Artifact Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Artifact-Crate).
+This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
