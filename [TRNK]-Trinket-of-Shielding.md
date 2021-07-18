@@ -1,4 +1,4 @@
-![](https://i.imgur.com/hsbyc3J.png)
+![](https://i.imgur.com/mOo8wAI.png)
 ***
 A Trinket of Shielding is an enchanted item that grants the user an infinite-use potion with a short cooldown. The cooldown on a Trinket of Shielding is 4 minutes, and it applies 2 minutes of the Absorption and Glowing potion effects; The Absorption grants 10 hearts of bonus health.
 
