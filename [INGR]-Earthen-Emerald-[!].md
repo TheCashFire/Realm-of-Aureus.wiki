@@ -8,6 +8,10 @@ Earthen Emerald is the Tier 3 material. To create a Earthen Emerald, you must ei
 
 ![](https://i.imgur.com/bU430Nf.png)
 
+It can also be crafted by smelting an Earthen Dragon Egg in a blast furnace, producing 1 Uncut Earthen Emerald.
+
+![](https://i.imgur.com/DtxYFL8.png)
+
 ***
 Uncut Earthen Emerald can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * A Fool's Errand
@@ -23,7 +27,3 @@ Uncut Earthen Emerald can be crafted using any of the following items below as t
 * Pickaxe of the Divine
 * Soulfire Boots
 * Wings of Icarus
-
-It can also be crafted by smelting an Earthen Dragon Egg in a blast furnace, producing 1 Uncut Earthen Emerald.
-
-![](https://i.imgur.com/DtxYFL8.png)
