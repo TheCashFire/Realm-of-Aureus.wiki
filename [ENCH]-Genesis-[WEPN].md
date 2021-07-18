@@ -7,18 +7,23 @@ Eggs cannot be obtained from creatures that spawn from spawner blocks.
 Spawn eggs are able to be used on spawners to create a spawner of that type of mob.
 
 There is a list of creatures you _cannot_ obtain eggs from. They are;
+* Axolotl
+* Bee
 * Blaze
+* Cat
 * Creeper
 * Enderman
 * Ender Dragon
 * Elder Guardian
 * Evoker
+* Fox
 * Ravager
 * Shulker
 * Villager
 * Wandering Trader
 * Wither
 * Wither Skeleton
+* Wolf
 * Zombie Villager
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
