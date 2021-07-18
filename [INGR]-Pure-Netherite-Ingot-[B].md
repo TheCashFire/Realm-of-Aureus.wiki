@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/naQDPYb.png)
 
 ***
-A Pure Netherite Ingot is the Tier 6 Material. It is uncraftable, but can be used to upgrade a short list of Tier 4 armors, including;
+A Pure Netherite Ingot is the Tier 6 Material. It is uncraftable, but can be used to upgrade a short list of Tier 5 items, including;
 
 * Helm of Neezniot
 * Ancient Greatplate
@@ -26,4 +26,4 @@ By combining one of these items with a Pure Netherite Ingot in a smithing table,
 ![](https://i.imgur.com/o3lC9jp.png)
 
 ***
-This item can be obtained from the [Artifact Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Artifact-Crate) and the [Crystal Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Crystal-Crate). 
+This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
