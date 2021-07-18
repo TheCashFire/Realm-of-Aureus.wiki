@@ -17,7 +17,7 @@ Uncut Astral Diamond can be crafted using any of the following items below as th
 * [Aspect of the Bastion](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Aspect-of-the-Bastion)
 * Brose's Paxel
 * Chrysalis
-* Eldritch Crossbow
+* [Eldritch Crossbow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Eldritch-Crossbow)
 * Helm of Neezniot
 * Living Net
 * Malachai's Pickaxe
