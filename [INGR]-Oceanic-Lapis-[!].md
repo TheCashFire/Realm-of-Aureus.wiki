@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/OLz6FKb.png)
 ***
-Oceanic Lapis is the Tier 5 material. To create an Oceanic Lapis, you must either smelt down an [Oceanic Dragon Egg](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Oceanic-Dragon-Egg) or craft it using a full durability, unmodified yellow essence item and some regular lapis lazuli. Only a blast furnace will allow you to heat this gem hot enough to cut it. The method and crafting recipe for doing this can be seen below;
+Oceanic Lapis is the Tier 4 material. To create an Oceanic Lapis, you must either smelt down an [Oceanic Dragon Egg](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Oceanic-Dragon-Egg) or craft it using a full durability, unmodified yellow essence item and some regular lapis lazuli. Only a blast furnace will allow you to heat this gem hot enough to cut it. The method and crafting recipe for doing this can be seen below;
 
 ![](https://i.imgur.com/tRjCqwZ.png)
 
