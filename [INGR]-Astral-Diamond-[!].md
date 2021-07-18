@@ -14,7 +14,7 @@ It can also be crafted by smelting an Astral Dragon Egg in a blast furnace, prod
 ***
 Uncut Astral Diamond can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * Ancient Greatplate
-* Aspect of the Bastion
+* [Aspect of the Bastion](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Aspect-of-the-Bastion)
 * Brose's Paxel
 * Chrysalis
 * Eldritch Crossbow
