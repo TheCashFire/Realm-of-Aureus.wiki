@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/5M0589z.png)
 ***
-The DragonBane Title Token is an uncraftable token unlock that will grant the consumer the DragonBane Title in the /titles and /profile menu.
+The DragonBane Title Token is an uncraftable token unlock that will grant the consumer the DragonBane Title in the /titles menu.
 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
