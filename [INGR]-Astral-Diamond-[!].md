@@ -22,7 +22,7 @@ Uncut Astral Diamond can be crafted using any of the following items below as th
 * Living Net
 * Malachai's Pickaxe
 * Tassets of the Solari
-* Trident of Oceanus
-* Trinity's Crossbow
-* Twisted Bow
+* [Trident of Oceanus](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Trident-of-Oceanus)
+* [Trinity's Crossbow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Trinity's-Crossbow)
+* [Twisted Bow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Twisted-Bow)
 * Wing of the Dragon
