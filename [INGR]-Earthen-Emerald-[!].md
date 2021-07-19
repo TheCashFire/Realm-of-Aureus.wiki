@@ -14,16 +14,16 @@ It can also be crafted by smelting an Earthen Dragon Egg in a blast furnace, pro
 
 ***
 Uncut Earthen Emerald can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
-* A Fool's Errand
+* [A Fool's Errand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-A-Fool's-Errand)
 * [Backbiter](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Backbiter)
 * [Bloodthirster](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Bloodthirster)
-* Crystalline Greaves
+* [Crystalline Greaves](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Crystalline-Greaves)
 * [Death's Bardiche](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Death's-Bardiche)
 * [Deev's Penetrator](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Deev's-Penetrator)
 * [Dherek's Greataxe](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Dherek's-Greataxe)
 * [Heartpiercer](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Heartpiercer)
 * [Khalisti's Rapier](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Khalisti's-Rapier)
-* Mortal Reminder
+* [Mortal Reminder](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Mortal-Reminder)
 * [Pickaxe of the Divine](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Pickaxe-of-the-Divine)
-* Soulfire Boots
-* Wings of Icarus
+* [Soulfire Boots](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Soulfire-Boots)
+* [Wings of Icarus](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Wings-of-Icarus)
