@@ -15,12 +15,12 @@ It can also be crafted by smelting an Astral Dragon Egg in a blast furnace, prod
 Uncut Astral Diamond can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * Ancient Greatplate
 * [Aspect of the Bastion](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Aspect-of-the-Bastion)
-* Brose's Paxel
+* [Brose's Paxel](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Brose's-Paxel)
 * Chrysalis
 * [Eldritch Crossbow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Eldritch-Crossbow)
 * Helm of Neezniot
-* Living Net
-* Malachai's Pickaxe
+* [Living Net](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Living-Net)
+* [Malachai's Pickaxe](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Malachai's-Pickaxe)
 * Tassets of the Solari
 * [Trident of Oceanus](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Trident-of-Oceanus)
 * [Trinity's Crossbow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Trinity's-Crossbow)
