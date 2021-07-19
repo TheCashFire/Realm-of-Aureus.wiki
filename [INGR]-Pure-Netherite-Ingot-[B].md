@@ -9,19 +9,19 @@ A Pure Netherite Ingot is the Tier 6 Material. It is uncraftable, but can be use
 * Chrysalis
 
 By combining one of these items with a Pure Netherite Ingot in a smithing table, the respective armors will become;
-* Bascinet of Neezniot
+* [Bascinet of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Bascinet-of-Neezniot)
 
 ![](https://i.imgur.com/SOKVcTf.png)
 
-* Netherite Greatplate
+* [Netherite Greatplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Netherite-Greatplate)
 
 ![](https://i.imgur.com/m72T0XG.png)
 
-* Tassets of the Lunari
+* [Tassets of the Lunari](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Tassets-of-the-Lunari)
 
 ![](https://i.imgur.com/4OmsHuX.png)
 
-* Petricite Greaves
+* [Petricite Guards](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Petricite-Guards)
 
 ![](https://i.imgur.com/o3lC9jp.png)
 
