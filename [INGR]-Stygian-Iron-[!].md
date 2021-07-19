@@ -25,11 +25,11 @@ Raw Stygian Iron Slag can be crafted using any of the following items below as t
 * Mercury Treads
 * Miner's Trousers
 * Miner's Tunic
-* Shears of Polyphemus
+* [Shears of Polyphemus](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Shears-of-Polyphemus)
 * [Spellthief's Edge](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Spellthief's-Edge)
 * [Spirit Shield](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Spirit-Shield)
 * [Stephen's Stiletto](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Stephen's-Stiletto)
-* The Golden Shovel
+* [The Golden Shovel](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-The-Golden-Shovel)
 * [The Reckoner](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-The-Reckoner)
 * Xera's Boots
 * [Zephyr's Zipper](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Zephyr's-Zipper)
