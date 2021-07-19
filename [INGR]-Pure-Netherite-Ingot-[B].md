@@ -3,10 +3,10 @@
 ***
 A Pure Netherite Ingot is the Tier 6 Material. It is uncraftable, but can be used to upgrade a short list of Tier 5 items, including;
 
-* Helm of Neezniot
-* Ancient Greatplate
-* Tassets of the Solari
-* Chrysalis
+* [Helm of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Helm-of-Neezniot)
+* [Ancient Greatplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Ancient-Greatplate)
+* [Tassets of the Solari](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Tassets-of-the-Solari)
+* [Chrysalis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Chrysalis)
 
 By combining one of these items with a Pure Netherite Ingot in a smithing table, the respective armors will become;
 * [Bascinet of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Bascinet-of-Neezniot)
