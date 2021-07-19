@@ -24,6 +24,6 @@ Uncut Earthen Emerald can be crafted using any of the following items below as t
 * [Heartpiercer](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Heartpiercer)
 * [Khalisti's Rapier](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Khalisti's-Rapier)
 * Mortal Reminder
-* Pickaxe of the Divine
+* [Pickaxe of the Divine](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Pickaxe-of-the-Divine)
 * Soulfire Boots
 * Wings of Icarus
