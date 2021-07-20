@@ -29,3 +29,4 @@ Uncut Oceanic Lapis can be crafted using any of the following items below as the
 * Notch's Apple
 * Tear of Manamune
 * Void Portal Shard
+* Volcanic Fragment
