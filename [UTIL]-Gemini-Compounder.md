@@ -4,4 +4,4 @@ The Gemini Compounder is a tool that will grant the user an emerald every minute
 
 ***
 
-The item can be obtained from an [Uncommon Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Uncommon-Crate).
+This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
