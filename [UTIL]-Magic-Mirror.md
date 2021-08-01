@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/EUSKvYg.png)
 ***
-The Magic Mirror is a utility item that will teleport the user back to their sleeping point. It has a cooldown of 30 seconds, and will teleport you after 1 second.
+The Magic Mirror is a utility item that will teleport the user back to their sleeping point. It has a cooldown of 5 minutes, and will teleport you after 1 second.
 
 To craft a Magic Mirror, use the crafting placement below. The required ingredients are;
 * 1 Bed (must be white)
