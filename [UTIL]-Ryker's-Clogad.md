@@ -8,3 +8,5 @@ To craft a Ryker's Clogad, use the crafting placement below. The required ingred
 * 1 [Oceanic Lapis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Oceanic-Lapis-%5B!%5D)
 
 ![](https://i.imgur.com/TLTu1jR.png)
+
+This item can be upgraded into a [Ryker's Clogad (U)](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Ryker's-Clogad-(Upgraded)).
