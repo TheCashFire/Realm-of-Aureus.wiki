@@ -7,6 +7,6 @@ To craft a Frozen Heart, use the crafting placement below. The required ingredie
 * 2 Nautilus Shells
 * 1 Heart of the Sea
 * 1 [Stygian Iron Ingot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D)
-* 1 [Oceanic Lapis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Oceanic-Lapis-%5B!%5D)
+* 1 [Earthen Emerald](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D)
 
 ![](https://i.imgur.com/yA1bAHa.png)
