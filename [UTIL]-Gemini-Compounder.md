@@ -7,4 +7,4 @@ This item can be obtained from the following sources with the corresponding drop
 
 * Villager - (1/250) (0.4% / kill)
 
-This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
+This item can also be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
