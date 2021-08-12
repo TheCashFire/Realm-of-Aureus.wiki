@@ -1,8 +1,8 @@
-![](https://i.imgur.com/oHojrda.png)
+![](https://i.imgur.com/OtY5tDs.png)
 ***
-The Amethyst Title Token is a reward for being active within the first month of server launch. It will unlock the Amethyst special title.
-
-You can access this title from the /titles menu.
+The Amethyst Title Token is a consumable item that will grant the user access to the Amethyst Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again.
 
 ***
-This item could only be obtained by logging into the server between December 25th, 2020 and January 25th, 2021. As of January 25th, 2021, only 110 Amethyst Title Tokens had entered the game.
+This item can be obtained from the following sources with the corresponding drop rate;
+
+* Budding Amethyst (block) - (1/150) (0.667% / kill)
