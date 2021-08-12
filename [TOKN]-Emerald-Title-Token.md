@@ -1,8 +1,6 @@
 ![](https://i.imgur.com/ePMN0Ek.png)
 ***
-The Emerald Title Token is a reward for being active on the first alpha server launch, which was February 14th, 2020 to its closure on May 6th, 2020.
-
-You can access this title from the /titles menu.
+The Emerald Title Token is a consumable item that will grant the user access to the Emerald Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again.
 
 ***
-This item can only be obtained by having a token given directly to you from an admin.
+This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
