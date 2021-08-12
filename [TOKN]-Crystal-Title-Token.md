@@ -1,8 +1,6 @@
-![](https://i.imgur.com/zgBOpEQ.png)
+![](https://i.imgur.com/QxY4MTu.png)
 ***
-The Crystal Title Token is a rare reward from the Crystal Crate. It will unlock the Crystal special title. This title was the first in the game to utilize RGB colors in its name.
-
-You can access this title from the /titles menu.
+The Crystal Title Token is a consumable item that will grant the user access to the Crystal Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again.
 
 ***
 This item can be obtained from a [Crystal Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Crystal-Crate).
