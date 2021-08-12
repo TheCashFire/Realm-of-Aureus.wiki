@@ -1,4 +1,4 @@
-![](https://i.imgur.com/nvZnZM9.png)
+![](https://i.imgur.com/a7kzRxz.png)
 ***
 The BooBane Title Token is an uncraftable token unlock that will grant the consumer the BooBane Title in the /titles menu.
 
