@@ -4,4 +4,5 @@ The Earthen Title Token is a consumable item that will grant the user access to 
 
 ***
 It is crafted using 8 [Earthen Emeralds](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D) and a regular nametag in the formation seen below;
+
 ![](https://i.imgur.com/9cQZUXm.png)
