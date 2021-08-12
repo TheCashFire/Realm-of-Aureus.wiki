@@ -1,4 +1,4 @@
-![](https://i.imgur.com/ePMN0Ek.png)
+![](https://i.imgur.com/dBMqKPd.png)
 ***
 The Emerald Title Token is a consumable item that will grant the user access to the Emerald Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again.
 
