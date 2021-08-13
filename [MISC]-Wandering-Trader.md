@@ -3,27 +3,39 @@ The Wandering Trader has been given an alternate task in order to make them more
 There are certain drop tables that are rolled each hour, and a certain number of drops from each table that are given to the trader. Each is listed below, with its chance to be chosen for a roll;
 ***
 Rare Item Drop Table - 50% chance for the table to show up, 1 item chosen per roll
-* Cheezy Crate - 20% - 
-* Pure Netherite Ingot - 20% - 
-* Koristo's Broadsword - 20% - 
-* The Mediator - 20% - 
-* Tier 4 XP Bottle - 20% - 
+* Cheezy Crate - 20% - 5 Dragon Eggs + 5 Nether Stars
+* Pure Netherite Ingot - 20% - 1 Netherite Ingot + 3 Nether Stars
+* Koristo's Broadsword - 20% - 1 Godsword (1 type is chosen at random) + 3 Nether Stars
+* The Mediator - 20% - 1 Aspect of the Bastion + 3 Nether Stars
+* Tier 4 XP Bottle - 20% - 2 Felix Felicis + 64 Bottle O' Enchanting
 ***
 Tools Table - 80% chance of table to show up, 1 item chosen per roll
-* Masterwork Bow - 20% -
-* Masterwork Crossbow - 20% -
-* Masterwork Fishing Rod - 20% -
-* Masterwork Shield - 20% -
-* Masterwork Trident - 20% -
+* Masterwork Bow - 20% - 1 Bow + 1 Enchanted Book (Mending)
+* Masterwork Crossbow - 20% - 1 Crossbow + 1 Enchanted Book (Mending)
+* Masterwork Fishing Rod - 20% - 1 Fishing Rod + 1 Enchanted Book (Mending)
+* Masterwork Shield - 20% - 1 Shield + 1 Enchanted Book (Mending)
+* Masterwork Trident - 20% - 1 Trident + 1 Enchanted Book (Mending)
 ***
 Crystal Table - 100% chance of table to show up (an item from this table will always appear), 1 item chosen per roll
-* Lapis Lazuli (32) - 30% - 
-
-
+* Lapis Lazuli (32) - 30% - 60 Amethyst
+* Emerald (8) - 20% - 60 Amethyst
+* Diamond (5) - 15% - 60 Amethyst
+* 1 Nether Star - 25% - 60 Amethyst + 1 Dragon Egg
+* Crystal Crate - 10% - 60 Amethyst + 1 Dragon Egg
 ***
-Titles Table - 80% chance of table to show up, 1 item chosen per roll
-
-
-There is a chance that the Wandering Trader will sell heads of players that have joined the server. They will only pull from a pool of players that have connected within the last 30 days, as a measure to not pull heads of inactive players.
-
-There is a randomized chance that the Wandering Trader will offer a trade of 1 to 6 microblocks, small skinned player heads of a specific block. These are decorative only, and cannot be used practically in any way.
+Odds and Ends Table - 80% chance of table to show up, 1 item chosen per roll
+* Tight Spring - 20% - 1 Prismatic Rod
+* Volcanic Fragment - 20% - 30 Crying Obsidian + 1 Dragon Egg
+* Budding Amethyst (2) - 20% - 1 Quintessence + 1 Netherstar
+* Gemini Compounder - 20% - 1 Honeypot + 30 Emerald Blocks
+* Tessa's Voidripper - 20% - 1 Ancient Bone
+***
+Titles Table - 50% chance of table to show up, 1 item chosen per roll
+* Magister Title Token - 50% - 1 Unbinding Matrix + 1 Cosmit's Void Navigator
+* Emerald Title Token - 50% - 1 Scroll of Learning + 1 Gemini Compounder
+***
+Player Heads Table - 100% chance of table to show up, 2 heads chosen per roll
+* There is a chance that the Wandering Trader will sell heads of players that have joined the server. They will only pull from a pool of players that have connected within the last 30 days, as a measure to not pull heads of inactive players.
+***
+Microblocks Table - 100% chance of table to show up, 1 - 6 items chosen per roll
+* There is a chance that the Wandering Trader will offer a trade of 1 to 6 microblocks, small custom player heads of a specific block. These are decorative only, and cannot be used practically in any way.
