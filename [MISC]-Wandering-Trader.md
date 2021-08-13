@@ -24,12 +24,14 @@ Crystal Table - 100% chance of table to show up (an item from this table will al
 * 1 Nether Star - 25% - 60 Amethyst + 1 Dragon Egg
 * Crystal Crate - 10% - 60 Amethyst + 1 Dragon Egg
 ***
-Odds and Ends Table - 80% chance of table to show up, 1 item chosen per roll
+Odds and Ends Table - 80% chance of table to show up, 2 items chosen per roll
 * Tight Spring - 20% - 1 Prismatic Rod
 * Volcanic Fragment - 20% - 30 Crying Obsidian + 1 Dragon Egg
 * Budding Amethyst (2) - 20% - 1 Quintessence + 1 Netherstar
-* Gemini Compounder - 20% - 1 Honeypot + 30 Emerald Blocks
-* Tessa's Voidripper - 20% - 1 Ancient Bone
+* Gemini Compounder - 10% - 1 Honeypot + 30 Emerald Blocks
+* Tessa's Voidripper - 10% - 1 Ancient Bone
+* Scroll of Direction - 10% - 1 Brose's Paxel + 1 Unbinding Matrix
+* Scroll of Teleportation - 10% - 1 Living Net + 1 Void Compactor
 ***
 Titles Table - 50% chance of table to show up, 1 item chosen per roll
 * Magister Title Token - 50% - 1 Unbinding Matrix + 1 Cosmit's Void Navigator
