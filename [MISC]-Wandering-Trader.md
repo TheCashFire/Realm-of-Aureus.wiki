@@ -1,6 +1,7 @@
-The Wandering Trader has been given an alternate task in order to make them more interesting. Approximately once per hour, the Wandering Trader's inventory will change, resulting in a different inventory loadout of what the trader is actually selling as well as refreshed item limits on trades that have them. 
+The Wandering Trader has been given an alternate trade inventory in order to make them more useful. Once per hour, the traders inventory will refresh, resulting in a different loadout of trade goods as well as reset global item limits on each trade.
 
 There are certain drop tables that are rolled each hour, and a certain number of drops from each table that are given to the trader. Each is listed below, with its chance to be chosen for a roll;
+
 ***
 Rare Item Drop Table - 50% chance for the table to show up, 1 item chosen per roll
 * Cheezy Crate - 20% - 5 Dragon Eggs + 5 Nether Stars
