@@ -30,11 +30,10 @@ Tags in the wiki are currently marked as follows:
 * [TRNK] - Trinkets
 * [UTIL] - Utility items, QOL items
 * [TOKN] - Title tokens
-* [KEYS] - Crate Keys
 * [CRTE] - Crates
 * [SCRL] - Scrolls
 * [MISC] - Other items that do not fit into these categories
 
 **Trailing Tags**
 * [!] - General Knowledge about a specific area
-* [B] - Indicates an item that can only be obtained through a contest or as a prize
+* [B] - Indicates items of the highest tier
