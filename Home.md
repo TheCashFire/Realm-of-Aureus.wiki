@@ -36,4 +36,4 @@ Tags in the wiki are currently marked as follows:
 
 **Trailing Tags**
 * [!] - General Knowledge about a specific area
-* [B] - Indicates items of the highest tier
+* [B] - Item is Unbreakable
