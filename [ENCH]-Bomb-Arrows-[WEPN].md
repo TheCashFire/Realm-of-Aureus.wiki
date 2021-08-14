@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/cnoenWH.png)
 ***
-The Bomb Arrows enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (%level% * 3)% chance to activate when an arrow is fired. On a successful roll, a block of primed TNT will be launched with the same trajectory in place of the arrow. This TNT acts as a normal block of primed TNT will all the same effects. This enchantment may be added to bows and crossbows only.
+The Bomb Arrows enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (%level% * 3)% chance to activate when an arrow is fired. On a successful roll, a block of primed TNT will be launched with the same trajectory in place of the arrow. This TNT acts as a normal block of primed TNT will all the same effects. The higher the enchantment, the lower the fuse timer on the bomb. The formula for the bomb ticks is (100 - %level% * 10), meaning that at level 1, the fuse timer is 4.5 seconds, while at level 5, the fuse timer is 2.5 seconds. This enchantment may be added to bows and crossbows only.
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Creeper - (1/150) (0.667% / kill)
