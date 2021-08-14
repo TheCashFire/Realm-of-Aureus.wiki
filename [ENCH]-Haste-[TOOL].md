@@ -3,7 +3,7 @@
 The Haste enchantment is a Tier 2 enchantment. It has a maximum level of 3. It has a 100% chance to activate when using a tool, and the formula for effect duration is (%level% * 4.0). The effect level is (%level%). When active, the potion effect Haste will be applied to you for the duration. This makes breaking blocks significantly faster. This enchantment may be added to all tools.
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Silverfish - (1/75) (1.33% / kill)
+* Vex - (1/40) (2.5% / kill)
 
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling a book with a special enchantment is 20%, meaning 1 in 5 books found will have a special enchantment.
 After successfully rolling the 20% chance for a special enchantment, the probability of getting a specific tier book is outlined below;
