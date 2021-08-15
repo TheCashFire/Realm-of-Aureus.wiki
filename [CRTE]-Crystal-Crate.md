@@ -1,4 +1,4 @@
-![](https://i.imgur.com/ut1uvvC.png)
+![](https://i.imgur.com/9kPGIBO.png)
 ***
 The Crystal Crate is a crate that can be opened at the cost of 500 xp (19 levels). Each crate produces one reward from the table below. The list of items this crate drops can be seen below;
 
