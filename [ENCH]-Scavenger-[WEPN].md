@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/Te1vGKt.png)
 ***
-The Scavenger enchantment is a Tier 4 enchantment. It has a maximum level of 5. It has a (20.0 * %level%)% chance to activate when a creature from the list below is killed. When successfully rolled, the creature will drop one of the item associated with it. This enchantment may be added to swords and axes.
+The Scavenger enchantment is a Tier 5 enchantment. It has a maximum level of 5. It has a (20.0 * %level%)% chance to activate when a creature from the list below is killed. When successfully rolled, the creature will drop one of the item associated with it. This enchantment may be added to swords and axes.
 
 The list of creatures and their scavenger drops is seen below;
 * Bee (_Honeycomb_)
