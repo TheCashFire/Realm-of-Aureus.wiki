@@ -14,6 +14,7 @@ It can also be crafted by smelting an Oceanic Dragon Egg in a blast furnace, pro
 
 ***
 Uncut Oceanic Lapis can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
+* Bee's Knees
 * Block of Limitless Cobblestone
 * Block of Limitless Dirt
 * Block of Limitless Grass
@@ -23,10 +24,12 @@ Uncut Oceanic Lapis can be crafted using any of the following items below as the
 * Block of Limitless Soul Sand
 * Block of Limitless Stone
 * Golden Slice
+* Jabbi's Sleemo
 * Looch Cream
 * Lucky Rabbit's Foot
 * Meisner's Dust
 * Notch's Apple
+* Rick's Pickle
 * Tear of Manamune
 * Void Portal Shard
 * Volcanic Fragment
