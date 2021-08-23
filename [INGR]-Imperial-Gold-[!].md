@@ -36,3 +36,4 @@ Raw Imperial Gold Slag can be crafted using any of the following items below as 
 * [Sunwoven Breastplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Sunwoven-Breastplate)
 * [Tavia's Fishing Rod](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Tavia's-Fishing-Rod)
 * [Torek's Boots](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Torek's-Boots)
+* Vira's Mount
