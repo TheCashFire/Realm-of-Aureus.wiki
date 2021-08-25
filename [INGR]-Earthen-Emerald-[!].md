@@ -15,8 +15,10 @@ It can also be crafted by smelting an Earthen Dragon Egg in a blast furnace, pro
 ***
 Uncut Earthen Emerald can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * [A Fool's Errand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-A-Fool's-Errand)
+* Ancient Bone
 * [Backbiter](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Backbiter)
 * [Bloodthirster](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Bloodthirster)
+* Burnished Rod
 * [Crystalline Greaves](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Crystalline-Greaves)
 * [Death's Bardiche](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Death's-Bardiche)
 * [Deev's Penetrator](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Deev's-Penetrator)
@@ -24,7 +26,10 @@ Uncut Earthen Emerald can be crafted using any of the following items below as t
 * [Heartpiercer](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Heartpiercer)
 * [Khalisti's Rapier](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Khalisti's-Rapier)
 * [Mortal Reminder](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Mortal-Reminder)
+* Mossy Branch
 * [Pickaxe of the Divine](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Pickaxe-of-the-Divine)
+* Prismatic Rod
 * [Soulfire Boots](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Soulfire-Boots)
+* The Second Skin
 * [Tight Spring](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Tight-Spring)
 * [Wings of Icarus](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Wings-of-Icarus)
