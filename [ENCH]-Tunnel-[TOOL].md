@@ -1,6 +1,6 @@
-![](https://i.imgur.com/CiaYyZU.png)
+![](https://i.imgur.com/C3sMKWX.png)
 ***
-The Tunnel enchantment is a Tier 3 enchantment. It has a maximum level of 3. It has a 100% chance to activate when mining a block with a pickaxe. When sneaking, the effects of this enchantment are disabled. This enchantment may be added to pickaxes only.
+The Tunnel enchantment is a Tier 4 enchantment. It has a maximum level of 3. It has a 100% chance to activate when mining a block with a pickaxe. When sneaking, the effects of this enchantment are disabled. This enchantment may be added to pickaxes only.
 
 * At level 1, a 1x2 tunnel will be dug. To make the tunnel walkable, the block at head height must be broken. 2 blocks are broken per swing. This is very useful for digging stairs.
 * At level 2, a 3x3 tunnel will be dug, in the shape of a +. 5 blocks are broken per swing.
