@@ -1,6 +1,6 @@
-![](https://i.imgur.com/PFBKkMj.png)
+![](https://i.imgur.com/gKYdtJN.png)
 ***
-The Wealth enchantment is a Tier 5 enchantment. It has a maximum level of 5. It has a (20.0 * %level%)% chance to activate when a block on the effective list is broken. When the enchantment activates, the item corresponding to the block broken below will be dropped. 1 of the item will be dropped unless otherwise specified. This enchantment may be added to pickaxes, shovels, and axes.
+The Wealth enchantment is a Tier 4 enchantment. It has a maximum level of 5. It has a (20.0 * %level%)% chance to activate when a block on the effective list is broken. When the enchantment activates, the item corresponding to the block broken below will be dropped. 1 of the item will be dropped unless otherwise specified. This enchantment may be added to pickaxes, shovels, and axes.
 
 The list of items and their associated drops are seen below;
 * Dirt (_Wheat Seeds_)
