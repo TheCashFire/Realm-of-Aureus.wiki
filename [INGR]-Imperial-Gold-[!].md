@@ -24,6 +24,7 @@ Raw Imperial Gold Slag can be crafted using any of the following items below as 
 * [Diana's Snowshoes](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Diana's-Snowshoes)
 * [Guthen's Chestplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Guthen's-Chestplate)
 * [Katril's Coif](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Katril's-Coif)
+* Large Feather
 * [Merethiel's Spear](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Merethiel's-Spear)
 * [Oi's Eye](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Oi's-Eye)
 * [Phantom's Wing](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Phantom's-Wing)
