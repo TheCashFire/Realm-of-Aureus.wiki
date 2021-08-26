@@ -6,6 +6,7 @@ A Tier 2 XP Bottle is crafted using 9 Tier 1 XP Bottles. It compacts experience 
 
 ***
 Experience Bottles can be obtained from all of the following creatures;
+* Axolotl
 * Bat
 * Bee
 * Cat
@@ -21,6 +22,8 @@ Experience Bottles can be obtained from all of the following creatures;
 * Evoker
 * Fox
 * Ghast
+* Glowsquid
+* Goat
 * Guardian
 * Hoglin
 * Horse
