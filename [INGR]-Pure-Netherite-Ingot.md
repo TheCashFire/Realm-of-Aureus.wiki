@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/naQDPYb.png)
 
 ***
-A Pure Netherite Ingot is the Tier 6 Material. It is uncraftable, but can be used to upgrade a short list of Tier 5 items, including;
+A Pure Netherite Ingot is the Tier 6 material. It is uncraftable, but can be used to upgrade a short list of Tier 5 items, including;
 
 * [Helm of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Helm-of-Neezniot)
 * [Ancient Greatplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Ancient-Greatplate)
