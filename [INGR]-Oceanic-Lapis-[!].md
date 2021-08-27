@@ -22,14 +22,14 @@ Uncut Oceanic Lapis can be crafted using any of the following items below as the
 * [Block of Limitless Red Sand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Red-Sand)
 * [Block of Limitless Sand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Sand)
 * [Block of Limitless Soul Sand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Soul-Sand)
-* Block of Limitless Stone
-* Golden Slice
-* Jabbi's Sleemo
-* Looch Cream
-* Lucky Rabbit's Foot
-* Meisner's Dust
-* Notch's Apple
-* Rick's Pickle
-* Tear of Manamune
-* Void Portal Shard
-* Volcanic Fragment
+* [Block of Limitless Stone](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Stone)
+* [Golden Slice](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Golden-Slice)
+* [Jabbi's Sleemo](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Jabbi's-Sleemo)
+* [Looch Cream](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Looch-Cream)
+* [Lucky Rabbit's Foot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Lucky-Rabbit's-Foot)
+* [Meisner's Dust](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Meisner's-Dust)
+* [Notch's Apple](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Notch's-Apple)
+* [Rick's Pickle](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Rick's-Pickle)
+* [Tear of Manamune](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Tear-of-Manamune)
+* [Void Portal Shard](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Void-Portal-Shard)
+* [Volcanic Fragment](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Volcanic-Fragment)
