@@ -24,7 +24,7 @@ Raw Imperial Gold Slag can be crafted using any of the following items below as 
 * [Diana's Snowshoes](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Diana's-Snowshoes)
 * [Guthen's Chestplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Guthen's-Chestplate)
 * [Katril's Coif](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Katril's-Coif)
-* Large Feather
+* [Large Feather](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Large-Feather)
 * [Merethiel's Spear](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Merethiel's-Spear)
 * [Oi's Eye](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Oi's-Eye)
 * [Phantom's Wing](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Phantom's-Wing)
@@ -37,4 +37,4 @@ Raw Imperial Gold Slag can be crafted using any of the following items below as 
 * [Sunwoven Breastplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Sunwoven-Breastplate)
 * [Tavia's Fishing Rod](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Tavia's-Fishing-Rod)
 * [Torek's Boots](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Torek's-Boots)
-* Vira's Mount
+* [Vira's Mount](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Vira's-Mount)
