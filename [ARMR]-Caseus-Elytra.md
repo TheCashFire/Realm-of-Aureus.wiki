@@ -1,4 +1,4 @@
-![](https://i.imgur.com/lQFzQNI.png)
+![](https://i.imgur.com/ZWQdkk6.png)
 ***
 The Caseus Elytra is the highest level uncraftable elytra in the game. It is the best elytra to have in every situation, and thanks to its impressive 5 heart max health boost, it is the highest max health boosting elytra in the game. Its armor values rival that of a diamond chestplate.
 
