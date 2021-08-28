@@ -1,4 +1,4 @@
-![](https://i.imgur.com/iPyOWzI.png)
+![](https://i.imgur.com/1KIb0Vc.png)
 ***
 A Crystal Hoe is an unbreakable variant of the diamond hoe. It is otherwise unmodified, and acts as an unbreakable template to construct your own tool with. 
 
