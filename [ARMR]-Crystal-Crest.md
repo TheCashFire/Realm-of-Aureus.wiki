@@ -1,4 +1,4 @@
-![](https://i.imgur.com/JyurYTT.png)
+![](https://i.imgur.com/3gOq5uu.png)
 ***
 Crystal Crests are an unbreakable form of a regular diamond chestplate. It is similar in every way, except for the fact that it is entirely unbreakable. It can be enchanted, upgraded, and used without having its unbreakable status removed.
 
