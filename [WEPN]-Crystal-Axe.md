@@ -1,4 +1,4 @@
-![](https://i.imgur.com/ygZmRyn.png)
+![](https://i.imgur.com/KdJxVh0.png)
 ***
 A Crystal Axe is an unbreakable variant of the diamond axe. It is otherwise unmodified, and acts as an unbreakable template to construct your own weapon with. 
 
