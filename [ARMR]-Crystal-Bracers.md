@@ -1,4 +1,4 @@
-![](https://i.imgur.com/9uOiwzH.png)
+![](https://i.imgur.com/y6jiTdf.png)
 ***
 Crystal Bracers are an unbreakable form of regular diamond boots. It is similar in every way, except for the fact that it is entirely unbreakable. It can be enchanted, upgraded, and used without having its unbreakable status removed.
 
