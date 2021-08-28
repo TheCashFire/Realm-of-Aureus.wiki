@@ -4,12 +4,12 @@ Information on any custom item, enchantment, or other special process can be fou
 
 For reference, the rarity scale is as follows;
 * Unspecial - White
-* Common - Lime Green
-* Uncommon - Pink
-* Rare - Red
-* Epic - Yellow
-* Legendary - Gold
-* Artifact - Light Blue
+* Common (T1) - Lime Green
+* Uncommon (T2) - Pink
+* Rare (T3) - Red
+* Epic (T4) - Yellow
+* Legendary (T5) - Gold
+* Artifact (T6) - Light Blue
 
 Happy Crafting!
 
@@ -24,8 +24,8 @@ Tags in the wiki are currently marked as follows:
 **Preceding Tags**
 * [ENCH] - Enchantments (Enchanted Books)
 * [INGR] - Ingredient, Material, Catalyst
-* [WEPN] - Weapons (Sword, Bow, Crossbow, Shield, Axe, Pickaxe, Shovel, Hoe, Trident, Shield)
-* [TOOL] - Tools (Axe, Pickaxe, Shovel, Hoe, Shears)
+* [WEPN] - Weapons (Sword, Bow, Crossbow, Shield, Battleaxe, Pickaxe, Shovel, Hoe, Trident, Shield)
+* [TOOL] - Tools (Axe, Pickaxe, Shovel, Hoe, Shears, Fishing Rod)
 * [ARMR] - Armors (Helmet, Chestplate, Leggings, Boots, Elytra)
 * [TRNK] - Trinkets
 * [UTIL] - Utility items, QOL items
@@ -36,4 +36,3 @@ Tags in the wiki are currently marked as follows:
 
 **Trailing Tags**
 * [!] - General Knowledge about a specific area
-* [B] - Item is Unbreakable/Upgraded
