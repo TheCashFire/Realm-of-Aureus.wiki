@@ -1,4 +1,4 @@
-![](https://i.imgur.com/wnQWrqh.png)
+![](https://i.imgur.com/mgrP6L1.png)
 ***
 Crystal Helmets are an unbreakable form of a regular diamond helmet. It is similar in every way, except for the fact that it is entirely unbreakable. It can be enchanted, upgraded, and used without having its unbreakable status removed.
 
