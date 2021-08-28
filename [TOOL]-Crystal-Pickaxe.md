@@ -1,4 +1,4 @@
-![](https://i.imgur.com/9WyJkwx.png)
+![](https://i.imgur.com/Rs2Oan5.png)
 ***
 A Crystal Pickaxe is an unbreakable variant of the diamond pickaxe. It is otherwise unmodified, and acts as an unbreakable template to construct your own tool with. 
 
