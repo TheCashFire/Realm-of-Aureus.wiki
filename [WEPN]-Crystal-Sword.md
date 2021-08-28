@@ -1,4 +1,4 @@
-![](https://i.imgur.com/i46bliq.png)
+![](https://i.imgur.com/gJnUlRC.png)
 ***
 A Crystal Sword is an unbreakable variant of the diamond sword. It is otherwise unmodified, and acts as an unbreakable template to construct your own weapon with. 
 
