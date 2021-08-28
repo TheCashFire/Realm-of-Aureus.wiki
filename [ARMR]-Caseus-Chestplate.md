@@ -1,4 +1,4 @@
-![](https://i.imgur.com/kSdzFx3.png)
+![](https://i.imgur.com/n0K2oqU.png)
 ***
 The Caseus Chestplate is the highest level uncraftable armor in the game. It is the best chestplate to have in almost every situation, and despite its golden hue, it is unbreakable. Its default armor values rival that of netherite armor at its highest tier, and it retains the knockback resistance of netherite.
 
