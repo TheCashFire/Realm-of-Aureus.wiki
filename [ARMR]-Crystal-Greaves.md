@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Yv6HWz4.png)
+![](https://i.imgur.com/0I7k46E.png)
 ***
 A Crystal Greaves is a unbreakable form of the regular diamond leggings. It is similar in every way, except for the fact that it is entirely unbreakable. It can be enchanted, upgraded, and used without having its unbreakable status removed.
 
