@@ -1,4 +1,4 @@
-![](https://i.imgur.com/1GwBHcl.png)
+![](https://i.imgur.com/8VFh84F.png)
 ***
 The Caseus Bracers are the highest level uncraftable armor in the game. It is the best pair of boots to have in almost every situation, and despite its golden hue, it is unbreakable. Its default armor values rival that of netherite armor at its highest tier, and it retains the knockback resistance of netherite.
 
