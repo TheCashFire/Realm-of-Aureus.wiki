@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Z4DFSdX.png)
+![](https://i.imgur.com/0G9S2DV.png)
 ***
 A Diadem of the Stars is a Tier 1 golden helmet. It can be used to craft [Raw Stygian Iron](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D).
 
