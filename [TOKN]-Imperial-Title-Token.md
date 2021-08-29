@@ -1,4 +1,4 @@
-![](https://i.imgur.com/LitmDoC.png)
+![](https://i.imgur.com/0u8IPpd.png)
 ***
 The Imperial Title Token is a consumable item that will grant the user access to the Imperial Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again.
 
