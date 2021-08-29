@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/WGFvvSx.png)
 ***
-A Tier 1 XP Bottle is crafted using 9 regular Bottles o' Experience. It compacts experience down to a single, one-click item, saving the user time in gaining experience. It also allows the sale of XP, as nearly all creatures drop enchanting experience in the form of bottles.
+A Tier 1 XP Bottle is crafted using 9 regular Bottles o' Enchanting. It compacts experience down to a single, one-click item, saving the user time in gaining experience. It also allows the sale of XP, as nearly all creatures drop enchanting experience in the form of bottles.
 
 ![](https://i.imgur.com/geVjju8.png)
 
