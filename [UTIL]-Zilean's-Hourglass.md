@@ -1,6 +1,6 @@
-![](https://i.imgur.com/CMVqKZg.png)
+![](https://i.imgur.com/V34XEjy.png)
 ***
-Zilean's Hourglass is the upgraded form of Zilean's Timewinder. Similarly to Zilean's Timewinder, this new tool will grant 60 xp points every minute for 10 minutes before needing to be reactivated. This is best used passively when performing other tasks. 
+Zilean's Hourglass is the upgraded form of Zilean's Timewinder. Similarly to Zilean's Timewinder, this new tool will grant 75 xp points every minute for 10 minutes before needing to be reactivated. At the end of the cycle, it will grant a double burst of 75 xp, for a total of 150. This is best used passively when performing other tasks. 
 
 ***
 
@@ -13,4 +13,4 @@ It can be crafted using the following recipe;
 * 1 [Zilean's Timewinder](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Zilean's-Timewinder)
 
 ***
-The ingredients required can be obtained from an [Uncommon Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Uncommon-Crate).
+This item's catalyst component can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
