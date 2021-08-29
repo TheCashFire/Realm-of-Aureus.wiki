@@ -11,3 +11,5 @@ To craft a Zilean's Timewinder, use the crafting placement below. The required i
 * 2 [Imperial Gold Ingots](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D)
 * 1 [Earthen Emerald](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D)
 * 1 Clock
+
+This item can be upgraded into a [Zilean's Timewinder (U)](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Zilean's-Timewinder-(Upgraded)).
