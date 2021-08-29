@@ -1,4 +1,4 @@
-![](https://i.imgur.com/iHMEhZA.png)
+![](https://i.imgur.com/LoOVW9V.png)
 ***
 Joehn's Whip is a Tier 1 fishing rod. It can be used to craft [Raw Stygian Iron](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D).
 
