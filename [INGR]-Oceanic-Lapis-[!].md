@@ -26,6 +26,7 @@ Uncut Oceanic Lapis can be crafted using any of the following items below as the
 * [Brose's Paxel](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Brose's-Paxel)
 * [Golden Slice](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Golden-Slice)
 * [Jabbi's Sleemo](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Jabbi's-Sleemo)
+* [Living Net](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Living-Net)
 * [Looch Cream](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Looch-Cream)
 * [Lucky Rabbit's Foot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Lucky-Rabbit's-Foot)
 * [Meisner's Dust](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Meisner's-Dust)
