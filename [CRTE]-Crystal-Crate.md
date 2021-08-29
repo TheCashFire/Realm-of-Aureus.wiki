@@ -12,7 +12,7 @@ The Crystal Crate is a crate that can be opened at the cost of 500 xp (19 levels
 * [Crystal Greaves](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Crystal-Greaves) (8% / roll)
 * [Crystal Bracers](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Crystal-Bracers) (8% / roll)
 * [Tessa's Voidripper](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Tessa's-Voidripper) (8% / roll)
-* [Crystal Title Token](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOKN%5D-Crystal-Title-Token) (20% / roll)
+* [Crystal Title Token](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOKN%5D-Title-Token-(Crystal)) (20% / roll)
 
 ***
 This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
