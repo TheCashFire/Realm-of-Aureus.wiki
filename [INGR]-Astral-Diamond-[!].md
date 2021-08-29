@@ -18,7 +18,6 @@ Uncut Astral Diamond can be crafted using any of the following items below as th
 * [Chrysalis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Chrysalis)
 * [Eldritch Crossbow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Eldritch-Crossbow)
 * [Helm of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Helm-of-Neezniot)
-* [Living Net](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Living-Net)
 * [Malachai's Pickaxe](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Malachai's-Pickaxe)
 * [Tassets of the Solari](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Tassets-of-the-Solari)
 * [Trident of Oceanus](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Trident-of-Oceanus)
