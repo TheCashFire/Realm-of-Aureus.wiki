@@ -1,4 +1,4 @@
-![](https://i.imgur.com/WU7UDCK.png)
+![](https://i.imgur.com/ptjiOlL.png)
 ***
 The Magister Title Token is a consumable item that will grant the user access to the Magister Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again.
 
