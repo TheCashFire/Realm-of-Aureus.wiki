@@ -1,4 +1,4 @@
-![](https://i.imgur.com/z7EmXc8.png)
+![](https://i.imgur.com/3pDETxU.png)
 ***
 The Earthen Title Token is a consumable item that will grant the user access to the Earthen Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again.
 
