@@ -1,4 +1,4 @@
-![](https://i.imgur.com/fSp9i3o.png)
+![](https://i.imgur.com/6EDLcQK.png)
 ***
 The WitchBane Title Token is an uncraftable token unlock that will grant the consumer the WitchBane Title in the /titles menu.
 
