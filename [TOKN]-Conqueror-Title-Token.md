@@ -1,4 +1,4 @@
-![](https://i.imgur.com/U0Yws7i.png)
+![](https://i.imgur.com/57wTZF2.png)
 ***
 The Conqueror Title Token is a consumable item that will grant the user access to the Conqueror Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again. 
 
