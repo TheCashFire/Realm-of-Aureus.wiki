@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Vy5y3vJ.png)
+![](https://i.imgur.com/fTFNElK.png)
 ***
 Ryker's Clogad is an old helmet that allows the user to fly slowly for 2 minutes. It has a 2 minute 30 second cooldown. When in use, user flying and walking speed is set to 0.5, whereas the normal speed is 1.0. At the end of use, both walking and flying speeds are returned to 1.0.
 
