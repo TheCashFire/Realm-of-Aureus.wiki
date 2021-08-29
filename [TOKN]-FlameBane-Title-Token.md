@@ -1,4 +1,4 @@
-![](https://i.imgur.com/gaBsRjj.png)
+![](https://i.imgur.com/5VcAoYk.png)
 ***
 The FlameBane Title Token is an uncraftable token unlock that will grant the consumer the FlameBane Title in the /titles menu.
 
