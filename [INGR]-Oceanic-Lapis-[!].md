@@ -23,6 +23,7 @@ Uncut Oceanic Lapis can be crafted using any of the following items below as the
 * [Block of Limitless Sand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Sand)
 * [Block of Limitless Soul Sand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Soul-Sand)
 * [Block of Limitless Stone](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Stone)
+* [Brose's Paxel](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Brose's-Paxel)
 * [Golden Slice](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Golden-Slice)
 * [Jabbi's Sleemo](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Jabbi's-Sleemo)
 * [Looch Cream](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Looch-Cream)
