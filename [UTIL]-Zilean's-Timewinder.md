@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/0AYmeEQ.png)
 ***
-Zilean's Timewinder is a utility item that will periodically grant you experience points when used. It has a 3 minute cooldown, and grants 75 xp per use.
+Zilean's Timewinder is a utility item that will periodically grant you experience points when used. It has a 3 minute cooldown, and grants 75 XP per use.
 
 ***
 
