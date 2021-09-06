@@ -37,6 +37,10 @@ Titles Table - 50% chance of table to show up, 1 item chosen per roll
 * Magister Title Token - 50% - 1 Unbinding Matrix + 1 Cosmit's Void Navigator
 * Emerald Title Token - 50% - 1 Scroll of Learning + 1 Gemini Compounder
 ***
+Reroll Table - 100% chance of table to show up, 1 item chosen per roll
+* Crystal Crate - 50% - 2 Title Tokens (Crystal)
+* Caseus Crate - 50% - 2 Title tokens (Caseus)
+***
 Player Heads Table - 100% chance of table to show up, 2 heads chosen per roll
 * There is a chance that the Wandering Trader will sell heads of players that have joined the server. They will only pull from a pool of players that have connected within the last 30 days, as a measure to not pull heads of inactive players.
 ***
