@@ -18,11 +18,11 @@ Tools Table - 80% chance of table to show up, 1 item chosen per roll
 * Masterwork Trident - 20% - 1 Trident + 1 Enchanted Book (Mending)
 ***
 Crystal Table - 100% chance of table to show up (an item from this table will always appear), 1 item chosen per roll
-* Lapis Lazuli (32) - 30% - 60 Amethyst
-* Emerald (8) - 20% - 60 Amethyst
-* Diamond (5) - 15% - 60 Amethyst
-* 1 Nether Star - 25% - 60 Amethyst + 1 Dragon Egg
-* Crystal Crate - 10% - 60 Amethyst + 1 Dragon Egg
+* Lapis Lazuli (32) - 30% - 60 Amethyst Shards
+* Emerald (8) - 20% - 60 Amethyst Shards
+* Diamond (5) - 15% - 60 Amethyst Shards
+* 1 Nether Star - 25% - 60 Amethyst Shards + 1 Dragon Egg (V)
+* Crystal Crate - 10% - 60 Amethyst Shards + 1 Dragon Egg (V)
 ***
 Odds and Ends Table - 80% chance of table to show up, 2 items chosen per roll
 * Tight Spring - 20% - 1 Prismatic Rod
