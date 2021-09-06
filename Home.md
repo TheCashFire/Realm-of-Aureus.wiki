@@ -1,4 +1,4 @@
-Welcome to the Cheezy Craft 4 Wiki!
+Welcome to the Aureus Wiki!
 
 Information on any custom item, enchantment, or other special process can be found here, by searching for its name in the search box on the right. If you come across any errors or believe something is missing, please let TheCashFire (ign: Divine_Mine) know.
 
