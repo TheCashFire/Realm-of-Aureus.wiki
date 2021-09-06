@@ -11,12 +11,19 @@ For reference, the rarity scale is as follows;
 * Legendary (T5) - Gold
 * Artifact (T6) - Light Blue
 
-Happy Crafting!
+Some items may also have a colored (+) preceding them. Each color means something different:
+* Red (+) - Consumable item
+* Gold (+) - Item with a special effect or reuseable ability
+* Blue (+) - Item is unbreakable
+* Magenta (+) - Item is one of a kind
+* Green (+) - Item is only obtainable through administrative gifting
+
+Hope you enjoy your stay!
 
 ***
-Store - store.cheezycraft.net
+Store - store.aureusmc.net
 
-Server IP - cheezycraft.net
+Server IP - play.aureusmc.net
 ***
 
 Tags in the wiki are currently marked as follows:
