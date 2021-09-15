@@ -1,6 +1,6 @@
-![](https://i.imgur.com/opPNpEv.png)
+![](https://i.imgur.com/86rzok7.png)
 ***
-Zilean's Timewinder (Upgraded) is the upgraded form of [Zilean's Timewinder](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Zilean's-Timewinder). Unlike Zilean's Timewinder, this device will passively grant the owner 50 XP every 2 minutes so long as the item is somewhere in the inventory or hands. It will only grant XP points up to level 30, where the player will need to use some XP before it will grant any more. This is best used passively when performing other tasks.
+Zilean's Timewinder (Upgraded) is the upgraded form of [Zilean's Timewinder](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Zilean's-Timewinder). This devices ability, Time Warp, will passively grant the owner 50 XP every 2 minutes so long as the item is somewhere in the inventory or hands. It will only grant XP points up to level 30, where the player will need to use some XP before it will grant any more. This is best used passively when performing other tasks.
 
 ***
 
