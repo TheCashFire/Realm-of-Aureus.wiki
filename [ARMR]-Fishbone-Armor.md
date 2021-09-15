@@ -5,4 +5,4 @@ Fishbone Armor is a Tier 1 chainmail chestplate. It can be used to craft [Raw St
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Creeper - (1/150) (0.667% / kill)
+* Cod - (1/150) (0.667% / kill)
