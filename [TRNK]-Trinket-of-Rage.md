@@ -1,6 +1,6 @@
-![](https://i.imgur.com/nwNmEeZ.png)
+![](https://i.imgur.com/WjdN5kN.png)
 ***
-A Trinket of Rage is an enchanted item that grants the user an infinite-use potion with a short cooldown. The cooldown on a Trinket of Rage is 2 minutes, and it applies 2 minutes of the Strength I potion effect.
+A Trinket of Rage is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Rage is 125 seconds, or 5 seconds longer than the duration of the potion. When activated, it applies 2 minutes of the Strength I potion effect. After 50 uses, it will crumble to dust.
 
 To craft a Trinket of Rage, use the crafting placement below. The required ingredients are;
 * 1 Potion of Strength I, 3:00 variant
