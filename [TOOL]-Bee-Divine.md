@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/6Uspmom.png)
 ***
-The Bee Divine is a magic wand capable of spawning a bee. It has a cooldown of 45 seconds, and will spawn the creature at your location 1 second after being activated.
+The Bee Divine is a magic wand capable of spawning a bee where you are standing when activated. It has a cooldown of 30 seconds, and 100 initial charges. Once out of charges, the item will crumble to dust.
 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
