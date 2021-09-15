@@ -12,11 +12,12 @@ For reference, the rarity scale is as follows;
 * Artifact (T6) - Light Blue
 
 Some items may also have a colored (+) preceding them. Each color means something different:
-* Red (+) - Consumable item
+* Red (+) - Consumable item, Item that degrades to dust
 * Gold (+) - Item with a special effect or reuseable ability
 * Blue (+) - Item is unbreakable
 * Magenta (+) - Item is one of a kind
 * Green (+) - Item is only obtainable through administrative gifting
+* White (+) - ???
 
 Hope you enjoy your stay!
 
