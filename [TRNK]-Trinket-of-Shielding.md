@@ -1,6 +1,6 @@
-![](https://i.imgur.com/mOo8wAI.png)
+![](https://i.imgur.com/Gku4bPu.png)
 ***
-A Trinket of Shielding is an enchanted item that grants the user an infinite-use potion with a short cooldown. The cooldown on a Trinket of Shielding is 4 minutes, and it applies 2 minutes of the Absorption and Glowing potion effects; The Absorption grants 10 hearts of bonus health.
+A Trinket of Shielding is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Shielding is 240 seconds. When activated, it applies 2 minutes of the Absorption potion effect, effectively granting 6 hearts of non-regenerative bonus health, and 2 minutes of the Glowing potion effect. After 50 uses, it will crumble to dust.
 
 To craft a Trinket of Shielding, use the crafting placement below. The required ingredients are;
 * 1 Bottle of [Felix Felicis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Felix-Felicis)
@@ -10,3 +10,5 @@ To craft a Trinket of Shielding, use the crafting placement below. The required 
 * 1 [Earthen Binding Stone](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Binding-Stone-%5B!%5D)
 
 ![](https://i.imgur.com/HCUhbY2.png)
+
+This item can be upgraded into the [Trinket of Shielding (U)](https://github.com/TheCashFire/Aureus/wiki/%5BTRNK%5D-Trinket-of-Shielding-(Upgraded)).
