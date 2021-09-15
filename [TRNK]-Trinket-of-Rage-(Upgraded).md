@@ -1,6 +1,6 @@
-![](https://i.imgur.com/9P6TfHP.png)
+![](https://i.imgur.com/FPCa319.png)
 ***
-A Trinket of Rage (Upgraded) is an enchanted item that grants the user an infinite-use potion with a short cooldown. The cooldown on a Trinket of Life (Upgraded) is 3 minutes, and it applies Strength 2 potion effect for 3 minutes.
+A Trinket of Rage (U) is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Rage (U) is 185 seconds, or 5 seconds longer than the duration of the potion. When activated, it applies 3 minutes of the Strength II potion effect. After 80 uses, it will crumble to dust.
 
 ***
 
