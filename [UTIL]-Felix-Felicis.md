@@ -4,4 +4,4 @@ A Bottle of Felix Felicis is an ingredient used in the [Trinket of Shielding](ht
 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
-* Fishing (with a rod) - (1/300) (0.333% chance / successful catch)
+* Fishing (with a rod) - (1/1000) (0.1% chance / successful catch)
