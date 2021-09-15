@@ -1,12 +1,12 @@
-![](https://i.imgur.com/ph3a67q.png)
+![](https://i.imgur.com/jvOXPr0.png)
 ***
-A Trinket of Shielding (Upgraded) is an enchanted item that grants the user an infinite-use potion with a short cooldown. The cooldown on a Trinket of Shielding (Upgraded) is 5 minutes, and it applies the Glowing and Absorption potion effect for 3 minutes. It grants the user 15 hearts of temporary, non-regenerative health.
+A Trinket of Shielding (U) is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Shielding (U) is 360 seconds. When activated, it applies 3 minutes of the Absorption potion effect, effectively granting 10 hearts of non-regenerative bonus health, and 3 minutes of the Glowing potion effect. After 80 uses, it will crumble to dust.
 
 ***
 
 To craft a Trinket of Shielding (Upgraded), use the crafting placement below. The required ingredients are;
 
-* 1 [Trinket of Shielding](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTRNK%5D-Trinket-of-Shielding)
+* 1 [Trinket of Shielding](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTRNK%5D-Trinket-of-Shielding) (Unused, full charge required)
 * 1 [Oceanic Lapis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Oceanic-Lapis-%5B!%5D)
 * 1 [Volcanic Fragment](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Volcanic-Fragment)
 
