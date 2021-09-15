@@ -2,6 +2,7 @@ A Mysterious Tome is a rare book capable of revealing a random unique enchantmen
 
 ***
 ![](https://i.imgur.com/wYRKPc4.png)
+
 Tier I Tomes have an equal chance of turning into the following enchantments;
 * Bane of Netherspawn
 * Blindness
@@ -21,6 +22,7 @@ Tier I Tomes have an equal chance of turning into the following enchantments;
 * Wise
 
 ![](https://i.imgur.com/UjmkLUb.png)
+
 Tier II Tomes have an equal chance of turning into the following enchantments;
 * Blast
 * Fireball
@@ -40,6 +42,7 @@ Tier II Tomes have an equal chance of turning into the following enchantments;
 * Wither
 
 ![](https://i.imgur.com/uxQBGtD.png)
+
 Tier III Tomes have an equal chance of turning into the following enchantments;
 * Bomb Arrows
 * Disarm
@@ -50,6 +53,7 @@ Tier III Tomes have an equal chance of turning into the following enchantments;
 * Withered Arrows
 
 ![](https://i.imgur.com/TWK7PVe.png)
+
 Tier IV Tomes have an equal chance of turning into the following enchantments;
 * Compact
 * Tunnel
@@ -57,6 +61,7 @@ Tier IV Tomes have an equal chance of turning into the following enchantments;
 * Wealth
 
 ![](https://i.imgur.com/yPlQSwF.png)
+
 Tier V Tomes have an equal chance of turning into the following enchantments;
 * Explosive Arrows
 * Genesis
