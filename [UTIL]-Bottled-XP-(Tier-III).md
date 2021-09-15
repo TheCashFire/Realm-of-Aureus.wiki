@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/2Z5xS8y.png)
 ***
-A Tier 3 XP Bottle is crafted using 9 Tier 2 XP Bottles. It compacts experience down to a single, one-click item, saving the user time in gaining experience. It also allows the sale of XP, as nearly all creatures drop enchanting experience in the form of bottles.
+Bottled XP (Tier III) is crafted using 9 [Bottled XP (Tier II)](https://github.com/TheCashFire/Aureus/wiki/%5BUTIL%5D-Bottled-XP-(Tier-II)). It compacts experience down to a single, one-click item, saving the user time in gaining experience. It also allows the sale of XP, as nearly all creatures drop enchanting experience in the form of bottles.
 
 ![](https://i.imgur.com/geVjju8.png)
 
