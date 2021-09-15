@@ -10,3 +10,5 @@ To craft a Trinket of Rage, use the crafting placement below. The required ingre
 * 1 [Earthen Binding Stone](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Binding-Stone-%5B!%5D)
 
 ![](https://i.imgur.com/P12xM0O.png)
+
+This item can be upgraded into the [Trinket of Rage (U)](https://github.com/TheCashFire/Aureus/wiki/%5BTRNK%5D-Trinket-of-Rage-(Upgraded)).
