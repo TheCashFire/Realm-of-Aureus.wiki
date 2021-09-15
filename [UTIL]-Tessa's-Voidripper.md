@@ -1,6 +1,6 @@
-![](https://i.imgur.com/YvgT3yF.png)
+![](https://i.imgur.com/1XHQ5PV.png)
 ***
-Tessa's Voidripper is a tool that will grant the user a wither skull every 5 minutes. This is best used passively when performing other tasks. 
+Tessa's Voidripper is a tool that will grant the user a wither skull every 5 minutes through the use of the ability Starfire. Each activation costs 3 diamonds, and if the user does not have 3 diamonds on them at the time of activation, a failure message will prompt and no charges will be taken. After 60 skulls are produced, the item will degrade to dust. This is best used passively when performing other tasks. 
 
 ***
 
