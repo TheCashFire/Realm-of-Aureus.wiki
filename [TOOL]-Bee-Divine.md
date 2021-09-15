@@ -1,4 +1,4 @@
-![](https://i.imgur.com/6Uspmom.png)
+![](https://i.imgur.com/tqwaksN.png)
 ***
 The Bee Divine is a magic wand capable of spawning a bee where you are standing when activated. It has a cooldown of 30 seconds, and 100 initial charges. Once out of charges, the item will crumble to dust.
 
