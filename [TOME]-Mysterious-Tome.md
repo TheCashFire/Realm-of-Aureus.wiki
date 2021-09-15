@@ -20,6 +20,7 @@ Tier I Tomes have an equal chance of turning into the following enchantments;
 * Smelter
 * Venom
 * Wise
+***
 
 ![](https://i.imgur.com/UjmkLUb.png)
 
@@ -40,6 +41,7 @@ Tier II Tomes have an equal chance of turning into the following enchantments;
 * Teleport
 * Thunder
 * Wither
+***
 
 ![](https://i.imgur.com/uxQBGtD.png)
 
@@ -51,6 +53,7 @@ Tier III Tomes have an equal chance of turning into the following enchantments;
 * Vampire
 * Whirlwind
 * Withered Arrows
+***
 
 ![](https://i.imgur.com/TWK7PVe.png)
 
@@ -59,6 +62,7 @@ Tier IV Tomes have an equal chance of turning into the following enchantments;
 * Tunnel
 * Veinmine
 * Wealth
+***
 
 ![](https://i.imgur.com/yPlQSwF.png)
 
@@ -67,7 +71,6 @@ Tier V Tomes have an equal chance of turning into the following enchantments;
 * Genesis
 * Scavenger
 * Telekinesis
-
 ***
 These items can be obtained from the following sources;
 
