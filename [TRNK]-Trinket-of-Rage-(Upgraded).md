@@ -6,7 +6,7 @@ A Trinket of Rage (U) is an enchanted trinket that grants the user a means of ha
 
 To craft a Trinket of Rage (Upgraded), use the crafting placement below. The required ingredients are;
 
-* 1 [Trinket of Rage](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTRNK%5D-Trinket-of-Rage)
+* 1 [Trinket of Rage](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTRNK%5D-Trinket-of-Rage) (new)
 * 1 [Oceanic Lapis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Oceanic-Lapis-%5B!%5D)
 * 1 [Volcanic Fragment](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Volcanic-Fragment)
 
