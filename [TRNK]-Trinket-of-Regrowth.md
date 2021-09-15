@@ -1,4 +1,4 @@
-![](https://i.imgur.com/ureFxN0.png)
+![](https://i.imgur.com/wRwATU8.png)
 ***
 A Trinket of Regrowth is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Regrowth is 20 seconds, or 5 seconds longer than the duration of the potion. When activated, it applies 15 seconds of the Regeneration II potion effect. After 50 uses, it will crumble to dust.
 
