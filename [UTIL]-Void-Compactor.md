@@ -8,7 +8,6 @@ To craft a Void Compactor, use the crafting placement below. The required ingred
 * 2 Enderchests
 * 1 End Crystal
 * 1 [Meisner's Dust](https://github.com/TheCashFire/Aureus/wiki/%5BINGR%5D-Meisner's-Dust)
-* 2 End Rods
 * 1 [Prismatic Rod](https://github.com/TheCashFire/Aureus/wiki/%5BINGR%5D-Prismatic-Rod)
 
 ![](https://i.imgur.com/UFcWaja.png)
