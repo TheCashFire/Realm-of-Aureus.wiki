@@ -1,6 +1,6 @@
-![](https://i.imgur.com/5JupWtU.png)
+![](https://i.imgur.com/eDbrXAY.png)
 ***
-The Everlasting Cake is a utility item that periodically produces cakes. It has a cooldown of 1 minute.
+The Everlasting Cake is a utility item that periodically produces cakes. It has a cooldown of 1 minute. The cakes produced through this item are named 'Everlasting slice', in pink.
 
 To craft The Everlasting Cake, use the crafting placement below. The required ingredients are;
 * 1 Cake
