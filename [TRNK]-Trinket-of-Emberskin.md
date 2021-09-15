@@ -1,4 +1,4 @@
-![](https://i.imgur.com/xajwkaj.png)
+![](https://i.imgur.com/Ff9c7hi.png)
 ***
 A Trinket of Emberskin is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Regrowth is 125 seconds, or 5 seconds longer than the duration of the potion. When activated, it applies 2 minutes of the Fire Resistance potion effect. After 50 uses, it will crumble to dust.
 
