@@ -6,11 +6,12 @@ Zilean's Timewinder (Upgraded) is the upgraded form of [Zilean's Timewinder](htt
 
 It can be crafted using the following recipe;
 
-![](https://i.imgur.com/VWPpzf7.png)
+![](https://i.imgur.com/ApcQPe6.png)
 
 * 1 [Tight Spring](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Tight-Spring)
-* 1 [Imperial Gold Ingot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D)
+* 2 [Imperial Gold Ingots](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D)
 * 1 [Zilean's Timewinder](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Zilean's-Timewinder)
+* 1 [Astral Diamond](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D)
 
 ***
 This item's catalyst component, the [Tight Spring](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Tight-Spring), can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
