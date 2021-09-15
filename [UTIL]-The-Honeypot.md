@@ -1,6 +1,6 @@
-![](https://i.imgur.com/JSqHVmx.png)
+![](https://i.imgur.com/TyuBzu2.png)
 ***
-The Honeypot is a tool that will grant the user a honey bottle every minute for 10 minutes before needing to be reactivated. This is best used passively when performing other tasks. The honey that comes from the The Honeypot is pink and titled 'Bottle o' Honey'.
+The Honeypot is a tool that will grant the user a honey bottle every 3 minutes while the item is in your inventory. After 60 bottles, the item will crumble to dust. This item is best used passively when performing other tasks. The honey that comes from the The Honeypot is pink and titled 'Bottle o' Honey'.
 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
