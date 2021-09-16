@@ -5,4 +5,4 @@ Caretta's Snelm is a Tier 2 turtle helmet. It can be used to craft [Raw Imperial
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Skeleton - (1/40) (2.5% / kill)
+* Turtle - (1/40) (2.5% / kill)
