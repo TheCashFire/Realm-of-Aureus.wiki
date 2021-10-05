@@ -22,9 +22,9 @@ Some items may also have a colored (+) preceding them. Each color means somethin
 Hope you enjoy your stay!
 
 ***
-Store - store.aureusmc.net
-
 Server IP - play.aureusmc.net
+Store - store.aureusmc.net
+Discord - discord.aureusmc.net
 ***
 
 Tags in the wiki are currently marked as follows:
@@ -40,8 +40,8 @@ Tags in the wiki are currently marked as follows:
 * [TOKN] - Title tokens
 * [CRTE] - Crates
 * [SCRL] - Scrolls
-* [MISC] - Other items that do not fit into these categories
 * [TOME] - Mysterious Tomes
+* [MISC] - Other items that do not fit into these categories
 
 **Trailing Tags**
 * [!] - General Knowledge about a specific area
