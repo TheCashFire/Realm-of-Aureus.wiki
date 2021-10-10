@@ -38,9 +38,10 @@ Tags in the wiki are currently marked as follows:
 * [TRNK] - Trinkets
 * [UTIL] - Utility items, QOL items
 * [TOKN] - Title tokens
-* [CRTE] - Crates
 * [SCRL] - Scrolls
 * [TOME] - Mysterious Tomes
+* [CRTE] - Crates
+* [GIFT] - Event Gifts
 * [RARE] - Rare Event Items
 * [MISC] - Other items that do not fit into these categories
 
