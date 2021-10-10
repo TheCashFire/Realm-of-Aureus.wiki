@@ -5,4 +5,4 @@ The Dragon Mask is an armor item that will grant the wearer enhanced flight spee
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Ender Dragon - (1/60) (01.667% / kill)
+* Ender Dragon - (1/60) (1.667% / kill)
