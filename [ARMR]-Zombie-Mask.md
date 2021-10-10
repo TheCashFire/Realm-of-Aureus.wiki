@@ -5,4 +5,4 @@ The Zombie Mask is an armor item that will grant the wearer the ability to satur
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Skeleton - (1/600) (0.1667% / kill)
+* Zombie - (1/600) (0.1667% / kill)
