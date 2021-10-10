@@ -29,6 +29,7 @@ Uncut Earthen Emerald can be crafted using any of the following items below as t
 * [Mossy Branch](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Mossy-Branch)
 * [Pickaxe of the Divine](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Pickaxe-of-the-Divine)
 * [Prismatic Rod](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Prismatic-Rod)
+* [Skeleton Mask](https://github.com/TheCashFire/Aureus/wiki/%5BARMR%5D-Skeleton-Mask)
 * [Soulfire Boots](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Soulfire-Boots)
 * [The Second Skin](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-The-Second-Skin)
 * [Tight Spring](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Tight-Spring)
