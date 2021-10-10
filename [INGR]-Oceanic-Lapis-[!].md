@@ -24,6 +24,7 @@ Uncut Oceanic Lapis can be crafted using any of the following items below as the
 * [Block of Limitless Soul Sand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Soul-Sand)
 * [Block of Limitless Stone](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Stone)
 * [Brose's Paxel](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Brose's-Paxel)
+* [Dragon Mask](https://github.com/TheCashFire/Aureus/wiki/%5BARMR%5D-Dragon-Mask)
 * [Golden Slice](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Golden-Slice)
 * [Jabbi's Sleemo](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Jabbi's-Sleemo)
 * [Living Net](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Living-Net)
@@ -35,3 +36,4 @@ Uncut Oceanic Lapis can be crafted using any of the following items below as the
 * [Tear of Manamune](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Tear-of-Manamune)
 * [Void Portal Shard](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Void-Portal-Shard)
 * [Volcanic Fragment](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Volcanic-Fragment)
+* [Wither Mask](https://github.com/TheCashFire/Aureus/wiki/%5BARMR%5D-Wither-Mask)
