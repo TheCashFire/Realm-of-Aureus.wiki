@@ -25,21 +25,31 @@ Crystal Table - 100% chance of table to show up (an item from this table will al
 * Crystal Crate - 10% - 60 Amethyst Shards + 1 Dragon Egg (V)
 ***
 Odds and Ends Table - 80% chance of table to show up, 2 items chosen per roll
-* Tight Spring - 20% - 1 Prismatic Rod
-* Volcanic Fragment - 20% - 30 Crying Obsidian + 1 Dragon Egg
-* Budding Amethyst (2) - 20% - 1 Quintessence + 1 Netherstar
+* Tight Spring - 10% - 1 Prismatic Rod
+* Volcanic Fragment - 10% - 30 Crying Obsidian + 1 Dragon Egg
+* Budding Amethyst (2) - 10% - 1 Quintessence + 1 Netherstar
 * Gemini Compounder - 10% - 1 Honeypot + 30 Emerald Blocks
 * Tessa's Voidripper - 10% - 1 Ancient Bone
-* Scroll of Direction - 10% - 1 Brose's Paxel + 1 Unbinding Matrix
-* Scroll of Teleportation - 10% - 1 Living Net + 1 Void Compactor
+* Silver Drachma - 10% - ???
+* Golden Drachma - 10% - ???
+* White Gift - 10% - ???
+* Quicksilver Dust - 10% - ???
+* Aren's Chronometer - 10% - ???
+***
+Scrolls Table - 50% chance of table to show up, 2 items chosen per roll
+* Scroll of Direction - 20% - 1 Brose's Paxel + 1 Unbinding Matrix
+* Scroll of Teleportation - 20% - 1 Living Net + 1 Void Compactor
+* Scroll of Color - 20% - ???
+* Scroll of Remembrance - 20% - ???
+* Scroll of Experience - 20% - ???
 ***
 Titles Table - 50% chance of table to show up, 1 item chosen per roll
 * Magister Title Token - 50% - 1 Unbinding Matrix + 1 Cosmit's Void Navigator
 * Emerald Title Token - 50% - 1 Scroll of Learning + 1 Gemini Compounder
 ***
 Reroll Table - 100% chance of table to show up, 1 item chosen per roll
-* Crystal Crate - 50% - 2 Title Tokens (Crystal)
-* Caseus Crate - 50% - 2 Title tokens (Caseus)
+* Crystal Crate - 50% - 1 Title Token (Crystal) + 10 Diamond Blocks
+* Caseus Crate - 50% - 1 Title token (Caseus) + 50 Gold Blocks
 ***
 Player Heads Table - 100% chance of table to show up, 2 heads chosen per roll
 * There is a chance that the Wandering Trader will sell heads of players that have joined the server. They will only pull from a pool of players that have connected within the last 30 days, as a measure to not pull heads of inactive players.
