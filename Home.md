@@ -41,6 +41,7 @@ Tags in the wiki are currently marked as follows:
 * [CRTE] - Crates
 * [SCRL] - Scrolls
 * [TOME] - Mysterious Tomes
+* [RARE] - Rare Event Items
 * [MISC] - Other items that do not fit into these categories
 
 **Trailing Tags**
