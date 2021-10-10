@@ -33,8 +33,8 @@ Odds and Ends Table - 80% chance of table to show up, 2 items chosen per roll
 * Silver Drachma - 10% - ???
 * Golden Drachma - 10% - ???
 * White Gift - 10% - ???
-* Quicksilver Dust - 10% - ???
-* Aren's Chronometer - 10% - ???
+* Quicksilver Dust - 10% - ??? - Unlockable Crafting Recipe?
+* Aren's Chronometer - 10% - ??? - Unlockable Crafting Recipe?
 ***
 Scrolls Table - 50% chance of table to show up, 2 items chosen per roll
 * Scroll of Direction - 20% - 1 Brose's Paxel + 1 Unbinding Matrix
