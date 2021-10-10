@@ -22,6 +22,7 @@ Raw Stygian Iron Slag can be crafted using any of the following items below as t
 * [Gront's Compound Bow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Gront's-Compound-Bow)
 * [Iceborn Cudgel](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Iceborn-Cudgel)
 * [Joehn's Whip](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Joehn's-Whip)
+* [Maerik's Horn](https://github.com/TheCashFire/Aureus/wiki/%5BARMR%5D-Maerik's-Horn)
 * [Mercury Treads](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Mercury-Treads)
 * [Miner's Trousers](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Miner's-Trousers)
 * [Miner's Tunic](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Miner's-Tunic)
