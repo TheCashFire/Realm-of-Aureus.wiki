@@ -14,10 +14,15 @@ For reference, the rarity scale is as follows;
 Some items may also have a colored (+) preceding them. Each color means something different:
 * Red (+) - Consumable item, Item that degrades to dust
 * Gold (+) - Item with a special effect or reuseable ability
-* Blue (+) - Item is unbreakable
+* Light Blue (+) - Item is unbreakable
 * Green (+) - Item is from a server event
 * Magenta (+) - Item is one of a kind
 * White (+) - ???
+
+Some people may also have suffixes attached to the end of their in-game names. They mean;
+* White [M] - Player Moderator, responsible for community management
+* Purple [M] - Server Moderator, responsible for general server management
+* Red [A] - Server Admin, responsible for technical support, capable of handling the most important situations
 
 Hope you enjoy your stay!
 
