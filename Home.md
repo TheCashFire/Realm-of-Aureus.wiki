@@ -20,9 +20,15 @@ Some items may also have a colored (+) preceding them. Each color means somethin
 * White (+) - ???
 
 Some people may also have suffixes attached to the end of their in-game names. They mean;
-* White [M] - Player Moderator, responsible for community management
-* Purple [M] - Server Moderator, responsible for general server management
-* Red [A] - Server Admin, responsible for technical support, capable of handling the most important situations
+* Red [A] - Network Admin, responsible for technical support, capable of handling the most important situations
+* Red [GM] - Game Master, listens to player feedback and controls the flow of the game as a whole
+* Purple [M] - Community Moderator, responsible for general server and event management
+* White [M] - Player Moderator, responsible for community moderation
+* Red [YT] - YouTuber, responsible for content expression
+* Purple [T] - Twitch Streamer, responsible for content expression
+* Purple [III] - Tier III Member, Aureus
+* Purple [II] - Tier II Member, Caseus
+* Purple [I] - Tier I Member, Argeus
 
 Hope you enjoy your stay!
 
