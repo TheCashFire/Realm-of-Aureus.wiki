@@ -26,9 +26,9 @@ Some people may also have suffixes attached to the end of their in-game names. T
 * White [M] - Player Moderator, responsible for community moderation
 * Red [YT] - YouTuber, responsible for content expression
 * Purple [T] - Twitch Streamer, responsible for content expression
-* Purple [III] - Tier III Member, Aureus
-* Purple [II] - Tier II Member, Caseus
-* Purple [I] - Tier I Member, Argeus
+* Orange [III] - Tier III Member, Aureus
+* Yellow [II] - Tier II Member, Caseus
+* Silver [I] - Tier I Member, Argeus
 
 Hope you enjoy your stay!
 
