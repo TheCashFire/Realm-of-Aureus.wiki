@@ -5,7 +5,7 @@ The White Gift is a reward for playing actively anywhere in the Realm of Aureus 
 * 2 Enderpearls (7.8% / gift)
 * 1 Iron Chestplate (8.8% / gift)
 * 1 Iron Pickaxe (7.2% / gift)
-* 1 Coal (9.1% / gift)
+* 16 Charcoal (9.1% / gift)
 * 8 Experience Bottles (12.7% / gift)
 * 1 Cake (11.2% / gift)
 * 1 Golden Apple (9.8% / gift)
