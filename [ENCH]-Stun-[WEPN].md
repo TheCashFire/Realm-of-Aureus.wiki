@@ -1,4 +1,4 @@
-![](XXX)
+![](https://i.imgur.com/tRHD5xe.png)
 ***
 The Stun enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (7 + %level%)% chance to activate per hit. When it activates, the player will stun the enemy, preventing movement for (1.5 + (%level%/5)) seconds. When stunned, the creature is unable to move, though other tasks can still be performed. This enchantment may be added to all weapons.
 
