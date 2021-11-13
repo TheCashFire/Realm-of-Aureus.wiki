@@ -3,8 +3,7 @@
 The Stun enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (7 + %level%)% chance to activate per hit. When it activates, the player will stun the enemy, preventing movement for (1.5 + (%level%/5)) seconds. When stunned, the creature is unable to move, though other tasks can still be performed. This enchantment may be added to all weapons.
 
 ***
-This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* XXX - (1/X) (X% / kill)
+This enchantment is currently unobtainable.
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 5 tiers, it receives no enchantment for that roll. 
