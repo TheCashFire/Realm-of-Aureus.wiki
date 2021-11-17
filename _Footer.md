@@ -1,1 +1,1 @@
-**Server IP**: cheezycraft.net
+**Server IP**: play.aureusmc.net
