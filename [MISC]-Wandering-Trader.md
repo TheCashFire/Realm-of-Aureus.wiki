@@ -8,7 +8,7 @@ Rare Item Drop Table - 50% chance for the table to show up, 1 item chosen per ro
 * Pure Netherite Ingot - 20% - 1 Netherite Ingot + 3 Nether Stars
 * Koristo's Broadsword - 20% - 1 Godsword (1 type is chosen at random) + 3 Nether Stars
 * The Mediator - 20% - 1 Aspect of the Bastion + 3 Nether Stars
-* Tier 4 XP Bottle - 20% - 1 Felix Felicis + 1 Nether Star
+* Tier 4 XP Bottle - 20% - 1 Felix Felicis + 3 Nether Stars
 ***
 Tools Table - 80% chance of table to show up, 1 item chosen per roll
 * Masterwork Bow - 20% - 1 Bow + 1 Enchanted Book (Mending)
