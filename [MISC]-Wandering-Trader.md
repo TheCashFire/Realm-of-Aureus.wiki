@@ -4,11 +4,11 @@ There are certain trade tables that are rolled each hour, and a certain number o
 
 ***
 Rare Item Drop Table - 50% chance for the table to show up, 1 item chosen per roll
-* Cheezy Crate - 20% - 5 Dragon Eggs + 5 Nether Stars
-* Pure Netherite Ingot - 20% - 1 Netherite Ingot + 3 Nether Stars
-* Koristo's Broadsword - 20% - 1 Godsword (1 type is chosen at random) + 3 Nether Stars
-* The Mediator - 20% - 1 Aspect of the Bastion + 3 Nether Stars
-* Tier 4 XP Bottle - 20% - 1 Felix Felicis + 3 Nether Stars
+* Cheezy Crate - 20% - 5 Dragon Eggs + 5 Nether Stars (Limit 10 per 6 hours)
+* Pure Netherite Ingot - 20% - 1 Netherite Ingot + 3 Nether Stars (Limit 10 per 6 hours)
+* Koristo's Broadsword - 20% - 1 Godsword (1 type is chosen at random) + 3 Nether Stars (Limit 2 per 6 hours)
+* The Mediator - 20% - 1 Aspect of the Bastion + 3 Nether Stars (Limit 2 per 6 hours)
+* Tier 4 XP Bottle - 20% - 1 Felix Felicis + 3 Nether Stars (Limit 32 per 6 hours)
 ***
 Tools Table - 80% chance of table to show up, 1 item chosen per roll
 * Masterwork Bow - 20% - 1 Bow + 1 Enchanted Book (Mending)
