@@ -4,26 +4,26 @@ There are certain trade tables that are rolled each hour, and a certain number o
 
 ***
 Rare Item Drop Table - 50% chance for the table to show up, 1 item chosen per roll
-* Cheezy Crate - 20% - 5 Dragon Eggs + 5 Nether Stars (Limit 10 per 6 hours)
-* Pure Netherite Ingot - 20% - 1 Netherite Ingot + 3 Nether Stars (Limit 10 per 6 hours)
-* Koristo's Broadsword - 20% - 1 Godsword (1 type is chosen at random) + 3 Nether Stars (Limit 2 per 6 hours)
-* The Mediator - 20% - 1 Aspect of the Bastion + 3 Nether Stars (Limit 2 per 6 hours)
-* Tier 4 XP Bottle - 20% - 1 Felix Felicis + 3 Nether Stars (Limit 32 per 6 hours)
+* Cheezy Crate - 20% - 5 Dragon Eggs + 5 Nether Stars - (Limit 10 trades per 6 hours)
+* Pure Netherite Ingot - 20% - 1 Netherite Ingot + 3 Nether Stars - (Limit 10 trades per 6 hours)
+* Koristo's Broadsword - 20% - 1 Godsword (1 type is chosen at random) + 3 Nether Stars - (Limit 2 trades per 6 hours)
+* The Mediator - 20% - 1 Aspect of the Bastion + 3 Nether Stars - (Limit 2 trades per 6 hours)
+* Tier 4 XP Bottle - 20% - 1 Felix Felicis + 3 Nether Stars - (Limit 32 trades per 6 hours)
 ***
 Tools Table - 80% chance of table to show up, 1 item chosen per roll
-* Masterwork Bow - 20% - 1 Bow + 1 Enchanted Book (Mending)
-* Masterwork Crossbow - 20% - 1 Crossbow + 1 Enchanted Book (Mending)
-* Masterwork Fishing Rod - 20% - 1 Fishing Rod + 1 Enchanted Book (Mending)
-* Masterwork Shield - 20% - 1 Shield + 1 Enchanted Book (Mending)
-* Masterwork Trident - 20% - 1 Trident + 1 Enchanted Book (Mending)
+* Masterwork Bow - 20% - 1 Bow + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* Masterwork Crossbow - 20% - 1 Crossbow + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* Masterwork Fishing Rod - 20% - 1 Fishing Rod + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* Masterwork Shield - 20% - 1 Shield + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* Masterwork Trident - 20% - 1 Trident + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
 ***
 Crystal Table - 100% chance of table to show up (an item from this table will always appear), 1 item chosen per roll
-* Lapis Lazuli (32) - 20% - 60 Amethyst Blocks
-* Emerald (8) - 20% - 50 Amethyst Blocks
-* Diamond (5) - 15% - 40 Amethyst Blocks
-* Prismarine Crystals (10) - 10% - 20 Amethyst Blocks
-* End Crystal (1) - 25% - 15 Amethyst Blocks + 1 Stygian Iron Ingot
-* Crystal Crate - 10% - 60 Amethyst Blocks + 1 Dragon Egg
+* Lapis Lazuli (32) - 20% - 60 Amethyst Blocks - (Limit 64 trades per 6 hours)
+* Emerald (8) - 20% - 50 Amethyst Blocks - (Limit 64 trades per 6 hours)
+* Diamond (5) - 15% - 40 Amethyst Blocks - (Limit 64 trades per 6 hours)
+* Prismarine Crystals (10) - 10% - 20 Amethyst Blocks - (Limit 64 trades per 6 hours)
+* End Crystal (1) - 25% - 15 Amethyst Blocks + 1 Stygian Iron Ingot - (Limit 64 trades per 6 hours)
+* Crystal Crate - 10% - 60 Amethyst Blocks + 1 Dragon Egg - (Limit 10 trades per 6 hours)
 ***
 Odds and Ends Table - 80% chance of table to show up, 2 items chosen per roll
 * Tight Spring - 12% - 1 Prismatic Rod
