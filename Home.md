@@ -1,5 +1,7 @@
 Welcome to the Realm of Aureus Wiki!
 
+<iframe src="https://discord.com/widget?id=881985037413793872&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+
 Information on any custom item, enchantment, or other special process can be found here, by searching for its name in the search box on the right. If you come across any errors or believe something is missing, please let TheCashFire (ign: Divine_Mine) know.
 
 For reference, the rarity scale is as follows;
