@@ -11,11 +11,11 @@ Rare Item Drop Table - 50% chance for the table to show up, 1 trade chosen per r
 * Tier 4 XP Bottle - 1 Felix Felicis + 3 Nether Stars - (Limit 10 trades per 6 hours)
 ***
 Tools Table - 80% chance of table to show up, 1 trade chosen per roll
-* Masterwork Bow - 1 Bow + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* Masterwork Crossbow - 1 Crossbow + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* Masterwork Fishing Rod - 1 Fishing Rod + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* Masterwork Shield - 1 Shield + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* Masterwork Trident - 1 Trident + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* Masterwork Bow - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* Masterwork Crossbow - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* Masterwork Fishing Rod - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* Masterwork Shield - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* Masterwork Trident - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
 ***
 Crystal Table - 100% chance of table to show up (an item from this table will always appear), 1 trade chosen per roll
 * Lapis Lazuli (32) - 60 Amethyst Blocks - (Limit 64 trades per 6 hours)
