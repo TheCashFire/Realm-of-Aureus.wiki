@@ -55,6 +55,7 @@ Tags in the wiki are currently marked as follows:
 * [CRTE] - Crates
 * [GIFT] - Event Gifts
 * [RARE] - Rare Event Items
+* [ARTF] - Artifact
 * [MISC] - Other items that do not fit into these categories
 
 **Trailing Tags**
