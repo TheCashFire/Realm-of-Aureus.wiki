@@ -3,7 +3,8 @@
 The Regrowth enchantment is a Tier 4 enchantment. It has a maximum level of 5. It has a (20 + %level%)% chance to activate every few seconds when wearing a piece of armor with said enchantment. When it activates, the player will regenerate (%level% * 0.5) hearts of health, up to the maximum the player can store. When at full health, no health will be restored. This enchantment may be added to chestplates.
 
 ***
-This enchantment is currently unobtainable.
+This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
+* Sheep - (1/200) (0.5% / kill)
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 5 tiers, it receives no enchantment for that roll. 
