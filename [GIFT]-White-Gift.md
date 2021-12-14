@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/6tnyKFj.png)
 ***
-The White Gift is a reward for playing actively anywhere in the Realm of Aureus during the first few months of the server. It is free to open, and rewards one item from the table below. If a partyhat is rolled, the name inscribed on the leather is that of the person who received it.
+The White Gift is a reward obtained from voting for the server during the First Age. It is free to open, and rewards one item from the table below. If a partyhat is rolled, the name inscribed on the leather is that of the person who received it.
 
 * 2 Enderpearls (7.8% / gift)
 * 1 Iron Chestplate (8.8% / gift)
