@@ -5,4 +5,4 @@ A Mortal Reminder is a Tier 3 diamond chestplate. It can be used to craft [Uncut
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Wither - (1/8) (12.5% / kill)
+* Wither - (1/10) (10% / kill)
