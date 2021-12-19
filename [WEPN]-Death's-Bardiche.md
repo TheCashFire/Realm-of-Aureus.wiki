@@ -5,4 +5,4 @@ Death's Bardiche is a Tier 3 diamond axe. It can be used to craft [Uncut Earthen
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Wither - (1/6) (16.667% / kill)
+* Wither - (1/10) (10% / kill)
