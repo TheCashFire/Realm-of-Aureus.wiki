@@ -7,8 +7,8 @@ Rare Item Drop Table - 50% chance for the table to show up, 1 trade chosen per r
 * [Caseus Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Caseus-Crate) - 5 Dragon Eggs + 5 Nether Stars - (Limit 10 trades per 6 hours)
 * [Pure Netherite Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Pure-Netherite-Ingot) - 1 Netherite Ingot + 3 Nether Stars - (Limit 10 trades per 6 hours)
 * [Koristo's Broadsword](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Koristo's-Broadsword) - 1 Godsword (1 type is chosen at random) + 3 Nether Stars - (Limit 2 trades per 6 hours)
-* [The Mediator](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-The-Mediator) - 1 Aspect of the Bastion + 3 Nether Stars - (Limit 2 trades per 6 hours)
-* [Bottled XP (Tier IV)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Bottled-XP-(Tier-IV)) - 1 Felix Felicis + 3 Nether Stars - (Limit 10 trades per 6 hours)
+* [The Mediator](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-The-Mediator) - 1 [Aspect of the Bastion](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Aspect-of-the-Bastion) + 3 Nether Stars - (Limit 2 trades per 6 hours)
+* [Bottled XP (Tier IV)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Bottled-XP-(Tier-IV)) - 1 [Felix Felicis](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Felix-Felicis) + 3 Nether Stars - (Limit 10 trades per 6 hours)
 ***
 Tools Table - 80% chance of table to show up, 1 trade chosen per roll
 * [Masterwork Bow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Bow) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
