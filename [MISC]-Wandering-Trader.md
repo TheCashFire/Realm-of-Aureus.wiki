@@ -11,11 +11,11 @@ Rare Item Drop Table - 50% chance for the table to show up, 1 trade chosen per r
 * [Bottled XP (Tier IV)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Bottled-XP-(Tier-IV)) - 1 Felix Felicis + 3 Nether Stars - (Limit 10 trades per 6 hours)
 ***
 Tools Table - 80% chance of table to show up, 1 trade chosen per roll
-* [Masterwork Bow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Bow) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* [Masterwork Crossbow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Crossbow) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* [Masterwork Fishing Rod](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Masterwork-Fishing-Rod) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* [Masterwork Shield](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Shield) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* [Masterwork Trident](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Trident) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Bow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Bow) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Crossbow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Crossbow) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Fishing Rod](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Masterwork-Fishing-Rod) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Shield](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Shield) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Trident](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Trident) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
 ***
 Crystal Table - 100% chance of table to show up (an item from this table will always appear), 1 trade chosen per roll
 * Lapis Lazuli (32) - 60 Amethyst Blocks - (Limit 64 trades per 6 hours)
@@ -68,11 +68,11 @@ Abaforth, the Sirrus town trader, will sell a slightly different version of this
 * [Koristo's Broadsword](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Koristo's-Broadsword) - 1 Godsword (1 type is chosen at random) + 3 Nether Stars - (Limit 2 trades per 6 hours)
 * [The Mediator](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-The-Mediator) - 1 Aspect of the Bastion + 3 Nether Stars - (Limit 2 trades per 6 hours)
 * [Bottled XP (Tier IV)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Bottled-XP-(Tier-IV)) - 1 Felix Felicis + 3 Nether Stars - (Limit 10 trades per 6 hours)
-* [Masterwork Bow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Bow) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* [Masterwork Crossbow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Crossbow) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* [Masterwork Fishing Rod](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Masterwork-Fishing-Rod) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* [Masterwork Shield](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Shield) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
-* [Masterwork Trident](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Trident) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Bow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Bow) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Crossbow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Crossbow) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Fishing Rod](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Masterwork-Fishing-Rod) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Shield](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Shield) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Trident](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Trident) - 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
 * Lapis Lazuli (32) - 60 Amethyst Blocks - (Limit 64 trades per 6 hours)
 * Emerald (8) - 50 Amethyst Blocks - (Limit 64 trades per 6 hours)
 * Diamond (5) - 40 Amethyst Blocks - (Limit 64 trades per 6 hours)
