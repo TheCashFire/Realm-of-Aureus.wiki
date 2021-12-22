@@ -1,4 +1,4 @@
-The Wandering Trader has been given an alternate trade inventory in order to make them more useful. Once every 6 hours, the trader inventories will refresh, resulting in a different loadout of trade goods as well as reset global item limits on each trade.
+The Wandering Trader has been given an alternate trade inventory in order to make them more unique. Once every 6 hours, wild trader inventories will refresh, resulting in a different loadout of trade goods as well as reset global item limits on each trade. Abaforth, the Sirrus town trader, will sell a slightly different version of this list, seen at the bottom.
 
 There are certain trade tables that are rolled each hour, and a certain number of drops from each table that are given to the trader. Each is listed below, with its chance for the table to show up and how many trades are offered;
 
@@ -57,3 +57,45 @@ Player Heads Table - 100% chance of table to show up, 2 heads chosen per roll
 ***
 Microblocks Table - 100% chance of table to show up, 3 - 8 blocks chosen per roll
 * There is a chance that the Wandering Trader will offer a trade of 3 to 8 kinds of microblocks, small versions of blocks and utilities. These are decorative only, and cannot be used practically in any way.
+
+
+***
+
+Abaforth, the Sirrus town trader, will sell a slightly different version of this list, seen below. Every 6 hours, his trade table will reset, pulling 7 random trades from the list below. Every trade has an equal chance of being offered when trading with Abaforth.
+***
+* [Caseus Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Caseus-Crate) - 5 Dragon Eggs + 5 Nether Stars - (Limit 10 trades per 6 hours)
+* [Pure Netherite Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Pure-Netherite-Ingot) - 1 Netherite Ingot + 3 Nether Stars - (Limit 10 trades per 6 hours)
+* [Koristo's Broadsword](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Koristo's-Broadsword) - 1 Godsword (1 type is chosen at random) + 3 Nether Stars - (Limit 2 trades per 6 hours)
+* [The Mediator](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-The-Mediator) - 1 Aspect of the Bastion + 3 Nether Stars - (Limit 2 trades per 6 hours)
+* [Bottled XP (Tier IV)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Bottled-XP-(Tier-IV)) - 1 Felix Felicis + 3 Nether Stars - (Limit 10 trades per 6 hours)
+* [Masterwork Bow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Bow) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Crossbow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Crossbow) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Fishing Rod](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Masterwork-Fishing-Rod) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Shield](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Shield) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* [Masterwork Trident](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Trident) - 1 Masterwork Component + 1 Enchanted Book (Mending) - (Limit 10 trades per 6 hours)
+* Lapis Lazuli (32) - 60 Amethyst Blocks - (Limit 64 trades per 6 hours)
+* Emerald (8) - 50 Amethyst Blocks - (Limit 64 trades per 6 hours)
+* Diamond (5) - 40 Amethyst Blocks - (Limit 64 trades per 6 hours)
+* Prismarine Crystals (10) - 20 Amethyst Blocks - (Limit 64 trades per 6 hours)
+* End Crystal (1) - 15 Amethyst Blocks + 1 Stygian Iron Ingot - (Limit 64 trades per 6 hours)
+* [Crystal Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Crystal-Crate) - 60 Amethyst Blocks + 1 Dragon Egg - (Limit 10 trades per 6 hours)
+* [Tight Spring](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Tight-Spring) - 1 Prismatic Rod - (Limit 10 trades per 6 hours)
+* [Volcanic Fragment](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Volcanic-Fragment) - 30 Crying Obsidian + 1 Dragon Egg - (Limit 20 trades per 6 hours)
+* Budding Amethyst (2) - 1 Quintessence + 60 Amethyst Clusters (Fully Grown) - (Limit 20 trades per 6 hours)
+* [Gemini Compounder](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Gemini-Compounder) - 1 Mossy Branch - (Limit 10 trades per 6 hours)
+* [Tessa's Voidripper](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Tessa's-Voidripper) - 1 Ancient Bone + 2 Nether Stars - (Limit 10 trades per 6 hours)
+* Totem of Undying - 2 Imperial Gold Ingot + 10 Emeralds - (Limit 32 trades per 6 hours)
+* [Quicksilver Dust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Quicksilver-Dust) (2) - 1 Stygian Iron Ingot + 2 Sugar - (Limit 64 trades per 6 hours)
+* [Aren's Chronometer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Aren's-Chronometer) - 1 Zilean's Timewinder (U) + 1 A Fool's Errand - (Limit 1 trade per 6 hours)
+* [Scroll of Direction](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSCRL%5D-Scroll-of-Direction) - 1 Brose's Paxel + 1 Unbinding Matrix - (Limit 5 trades per 6 hours)
+* [Scroll of Teleportation](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSCRL%5D-Scroll-of-Teleportation) - 1 Living Net + 1 Void Compactor - (Limit 5 trades per 6 hours)
+* [Scroll of Color](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSCRL%5D-Scroll-of-Color) - 1 Bee's Knees + 1 Wealth I Tome - (Limit 5 trades per 6 hours)
+* [Scroll of Remembrance](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSCRL%5D-Scroll-of-Remembrance) - 1 Golden Villager + 1 Frozen Heart - (Limit 5 trades per 6 hours)
+* [Scroll of Experience](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSCRL%5D-Scroll-of-Experience) - 1 Bottled XP (Tier IV) + 1 Wise I Tome - (Limit 5 trades per 6 hours)
+* [Scroll of Learning](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSCRL%5D-Scroll-of-Learning) - 1 Tavia's Fishing Rod + 1 Shears of Polyphemus - (Limit 5 trades per 6 hours)
+* [Title Token (Magister)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOKN%5D-Title-Token-(Magister)) - 1 Unbinding Matrix + 1 Cosmit's Void Navigator - (Limit 3 trades per 6 hours)
+* [Title Token (Emerald)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOKN%5D-Title-Token-(Emerald)) - 1 Scroll of Learning + 1 Gemini Compounder - (Limit 3 trades per 6 hours)
+* [Crystal Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Crystal-Crate) (2) - 1 Title Token (Crystal) + 15 Diamond Blocks - (Limit 64 trades per 6 hours)
+* [Caseus Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Caseus-Crate) (2) - 1 Title token (Caseus) + 60 Gold Blocks - (Limit 64 trades per 6 hours)
+* [White Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-White-Gift) - 5 Emeralds - (Limit 20 trades per 6 hours)
+***
