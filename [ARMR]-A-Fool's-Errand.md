@@ -1,4 +1,4 @@
-![](https://i.imgur.com/aqML8qH.png)
+![](https://i.imgur.com/5eXBwQX.png)
 ***
 A Fool's Errand is a Tier 3 golden helmet. It can be used to craft [Uncut Earthen Emerald](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D).
 
