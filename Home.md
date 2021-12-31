@@ -24,8 +24,8 @@ Some people may also have suffixes attached to the end of their in-game names. T
 * Red [A] - Network Admin, responsible for technical support, capable of handling the most important situations
 * Red [GM] - GameMaster, listens to player feedback and controls the flow of the game as a whole
 * Purple [M] - Community Moderator, responsible for general server and event management as well as mouthpieces for the community leaders
-* Blue [C] - Consult, other server owners or admins who work together with the Realm of Aureus team to bring only the best updates
-* White [M] - Player Moderator, responsible for community moderation
+* Blue [C] - Server Envoy, other server owners or admins who work together with the Realm of Aureus team to bring the best possible updates and ideas
+* Blue [M] - Player Moderator, responsible for community moderation
 * Red [YT] - YouTuber, responsible for content expression
 * Purple [T] - Twitch Streamer, responsible for content expression
 * Orange [III] - Tier III Member, Aureus
