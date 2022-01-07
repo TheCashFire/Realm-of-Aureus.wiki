@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/rYMcfsZ.png)
 ***
-The Caseus Crate is a crate that can be opened at the cost of 1000 xp (26 levels). Each crate produces one reward from the table below. The list of items this crate drops can be seen below;
+The Caseus Crate is a crate that can be opened to obtain caseus equipment. Each crate produces one reward from the table below. The list of items this crate drops can be seen below;
 
 * [Caseus Blade](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Caseus-Blade) (8% / roll)
 * [Caseus Battleaxe](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Caseus-Battleaxe) (8% / roll)
