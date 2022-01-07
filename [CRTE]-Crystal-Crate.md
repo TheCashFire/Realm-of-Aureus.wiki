@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/ESd6E6N.png)
 ***
-The Crystal Crate is a crate that can be opened at the cost of 500 xp (19 levels). Each crate produces one reward from the table below. The list of items this crate drops can be seen below;
+The Crystal Crate is a crate that can be opened to obtain crystal gear, essentially unbreakable diamond equipment. Each crate produces one reward from the table below. The list of items this crate drops can be seen below;
 
 * [Crystal Sword](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Crystal-Sword) (8% / roll)
 * [Crystal Pickaxe](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Crystal-Pickaxe) (8% / roll)
