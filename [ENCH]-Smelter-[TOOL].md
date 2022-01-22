@@ -22,8 +22,6 @@ The list of affected blocks can be seen below. Each block will drop one of its a
 * Warped Stem (_Charcoal_)
 * Clay (block) (_Bricks (block)_)
 * Netherrack (_Nether Bricks (block)_)
-* Stone (_Stone_)
-* Deepslate (_Deepslate_)
 * Basalt (_Smooth Basalt_)
 * Wet Sponge (_Sponge_)
 ***
