@@ -15,12 +15,15 @@ It can also be crafted by smelting an Oceanic Dragon Egg in a blast furnace, pro
 ***
 Uncut Oceanic Lapis can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * [Bee's Knees](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Bee's-Knees)
+* [Block of Limitless Cobbled Deepslate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Block-of-Limitless-Cobbled-Deepslate)
 * [Block of Limitless Cobblestone](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Cobblestone)
 * [Block of Limitless Dirt](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Dirt)
 * [Block of Limitless Grass](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Grass)
 * [Block of Limitless Gravel](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Gravel)
+* [Block of Limitless Moss](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Block-of-Limitless-Moss)
 * [Block of Limitless Red Sand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Red-Sand)
 * [Block of Limitless Sand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Sand)
+* [Block of Limitless Snow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Block-of-Limitless-Snow)
 * [Block of Limitless Soul Sand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Soul-Sand)
 * [Block of Limitless Stone](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Stone)
 * [Brose's Paxel](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Brose's-Paxel)
