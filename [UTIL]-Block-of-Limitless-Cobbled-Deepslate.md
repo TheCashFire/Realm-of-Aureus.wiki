@@ -4,4 +4,4 @@ A Block of Limitless Cobbled Deepslate is an imbued source material that grants 
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Cobbled Deepslate - (1/5000) (0.02% / block break)
+* Deepslate - (1/5000) (0.02% / block break)
