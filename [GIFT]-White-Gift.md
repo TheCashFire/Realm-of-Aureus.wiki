@@ -5,11 +5,11 @@ The White Gift is a reward obtained from voting for the server during the First 
 * 2 coins (7.8% / gift)
 * [Mending I](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending) Book (7.5% / gift)
 * Unbreaking II Book (8.8% / gift)
-* Multishot I Book (7.2% / gift)
-* 16 Charcoal (9.4% / gift)
+* [Mysterious Tome (Tier II)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (7.2% / gift)
+* Axolotl in a Bucket (9.4% / gift)
 * 15 Spectral Arrows (12.7% / gift)
-* 1 Cake (11.2% / gift)
-* 1 Golden Apple (9.8% / gift)
+* 2 Golden Apples (13.2% / gift)
+* 1 Golden Apple (Enchanted) (7.8% / gift)
 * 1 Diamond (5.6% / gift)
 * [Red Partyhat](https://github.com/TheCashFire/Aureus/wiki/%5BRARE%5D-Red-Partyhat) (4% / gift)
 * [Yellow Partyhat](https://github.com/TheCashFire/Aureus/wiki/%5BRARE%5D-Yellow-Partyhat) (3.8% / gift)
@@ -20,4 +20,4 @@ The White Gift is a reward obtained from voting for the server during the First 
 * [Black Partyhat](https://github.com/TheCashFire/Aureus/wiki/%5BRARE%5D-Black-Partyhat) (1.5% / gift)
 
 ***
-This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
+This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader). It can also be obtained from voting for the server in the First Age.
