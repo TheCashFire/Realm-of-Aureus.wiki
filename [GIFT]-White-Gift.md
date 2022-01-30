@@ -3,11 +3,11 @@
 The White Gift is a reward obtained from voting for the server during the First Age. It is free to open, and rewards one item from the table below. If a partyhat is rolled, the name inscribed on the leather is that of the person who received it.
 
 * 2 coins (7.8% / gift)
-* 2 Enderpearls (7.8% / gift)
-* 1 Iron Chestplate (8.8% / gift)
-* 1 Iron Pickaxe (7.2% / gift)
-* 16 Charcoal (9.1% / gift)
-* 8 Experience Bottles (12.7% / gift)
+* Mending I Book (7.5% / gift)
+* Unbreaking II Book (8.8% / gift)
+* Multishot I Book (7.2% / gift)
+* 16 Charcoal (9.4% / gift)
+* 15 Spectral Arrows (12.7% / gift)
 * 1 Cake (11.2% / gift)
 * 1 Golden Apple (9.8% / gift)
 * 1 Diamond (5.6% / gift)
