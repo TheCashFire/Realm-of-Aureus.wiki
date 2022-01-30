@@ -4,5 +4,5 @@ The Mending enchantment is a Tier 0 vanilla enchantment. It has a maximum level 
 
 This enchantment can be obtained in book form from the following sources with the corresponding drop rates;
 * Iron Golem - (1/250) (0.4% / kill)
-* Wither - (1/10) (10% / kill)
+* Wither - (1/12) (8.33% / kill)
 * [White Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-White-Gift) - (7.5% / gift)
