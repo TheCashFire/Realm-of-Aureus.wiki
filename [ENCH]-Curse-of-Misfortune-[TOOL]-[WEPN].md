@@ -1,4 +1,4 @@
-![](https://i.imgur.com/3Nm2UzO.png)
+![](https://i.imgur.com/iUW6fMV.png)
 ***
 The Curse of Misfortune enchantment is a Tier 0 curse. It has a maximum level of 5. This curse will make anything it is applied to produce substantially less material. The formula for the trigger chance is (20 * %level%)% per interaction, whether that be a mob slain or a block broken. When triggered, nothing will be dropped as loot, either from mobs or from blocks harvested. At level 5, no loot will be dropped at all. This curse can be applied to any tool or weapon.
 
