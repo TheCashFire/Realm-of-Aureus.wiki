@@ -72,5 +72,3 @@ Experience Bottles can be obtained from all of the following creatures;
 * Zombie
 * Zombie Villager
 * Zombified Piglin
-***
-This item can be also obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
