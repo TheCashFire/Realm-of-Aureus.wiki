@@ -27,8 +27,7 @@ Crystal Table - 100% chance of table to show up (an item from this table will al
 Odds and Ends Table - 80% chance of table to show up, 2 trades chosen per roll
 * [Tight Spring](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Tight-Spring) - 1 [Prismatic Rod](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Prismatic-Rod) - (Limit 10 trades per 6 hours)
 * [Volcanic Fragment](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Volcanic-Fragment) - 30 Crying Obsidian + 1 Dragon Egg - (Limit 20 trades per 6 hours)
-* Budding Amethyst (2) - 1 [Quintessence](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Quintessence) + 60 Amethyst Clusters (Fully Grown) - (Limit 20 trades per 6 hours)
-* [Gemini Compounder](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Gemini-Compounder) - 1 [Mossy Branch](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Mossy-Branch) - (Limit 10 trades per 6 hours)
+* Budding Amethyst (2) - 2 Creeper Spawn Eggs + 60 Amethyst Clusters (Fully Grown) - (Limit 20 trades per 6 hours)
 * [Tessa's Voidripper](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Tessa's-Voidripper) - 1 [Ancient Bone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ancient-Bone) + 2 Nether Stars - (Limit 10 trades per 6 hours)
 * Totem of Undying - 2 Imperial Gold Ingot + 10 Emeralds - (Limit 32 trades per 6 hours)
 * [Quicksilver Dust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Quicksilver-Dust) (2) - 1 [Stygian Iron Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D) + 2 Sugar - (Limit 64 trades per 6 hours)
@@ -80,7 +79,6 @@ Abaforth, the Sirrus town trader, will sell a slightly different version of this
 * [Tight Spring](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Tight-Spring) - 1 Prismatic Rod - (Limit 10 trades per 6 hours)
 * [Volcanic Fragment](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Volcanic-Fragment) - 30 Crying Obsidian + 1 Dragon Egg - (Limit 20 trades per 6 hours)
 * Budding Amethyst (2) - 1 [Quintessence](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Quintessence) + 60 Amethyst Clusters (Fully Grown) - (Limit 20 trades per 6 hours)
-* [Gemini Compounder](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Gemini-Compounder) - 1 [Mossy Branch](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Mossy-Branch) - (Limit 10 trades per 6 hours)
 * [Tessa's Voidripper](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Tessa's-Voidripper) - 1 [Ancient Bone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ancient-Bone) + 2 Nether Stars - (Limit 10 trades per 6 hours)
 * Totem of Undying - 2 Imperial Gold Ingot + 10 Emeralds - (Limit 32 trades per 6 hours)
 * [Quicksilver Dust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Quicksilver-Dust) (2) - 1 [Stygian Iron Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D) + 2 Sugar - (Limit 64 trades per 6 hours)
