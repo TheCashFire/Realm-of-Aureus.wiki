@@ -5,4 +5,4 @@ Violet's Catstaff is a magic wand capable of spawning a cat where you are standi
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Cat - (1/333) (0.3003% / kill)
+* Villager - (1/333) (0.3003% / kill)
