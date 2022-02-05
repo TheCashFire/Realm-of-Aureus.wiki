@@ -4,4 +4,4 @@ A Block of Limitless Snow is an imbued source material that grants the redeemer 
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Snow - (1/4000) (0.025% / block break)
+* Snow (not the block) - (1/4000) (0.025% / block break)
