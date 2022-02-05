@@ -8,9 +8,11 @@ The ores that apply to this enchantment are;
 * Diamond Ore
 * Redstone Ore
 * Emerald Ore
+* Lapis Lazuli Ore
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Lapis Lazuli Ore - (1/50) (2% / ore)
+* Deepslate Lapis Lazuli Ore - (1/50) (2% / ore)
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
