@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Zj1IbJP.png)
+![](https://i.imgur.com/PgV97Yd.png)
 ***
 Heartpiercer is a Tier 3 bow. It can be used to craft [Uncut Earthen Emerald](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D).
 
