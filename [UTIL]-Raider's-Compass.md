@@ -3,5 +3,15 @@
 A Raider's Compass is a consumable utility item. Its ability, Gloom, grants the consumer with 2 minutes 30 seconds of the effect Bad Omen. This helps attract raids to villages.
 
 ***
+
+To craft a Raider's Compass, use the crafting placement below. The required ingredients are;
+
+![](https://i.imgur.com/Zwi3BzM.png)
+
+* 3 [Stygian Ingots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D)
+* 1 Compass
+* 1 Spyglass
+
+***
 This item can be obtained from the following sources with the corresponding drop rate;
 * Pillager - (1/150) (0.666% chance / kill)
