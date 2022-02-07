@@ -4,4 +4,14 @@ Aren's Chronometer is a niche utility device with a wide variety of applications
 
 ***
 
+To craft an Aren's Chronometer, use the crafting placement below. The required ingredients are;
+
+![](https://i.imgur.com/UYlAv5T.png)
+
+* 3 [Stygian Iron Ingots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D)
+* 1 Compass
+* 1 Spyglass
+
+***
+
 This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
