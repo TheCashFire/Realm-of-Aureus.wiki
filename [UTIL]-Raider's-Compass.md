@@ -8,7 +8,7 @@ To craft a Raider's Compass, use the crafting placement below. The required ingr
 
 ![](https://i.imgur.com/Zwi3BzM.png)
 
-* 3 [Stygian Ingots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D)
+* 3 [Stygian Iron Ingots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D)
 * 1 Compass
 * 1 Spyglass
 
