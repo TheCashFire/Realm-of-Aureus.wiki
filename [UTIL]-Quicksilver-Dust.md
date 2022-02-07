@@ -4,4 +4,12 @@ Quicksilver Dust is a consumable powder that will cleanse the user of any and al
 
 ***
 
-This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
+To craft a Raider's Compass, use the crafting placement below. The required ingredients are;
+
+![](https://i.imgur.com/Zwi3BzM.png)
+
+* 1 [Stygian Iron Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D)
+* 8 Sugar
+
+***
+This item can also be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
