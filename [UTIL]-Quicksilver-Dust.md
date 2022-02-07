@@ -4,7 +4,7 @@ Quicksilver Dust is a consumable powder that will cleanse the user of any and al
 
 ***
 
-To craft a Raider's Compass, use the crafting placement below. The required ingredients are;
+To craft Quicksilver Dust, use the crafting placement below. The required ingredients are;
 
 ![](https://i.imgur.com/Zwi3BzM.png)
 
