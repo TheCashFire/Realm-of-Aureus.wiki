@@ -4,4 +4,4 @@ A Raider's Compass is a consumable utility item. Its ability, Gloom, grants the 
 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
-* Pillager - (1/300) (0.333% chance / kill)
+* Pillager - (1/150) (0.666% chance / kill)
