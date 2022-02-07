@@ -8,9 +8,10 @@ To craft an Aren's Chronometer, use the crafting placement below. The required i
 
 ![](https://i.imgur.com/UYlAv5T.png)
 
-* 3 [Stygian Iron Ingots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D)
-* 1 Compass
-* 1 Spyglass
+* 4 [Imperial Gold Ingots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D)
+* 2 [Astral Diamonds](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D)
+* 1 [Earthen Binding Stone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Binding-Stone-%5B!%5D)
+* 1 Clock
 
 ***
 
