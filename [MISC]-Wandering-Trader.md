@@ -27,7 +27,7 @@ Crystal Table - 100% chance of table to show up (an item from this table will al
 Odds and Ends Table - 80% chance of table to show up, 2 trades chosen per roll
 * [Tight Spring](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Tight-Spring) - 1 [Prismatic Rod](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Prismatic-Rod) - (Limit 10 trades per 6 hours)
 * [Volcanic Fragment](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Volcanic-Fragment) - 30 Crying Obsidian + 1 Dragon Egg - (Limit 20 trades per 6 hours)
-* Budding Amethyst (2) - 2 Creeper Spawn Eggs + 60 Amethyst Clusters (Fully Grown) - (Limit 20 trades per 6 hours)
+* Budding Amethyst (2) - 3 Slime Spawn Eggs + 60 Amethyst Clusters (Fully Grown) - (Limit 20 trades per 6 hours)
 * Totem of Undying - 2 Imperial Gold Ingot + 10 Emeralds - (Limit 32 trades per 6 hours)
 * [Quicksilver Dust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Quicksilver-Dust) (2) - 1 [Stygian Iron Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D) + 2 Sugar - (Limit 64 trades per 6 hours)
 ***
@@ -72,7 +72,7 @@ Abaforth, the Sirrus town trader, will sell a slightly different version of this
 * [Crystal Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Crystal-Crate) - 60 Amethyst Blocks + 1 Dragon Egg - (Limit 10 trades per 6 hours)
 * [Tight Spring](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Tight-Spring) - 1 Prismatic Rod - (Limit 10 trades per 6 hours)
 * [Volcanic Fragment](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Volcanic-Fragment) - 30 Crying Obsidian + 1 Dragon Egg - (Limit 20 trades per 6 hours)
-* Budding Amethyst (2) - 2 Creeper Spawn Eggs + 60 Amethyst Clusters (Fully Grown) - (Limit 20 trades per 6 hours)
+* Budding Amethyst (2) - 2 Slime Spawn Eggs + 60 Amethyst Clusters (Fully Grown) - (Limit 20 trades per 6 hours)
 * Totem of Undying - 2 Imperial Gold Ingot + 10 Emeralds - (Limit 32 trades per 6 hours)
 * [Quicksilver Dust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Quicksilver-Dust) (2) - 1 [Stygian Iron Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D) + 2 Sugar - (Limit 64 trades per 6 hours)
 * [Scroll of Direction](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSCRL%5D-Scroll-of-Direction) - 1 [Brose's Paxel](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Brose's-Paxel) + 1 [Astral Binding Stone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Binding-Stone-%5B!%5D) - (Limit 5 trades per 6 hours)
