@@ -59,6 +59,7 @@ Tags in the wiki are currently marked as follows:
 * [RARE] - Rare Event Items
 * [ARTF] - Artifact
 * [NPCS] - NPC's of importance
+* [DALY] - Daily Events or Things-To-Do
 * [MISC] - Other items that do not fit into these categories
 
 **Trailing Tags**
