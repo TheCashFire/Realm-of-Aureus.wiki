@@ -49,6 +49,7 @@ Tier III Tomes have an equal chance of turning into the following enchantments;
 * [Bomb Arrows](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Bomb-Arrows-%5BWEPN%5D)
 * [Disarm](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Disarm-%5BWEPN%5D)
 * [Infernus](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Infernus-%5BWEPN%5D)
+* [Nimble](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Nimble-%5BWEPN%5D)
 * [Rage](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Rage-%5BTOOL%5D)
 * [Stun](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Stun-%5BWEPN%5D)
 * [Vampire](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Vampire-%5BWEPN%5D)
