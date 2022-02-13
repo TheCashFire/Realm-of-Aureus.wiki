@@ -4,4 +4,4 @@ The Golden Drachma is a magical coin that will fully restore the durability all 
 
 ***
 
-This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
+This item can be obtained from the [Mysterious Well](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BDALY%5D-Mysterious-Well).
