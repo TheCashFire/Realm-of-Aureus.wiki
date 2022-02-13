@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/PC6gr2i.png)
 ***
-The Curse of Breaking enchantment is a Tier 0 curse. It has a maximum level of 5. This curse will make anything it is applied to break much quicker than normal. The formula for the trigger chance is (20 * %level%)% per hit, and the extra durability lost is equal to the (%level%) of the enchantment. For example, Curse of Breaking V will trigger 100% of the time, meaning every hit, and will remove 1 + (the level, so 5) = 6 durability from the item per hit. High levels of this curse will make armor fall to pieces very quickly. This curse can be applied to any item with a durability bar.
+The Curse of Breaking enchantment is a Tier 0 curse. It has a maximum level of 5. This curse will make anything it is applied to break much quicker than normal. The formula for the trigger chance is (20 * %level%)% per hit, and the extra durability lost is equal to the (%level%) of the enchantment. For example, Curse of Breaking V will trigger 100% of the time, meaning every hit, and will remove 1 + (the level, so 5) = 6 durability from the item per hit. High levels of this curse will make gear fall to pieces very quickly. This curse can be applied to any item with a durability bar, but cannot be applied to anything with Unbreaking on it.
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
