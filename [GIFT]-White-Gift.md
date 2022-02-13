@@ -6,7 +6,7 @@ The White Gift is a reward obtained from voting for the server during the First 
 * [Mending I](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending) Book (7.5% / gift)
 * Unbreaking II Book (8.8% / gift)
 * [Mysterious Tome (Tier II)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (7.2% / gift)
-* Axolotl in a Bucket (9.4% / gift)
+* [White Gift Box](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-White-Gift-Box) (9.4% / gift)
 * 15 Spectral Arrows (12.7% / gift)
 * 2 Golden Apples (13.2% / gift)
 * 1 Golden Apple (Enchanted) (7.8% / gift)
