@@ -20,4 +20,6 @@ The White Gift is a reward obtained from voting for the server during the First 
 * [Black Partyhat](https://github.com/TheCashFire/Aureus/wiki/%5BRARE%5D-Black-Partyhat) (1.5% / gift)
 
 ***
-This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader). It can also be obtained from voting for the server in the First Age.
+* This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader). 
+* This item can be purchased from Jenna in Sirrus for 3 coins each.
+* It can also be obtained from voting for the server in the First Age.
