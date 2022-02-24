@@ -4,4 +4,4 @@ A Looch Cream is a hot cream used in crafting the [Trinket of Emberskin](https:/
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Magma Cream - (1/1000) (0.1% / kill)
+* Magma Cube - (1/1000) (0.1% / kill)
