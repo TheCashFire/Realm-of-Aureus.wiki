@@ -78,4 +78,4 @@ Tier V Tomes have an equal chance of turning into the following enchantments;
 These items can be obtained from the following sources;
 
 * As rewards for completing achievements and ranking up
-* Buyable from the Global Utility Store
+* The [Mysterious Well](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BDALY%5D-Mysterious-Well)
