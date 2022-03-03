@@ -1,4 +1,4 @@
-![](https://i.imgur.com/9GUiUsY.png)
+![](https://i.imgur.com/5Dfv5AI.png)
 ***
 The Godsword of Marimbe is a Tier 5 diamond sword that can be crafted. The ingredients required are listed below;
 * 2 [Astral Diamonds](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D)
