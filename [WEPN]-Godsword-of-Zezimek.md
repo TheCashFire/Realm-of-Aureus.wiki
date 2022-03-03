@@ -1,4 +1,4 @@
-![](https://i.imgur.com/jxfNtuD.png)
+![](https://i.imgur.com/R4P1ri6.png)
 ***
 The Godsword of Zezimek is a Tier 5 diamond sword that can be crafted. The ingredients required are listed below;
 * 2 [Astral Diamonds](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D)
