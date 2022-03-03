@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Hn5AsHK.png)
+![](https://i.imgur.com/s10Bw1S.png)
 ***
 The Godsword of Gensei is a Tier 5 diamond sword that can be crafted. The ingredients required are listed below;
 * 2 [Astral Diamonds](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D)
