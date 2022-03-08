@@ -5,4 +5,4 @@ The Golden Shovel is a Tier 1 golden shovel (...duh). It can be used to craft [R
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Magma Cube - (1/75) (1.333% / kill)
+* Magma Cube - (1/750) (0.1333% / kill)
