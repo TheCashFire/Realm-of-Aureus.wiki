@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/QW4pjBG.png)
 ***
-Stygian Iron is the Tier 2 material. To create an Imperial Gold Ingot, you must either smelt down an [Imperial Dragon Egg](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Imperial-Dragon-Egg) or craft it using a full durability, unmodified pink essence item and some regular gold ingots. Only a blast furnace will allow you to heat this metal hot enough to purify it. The method and crafting recipe for doing this can be seen below;
+Imperial Gold is the Tier 2 material. To create an Imperial Gold Ingot, you must either smelt down an [Imperial Dragon Egg](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Imperial-Dragon-Egg) or craft it using a full durability, unmodified pink essence item and some regular gold ingots. Only a blast furnace will allow you to heat this metal hot enough to purify it. The method and crafting recipe for doing this can be seen below;
 
 ![](https://i.imgur.com/egmgJyh.png)
 
