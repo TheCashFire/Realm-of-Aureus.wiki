@@ -5,4 +5,4 @@ Brozco's Hurricane is a Tier 2 bow. It can be used to craft [Raw Imperial Gold](
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Ghast - (1/40) (2.5% / kill)
+* Ghast - (1/100) (1% / kill)
