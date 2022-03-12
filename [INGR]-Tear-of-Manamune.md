@@ -4,4 +4,4 @@ A Tear of Manamune is a sad, wet tear used in crafting the [Trinket of Regrowth]
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Ghast - (1/750) (0.1333% / kill)
+* Ghast - (1/1000) (0.1% / kill)
