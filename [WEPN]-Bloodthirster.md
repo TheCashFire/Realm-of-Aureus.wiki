@@ -5,4 +5,4 @@ Bloodthirster is a Tier 3 golden sword. It can be used to craft [Uncut Earthen E
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Ghast - (1/60) (1.667% / kill)
+* Ghast - (1/400) (0.25% / kill)
