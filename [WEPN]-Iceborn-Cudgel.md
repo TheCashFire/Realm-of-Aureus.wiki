@@ -1,4 +1,4 @@
-![](https://i.imgur.com/OFXTKye.png)
+![](https://i.imgur.com/LOIimZF.png)
 ***
 Iceborn Cudgel is a Tier 1 wooden battleaxe. It can be used to craft [Raw Stygian Iron](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D).
 
