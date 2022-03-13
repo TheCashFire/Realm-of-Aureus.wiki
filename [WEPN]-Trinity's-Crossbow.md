@@ -1,4 +1,4 @@
-![](https://i.imgur.com/QZ2iMWJ.png)
+![](https://i.imgur.com/d9YWzJI.png)
 ***
 Trinity's Crossbow is a Tier 5 crossbow. It can be used to craft [Uncut Astral Diamond](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D).
 
