@@ -1,4 +1,4 @@
-![](https://i.imgur.com/ZLjqxuD.png)
+![](https://i.imgur.com/tk5vRXL.png)
 ***
 Mercury Treads are a Tier 1 pair of chainmail boots. It can be used to craft [Raw Stygian Iron](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D).
 
