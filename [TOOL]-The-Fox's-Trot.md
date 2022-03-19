@@ -5,4 +5,4 @@ The Fox's Trot is a magic wand capable of spawning a fox where you are standing 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Fox - (1/333) (0.3003% / kill)
+* Fox - (1/600) (0.1667% / kill)
