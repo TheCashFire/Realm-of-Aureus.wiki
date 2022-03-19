@@ -16,7 +16,6 @@ There is a list of creatures you _cannot_ obtain eggs from. They are;
 * Ender Dragon
 * Elder Guardian
 * Evoker
-* Fox
 * Ravager
 * Shulker
 * Villager
