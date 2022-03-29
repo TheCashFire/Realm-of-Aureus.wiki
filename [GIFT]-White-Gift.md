@@ -21,5 +21,5 @@ The White Gift is a reward obtained from voting for the server during the First 
 
 ***
 * This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader). 
-* This item can be purchased from Jenna in Sirrus for 3 coins each.
+* This item could be purchased from Jenna in Sirrus for 3 coins each in the First Age.
 * It can also be obtained from voting for the server in the First Age.
