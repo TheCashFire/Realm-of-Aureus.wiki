@@ -39,6 +39,7 @@ By combining one of these items with Pure Netherite, the respective items will b
 
 ![](https://i.imgur.com/yAUB2JM.png)
 
+***
 * [Koristo's Broadsword](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Koristo's-Broadsword)
 
 ![](https://i.imgur.com/wmaPv3X.png)
