@@ -1,6 +1,6 @@
 The Wandering Trader has been given an alternate trade inventory in order to make them more unique. Once every 2 hours, all trader inventories will refresh, resulting in a different loadout of trade goods as well as reset global item limits on each trade. Abaforth, the Sirrus town trader, will also sell the items listed below, but never moves.
 
-Each refresh, 7 items are chosen from the main table, and 7 microblocks from the microblocks table. The main table is listed below. The microblocks table is extensive, but includes a miniature copy of almost any block in the game. 
+Each refresh, 7 items are chosen from the main table, and 7 microblocks from the microblocks table. The main table is listed below. The microblocks table is extensive, but includes a miniature copy of almost any block in the game. Abaforth will not sell any microblocks.
 
 ***
 * [Masterwork Bow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Bow) = 3 [Masterwork Components](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 2 trades per refresh)
