@@ -1,8 +1,26 @@
-The Wandering Trader has been given an alternate trade inventory in order to make them more unique. Once every 6 hours, wild trader inventories will refresh, resulting in a different loadout of trade goods as well as reset global item limits on each trade. Abaforth, the Sirrus town trader, will sell a slightly different version of this list, seen at the bottom.
+The Wandering Trader has been given an alternate trade inventory in order to make them more unique. Once every 2 hours, all trader inventories will refresh, resulting in a different loadout of trade goods as well as reset global item limits on each trade. Abaforth, the Sirrus town trader, will also sell the items listed below, but never moves.
 
-There are certain trade tables that are rolled each hour, and a certain number of drops from each table that are given to the trader. Each is listed below, with its chance for the table to show up and how many trades are offered;
+Each refresh, 7 items are chosen from the main table, and 7 microblocks from the microblocks table. The main table is listed below. The microblocks table is extensive, but includes a miniature copy of almost any block in the game. 
 
 ***
+* [Masterwork Bow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Bow) - 3 [Masterwork Components](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 2 trades per refresh)
+* [Masterwork Crossbow](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Crossbow) - 3 [Masterwork Components](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 2 trades per refresh)
+* [Masterwork Fishing Rod](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Masterwork-Fishing-Rod) - 3 [Masterwork Components](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 2 trades per refresh)
+* [Masterwork Shield](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Shield) - 3 [Masterwork Components](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 2 trades per refresh)
+* [Masterwork Trident](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Masterwork-Trident) - 3 [Masterwork Components](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component) + 1 Enchanted Book (Mending) - (Limit 2 trades per refresh)
+* Lapis Lazuli (32) - 60 Amethyst Blocks - (Limit 25 trades per refresh)
+* Emerald (10) - 50 Amethyst Blocks - (Limit 25 trades per refresh)
+* Diamond (5) - 50 Amethyst Blocks - (Limit 20 trades per refresh)
+* Prismarine Crystals (10) - 20 Amethyst Blocks - (Limit 50 trades per refresh)
+* End Crystal (1) - 30 Amethyst Blocks + 1 [Stygian Iron Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D) - (Limit 20 trades per refresh)
+* [Caseus Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Caseus-Crate) - 16 [Imperial Gold Ingots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D) + 8 [Alchemical Amethyst](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Alchemical-Amethyst-(!)) - (Limit 5 trades per refresh)
+* [Crystal Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Crystal-Crate) - 3 [Astral Diamonds](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D) + 4 [Alchemical Amethyst](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Alchemical-Amethyst-(!)) - (Limit 5 trades per refresh)
+
+
+
+
+***
+
 Rare Item Drop Table - 50% chance for the table to show up, 1 trade chosen per roll
 * [Caseus Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Caseus-Crate) - 5 Dragon Eggs + 5 Nether Stars - (Limit 10 trades per 6 hours)
 * [Pure Netherite Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Pure-Netherite-Ingot) - 1 Netherite Ingot + 3 Nether Stars - (Limit 10 trades per 6 hours)
