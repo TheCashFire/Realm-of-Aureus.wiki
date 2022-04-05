@@ -41,5 +41,7 @@ By combining one of these items with Pure Netherite, the respective items will b
 
 * [Koristo's Broadsword](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Koristo's-Broadsword)
 
+![](https://i.imgur.com/wmaPv3X.png)
+
 ![](https://i.imgur.com/MNDElN1.png)
 * Crafted, requiring the 4 Godswords; [Saradi](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Saradi), [Zezimek](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Zezimek), [Gensei](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Gensei), and [Marimbe](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Marimbe).
