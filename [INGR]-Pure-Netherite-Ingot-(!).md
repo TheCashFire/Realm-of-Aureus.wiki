@@ -4,8 +4,6 @@
 
 ![](https://i.imgur.com/qw5ciGs.png)
 
-![](https://i.imgur.com/naQDPYb.png)
-
 ***
 A Pure Netherite Ingot is the Tier 6 material. It is uncraftable, but can be used to upgrade a short list of Tier 5 items, including;
 
