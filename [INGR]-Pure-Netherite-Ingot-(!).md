@@ -9,7 +9,7 @@ A Pure Netherite Ingot is the Tier 6 material. To create a Pure Netherite Ingot,
 * 4 Nether Stars
 * 1 [Soul Fragment](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Soul-Fragment)
 
-Only a blast furnace will allow you to heat this metal hot enough to purify it. It can be used to upgrade a short list of items, including;
+Only a blast furnace will allow you to heat this metal hot enough to purify it. Once you do, though, it can be used to upgrade a short list of items, including;
 
 * [Helm of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Helm-of-Neezniot)
 * [Ancient Greatplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Ancient-Greatplate)
@@ -18,7 +18,7 @@ Only a blast furnace will allow you to heat this metal hot enough to purify it. 
 * [Aspect of the Bastion](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Aspect-of-the-Bastion)
 * 4 Godswords; [Saradi](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Saradi), [Zezimek](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Zezimek), [Gensei](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Gensei), and [Marimbe](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Marimbe)
 
-By combining one of these items with a Pure Netherite Ingot in a smithing table, the respective items will become;
+By combining one of these items with Pure Netherite, the respective items will become the following;
 * [Bascinet of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Bascinet-of-Neezniot)
 
 ![](https://i.imgur.com/KvpNBSq.png)
