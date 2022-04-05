@@ -37,7 +37,7 @@ By combining one of these items with Pure Netherite, the respective items will b
 
 * [The Mediator](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-The-Mediator)
 
-![](https://i.imgur.com/4iCBRhX.png)
+![](https://i.imgur.com/yAUB2JM.png)
 
 * [Koristo's Broadsword](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Koristo's-Broadsword)
 
