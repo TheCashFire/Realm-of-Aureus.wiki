@@ -1,18 +1,23 @@
 ![](https://i.imgur.com/25hoaIT.png)
 
-![](https://i.imgur.com/3K20WQm.png)
-
 ![](https://i.imgur.com/qw5ciGs.png)
 
 ***
-A Pure Netherite Ingot is the Tier 6 material. It is uncraftable, but can be used to upgrade a short list of Tier 5 items, including;
+A Pure Netherite Ingot is the Tier 6 material. To create a Pure Netherite Ingot, you must craft the Impure Netherite Slag using the following ingredients;
+
+* 4 Netherite Ingots
+* 4 Nether Stars
+* 1 [Soul Fragment](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Soul-Fragment)
+
+Only a blast furnace will allow you to heat this metal hot enough to purify it. It can be used to upgrade a short list of items, including;
 
 * [Helm of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Helm-of-Neezniot)
 * [Ancient Greatplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Ancient-Greatplate)
 * [Tassets of the Solari](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Tassets-of-the-Solari)
 * [Chrysalis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Chrysalis)
+* [Aspect of the Bastion](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Aspect-of-the-Bastion)
 
-By combining one of these items with a Pure Netherite Ingot in a smithing table, the respective armors will become;
+By combining one of these items with a Pure Netherite Ingot in a smithing table, the respective items will become;
 * [Bascinet of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Bascinet-of-Neezniot)
 
 ![](https://i.imgur.com/KvpNBSq.png)
@@ -29,5 +34,11 @@ By combining one of these items with a Pure Netherite Ingot in a smithing table,
 
 ![](https://i.imgur.com/HJw4xGH.png)
 
-***
-This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
+* [The Mediator](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-The-Mediator)
+
+![](https://i.imgur.com/4iCBRhX.png)
+
+* [Koristo's Broadsword](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Koristo's-Broadsword)
+
+![](https://i.imgur.com/MNDElN1.png)
+* Crafted, requiring the 4 Godswords; [Saradi](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Saradi), [Zezimek](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Zezimek), [Gensei](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Gensei), and [Marimbe](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Marimbe).
