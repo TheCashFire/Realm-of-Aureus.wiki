@@ -5,4 +5,4 @@ Soul Sandals are a Tier 3 pair of netherite boots. When worn, they will allow yo
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Strider - (1/500) (0.2% / kill)
+* Strider - (1/300) (0.333% / kill)
