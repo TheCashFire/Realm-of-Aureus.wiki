@@ -12,3 +12,8 @@ To craft a Call of the Sea, use the crafting placement below. The required ingre
 * 1 [Tavia's Fishing Rod](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Tavia's-Fishing-Rod)
 * 1 [Earthen Binding Stone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Binding-Stone-%5B!%5D)
 * 1 Heart of the Sea
+
+***
+This item can be obtained from the following natural sources with the corresponding drop rate;
+
+* Guardian - (1/500) (0.2% / kill)
