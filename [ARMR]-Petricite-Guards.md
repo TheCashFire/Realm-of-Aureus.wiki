@@ -6,4 +6,4 @@ A pair of Petricite Guards is the upgraded version of the Chrysalis boots. It re
 
 ![](https://i.imgur.com/RF6ddhH.png)
 
-![](https://i.imgur.com/HJw4xGH.png)
+![](https://i.imgur.com/hGOTdJ7.png)
