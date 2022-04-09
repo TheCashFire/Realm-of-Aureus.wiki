@@ -10,7 +10,7 @@ Alchemical Amethyst is a Tier 4 material. It is used mainly for its magical prop
 ***
 To obtain Unrefined Alchemical Clusters, you must farm them from geodes. 
 
-Small Amethyst Bud - (1/2000) (0.05% / bud)
-Medium Amethyst Bud - (1/1000) (0.1% / bud)
-Large Amethyst Bud - (1/750) (0.1333% / bud)
-Amethyst Cluster - (1/500) (0.2% / bud)
+* Small Amethyst Bud - (1/2000) (0.05% / bud)
+* Medium Amethyst Bud - (1/1000) (0.1% / bud)
+* Large Amethyst Bud - (1/750) (0.1333% / bud)
+* Amethyst Cluster - (1/500) (0.2% / bud)
