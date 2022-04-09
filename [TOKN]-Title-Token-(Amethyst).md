@@ -5,4 +5,4 @@ The Amethyst Title Token is a consumable item that will grant the user access to
 ***
 This item can be obtained from the following natural sources with the corresponding drop rate;
 
-* Amethyst (block) - (1/2500) (0.04% / block broken)
+* Amethyst Block - (1/2500) (0.04% / block broken)
