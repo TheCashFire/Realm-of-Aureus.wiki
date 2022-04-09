@@ -5,4 +5,4 @@ The CluckBane Title Token is an uncraftable token unlock that will grant the con
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Chicken - (1/5000) (0.02% / kill)
+* Chicken - (1/4000) (0.025% / kill)
