@@ -33,7 +33,7 @@ By combining one of these items with Pure Netherite, the respective items will b
 
 * [Petricite Guards](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Petricite-Guards)
 
-![](https://i.imgur.com/HJw4xGH.png)
+![](https://i.imgur.com/hGOTdJ7.png)
 
 * [The Mediator](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-The-Mediator)
 
