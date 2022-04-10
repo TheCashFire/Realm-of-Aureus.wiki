@@ -1,6 +1,7 @@
-![](https://i.imgur.com/vcwpCQG.png)
-***
-An Orange Partyhat was a planned commemorative hat received to be received from [White Gifts](https://github.com/TheCashFire/Aureus/wiki/%5BGIFT%5D-White-Gift). It is largely cosmetic, providing the player with an orange Party title and a circle of flames while worn. It acts similarly to other partyhats, but was never added to the White Gift. It is the only partyhat color in the collection that is entirely unobtainable.
+![](https://i.imgur.com/dwQlJbx.png)
 
 ***
-Through an error in the creation of the [White Gift](https://github.com/TheCashFire/Aureus/wiki/%5BGIFT%5D-White-Gift), this item can not be obtained in game through normal means.
+An Orange Partyhat is a vote reward from the Second Age. It is largely cosmetic, providing the player with an orange Party title and spinning flame particle display while worn. When receiving one, the recipient will have their name imprinted upon the leather permanently, even if traded or sold to another player. This way, you will always know who found this particular hat. 
+
+***
+This item can be obtained from opening [Red Gifts](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Red-Gift).
