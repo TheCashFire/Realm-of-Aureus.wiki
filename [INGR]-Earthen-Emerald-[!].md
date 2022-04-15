@@ -28,6 +28,7 @@ Uncut Earthen Emerald can be crafted using any of the following items below as t
 * [Mathias's Wizard Hat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Mathias's-Wizard-Hat)
 * [Mortal Reminder](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Mortal-Reminder)
 * [Mossy Branch](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Mossy-Branch)
+* [Particularly Red Mushroom](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMISC%5D-Particularly-Red-Mushroom)
 * [Pickaxe of the Divine](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Pickaxe-of-the-Divine)
 * [Prismatic Rod](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Prismatic-Rod)
 * [Skeleton Mask](https://github.com/TheCashFire/Aureus/wiki/%5BARMR%5D-Skeleton-Mask)
