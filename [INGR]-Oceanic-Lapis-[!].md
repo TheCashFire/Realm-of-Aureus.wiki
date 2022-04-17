@@ -15,6 +15,7 @@ It can also be crafted by smelting an Oceanic Dragon Egg in a blast furnace, pro
 ***
 Uncut Oceanic Lapis can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * [Bee's Knees](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Bee's-Knees)
+* [Bladence](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Bladence)
 * [Block of Limitless Cobbled Deepslate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Block-of-Limitless-Cobbled-Deepslate)
 * [Block of Limitless Cobblestone](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Cobblestone)
 * [Block of Limitless Dirt](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BUTIL%5D-Block-of-Limitless-Dirt)
