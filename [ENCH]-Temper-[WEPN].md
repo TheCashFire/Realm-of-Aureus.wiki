@@ -1,9 +1,10 @@
-![](https://i.imgur.com/qXfpvHf.png)
+![](https://i.imgur.com/T6hnqeq.png)
 ***
-The Telekinesis enchantment is a Tier 5 enchantment. It has a maximum level of 4. It has a (25 * %level%)% chance to activate when a block is broken. When activated, the block mined will automatically be placed inside your inventory. This enchantment may be applied to all tools.
+The Temper enchantment is a Tier 5 enchantment. It has a maximum level of 5. It has a 100% chance to activate, meaning it will always be a permanently active effect. The lower the users health, the higher damage a weapon with Temper will do. The damage increase is in percentage form, and will increase by (0.01 * %level%) percent for every 1 lost heart. The maximum damage increase cap is set to 1.5x damage. This enchantment may be applied to swords and axes.
+
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Ender Dragon - (1/6) (16.67% / kill)
+* FILL - (1/6) (16.67% / kill)
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
