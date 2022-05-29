@@ -6,6 +6,7 @@ A Mysterious Tome is a rare book capable of revealing a random unique enchantmen
 Tier I Tomes have an equal chance of turning into the following enchantments;
 * [Bane of Netherspawn](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Bane-of-Netherspawn-%5BWEPN%5D)
 * [Blindness](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Blindness-%5BWEPN%5D)
+* [Blunt Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Blunt-Arrows-%5BWEPN%5D)
 * [Breath](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Breath-%5BARMR%5D)
 * [Confusion](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Confusion-%5BWEPN%5D)
 * [Cure](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Cure-%5BWEPN%5D)
@@ -38,6 +39,7 @@ Tier II Tomes have an equal chance of turning into the following enchantments;
 * [Rocket](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Rocket-%5BWEPN%5D)
 * [Sated](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Sated-%5BARMR%5D)
 * [Sonic](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Sonic-%5BARMR%5D)
+* [Spark Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Spark-Arrows-%5BWEPN%5D)
 * [Teleport](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Teleport-%5BWEPN%5D)
 * [Thunder](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Thunder-%5BWEPN%5D)
 * [Wither](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Wither-%5BWEPN%5D)
@@ -46,6 +48,7 @@ Tier II Tomes have an equal chance of turning into the following enchantments;
 ![](https://i.imgur.com/uxQBGtD.png)
 
 Tier III Tomes have an equal chance of turning into the following enchantments;
+* [Acclivity Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Acclivity-Arrows-%5BWEPN%5D)
 * [Bomb Arrows](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Bomb-Arrows-%5BWEPN%5D)
 * [Disarm](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Disarm-%5BWEPN%5D)
 * [Infernus](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Infernus-%5BWEPN%5D)
@@ -61,6 +64,7 @@ Tier III Tomes have an equal chance of turning into the following enchantments;
 
 Tier IV Tomes have an equal chance of turning into the following enchantments;
 * [Compact](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Compact-%5BTOOL%5D)
+* [Dragonfire Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Dragonfire-Arrows-%5BWEPN%5D)
 * [Regrowth](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Regrowth-%5BARMR%5D)
 * [Tunnel](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Tunnel-%5BTOOL%5D)
 * [Veinmine](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Veinmine-%5BTOOL%5D)
@@ -74,6 +78,7 @@ Tier V Tomes have an equal chance of turning into the following enchantments;
 * [Genesis](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Genesis-%5BWEPN%5D)
 * [Scavenger](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Scavenger-%5BWEPN%5D)
 * [Telekinesis](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Telekinesis-%5BTOOL%5D)
+* [Temper](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Temper-%5BWEPN%5D)
 ***
 These items can be obtained from the following sources;
 
