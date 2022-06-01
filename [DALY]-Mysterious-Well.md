@@ -4,14 +4,14 @@ The Mysterious Well is a daily event that allows you to reach your hand into a w
 
 * [Silver Drachma](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Silver-Drachma) (10% / roll)
 * [Golden Drachma](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Golden-Drachma) (5% / roll)
-* [Mysterious Tome I](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (15% / roll)
-* [Mysterious Tome II](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (11% / roll)
-* [Mysterious Tome III](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (5% / roll)
-* [Mysterious Tome IV](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (3% / roll)
-* [Mysterious Tome V](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (1% / roll)
+* [Mysterious Tome I](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (14% / roll)
+* [Mysterious Tome II](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (10% / roll)
+* [Mysterious Tome III](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (6% / roll)
+* [Mysterious Tome IV](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (4% / roll)
+* [Mysterious Tome V](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (2% / roll)
 * [Mending](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending) Book (8% / roll)
-* Diamond (3) (3% / roll)
-* Emerald (5) (6% / roll)
+* Diamond (3) (4% / roll)
+* Emerald (5) (7% / roll)
 * Glass Bottle (1) (5% / roll)
 * Cod Bucket (1) (5% / roll)
 * Salmon Bucket (1) (5% / roll)
@@ -21,6 +21,7 @@ The Mysterious Well is a daily event that allows you to reach your hand into a w
 * Water Bucket (1) (1% / roll)
 * Wait Disc (1) (2% / roll)
 * Otherside Disc (1) (2% / roll)
+* [Lamp of Knowledge](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARTF%5D-Lamp-of-Knowledge) (2% / roll)
 
 ***
 This daily event is located in the Sirrus Grove.
