@@ -35,6 +35,7 @@ Uncut Earthen Emerald can be crafted using any of the following items below as t
 * [Soulfire Boots](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Soulfire-Boots)
 * [Soul Sandals](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Soul-Sandals)
 * [Spitfire Ballista](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Spitfire-Ballista)
+* [Tavia's Favorite Fishing Rod](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Tavia's-Favorite-Fishing-Rod)
 * [The Second Skin](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-The-Second-Skin)
 * [Tight Spring](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Tight-Spring)
 * [Warped Mattock](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Warped-Mattock)
