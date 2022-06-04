@@ -3,6 +3,6 @@
 ***
 An Experience Tome is a common text capable of granting the user some experience in the skill of that tome. Each skill has its equivalent tome, and will reward the user with experience following the scaling formula below;
 
-Experience Rewarded = 1200 * (Random Number, from 0 to 1) + (1000 * Skill Level)
+Experience Rewarded = 1200 * (Random Number, from 0 to 1) * (Skill Level) + (1000 * Skill Level)
 
 Each tome is consumed after use.
