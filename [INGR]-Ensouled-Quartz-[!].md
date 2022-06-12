@@ -8,28 +8,8 @@
 
 ![](https://i.imgur.com/NQSWpZy.png)
 ***
+Ensouled Quartz is a Tier 6 material. 
 
+To create Ensouled Quartz, you must first obtain 4 pieces of [Uncut Quartz](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Uncut-Quartz). Once you have these, you can craft Unrefined Ensouled Quartz by combining 4 [Uncut Quartz](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Uncut-Quartz), 4 Chiseled Quartz Blocks, and 1 [Soul Fragment](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Soul-Fragment). This will yeild 1 Unrefined Ensouled Quartz, which can be smelted in a blast furnace to make 1 Ensouled Quartz.
 
-
-Astral Diamond is the Tier 5 material. To create an Astral Diamond, you must either smelt down an [Astral Dragon Egg](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Dragon-Egg) or craft it using a full durability, unmodified gold essence item and some regular diamonds. Only a blast furnace will allow you to heat this gem hot enough to cut it. The method and crafting recipe for doing this can be seen below;
-
-![](https://i.imgur.com/vF6Zl6D.png)
-
-It can also be crafted by smelting an Astral Dragon Egg in a blast furnace, producing 1 Uncut Astral Diamond.
-
-![](https://i.imgur.com/1jyoLrY.png)
-***
-Uncut Astral Diamond can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
-* [Ancient Greatplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Ancient-Greatplate)
-* [Aspect of the Bastion](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Aspect-of-the-Bastion)
-* [Chrysalis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Chrysalis)
-* [Eldritch Crossbow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Eldritch-Crossbow)
-* [Hellish Broadaxe](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Hellish-Broadaxe)
-* [Helm of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Helm-of-Neezniot)
-* [Malachai's Pickaxe](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BTOOL%5D-Malachai's-Pickaxe)
-* [Ruby's Earthripper](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Ruby's-Earthripper)
-* [Tassets of the Solari](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Tassets-of-the-Solari)
-* [Trident of Oceanus](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Trident-of-Oceanus)
-* [Trinity's Crossbow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Trinity's-Crossbow)
-* [Twisted Bow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Twisted-Bow)
-* [Wing of the Dragon](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Wing-of-the-Dragon)
+Due to the difficult nature of soul refining, you are only able to craft Unrefined Ensouled Quartz if you are in one of two biomes; A Soul Sand Valley, or the Void. Similarly, once you have created the Unrefined Ensouled Quartz, it takes 5 minutes, or 300 seconds, to properly refine it into usable Ensouled Quartz. If attempted in a biome that is not one of those two, the crafting recipe will not work, and the blast furnace will activate, but not smelt.
