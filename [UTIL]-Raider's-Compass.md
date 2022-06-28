@@ -14,4 +14,4 @@ To craft a Raider's Compass, use the crafting placement below. The required ingr
 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
-* Pillager - (1/150) (0.666% chance / kill)
+* Pillager - (1/300) (0.333% chance / kill)
