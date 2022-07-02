@@ -6,4 +6,4 @@
 Training Armor is a set of equipment geared for skill training. It grants the wearer a global XP boost in any skills trained while wearing the pieces. Wearing multiple pieces will stack the percentage effect, up to a total of 4% with the full set. Though it has a high Unbreaking enchantment, it can still fall apart rather quickly, so be careful when using it.
 
 ***
-This armor set can not currently be obtained naturally.
+These items can be obtained from opening [Orange Gifts](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Orange-Gift).
