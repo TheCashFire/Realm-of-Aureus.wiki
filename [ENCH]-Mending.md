@@ -7,3 +7,4 @@ This enchantment can be obtained in book form from the following sources with th
 * Wither - (1/12) (8.33% / kill)
 * [White Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-White-Gift) - (7.5% / gift)
 * [Red Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Red-Gift) - (7.5% / gift)
+* [Orange Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Orange-Gift) - (7.0% / gift)
