@@ -1,6 +1,6 @@
-![](https://i.imgur.com/LMeVHpK.png)
+![](https://i.imgur.com/x0gkrM1.png)
 ***
-The Scroll of Teleportation is a consumable scroll that will teach the user how to use the /tpa command. Using the /tpa command has a 3 minute cooldown between uses.
+The Scroll of Teleportation is a consumable scroll that will teach the user how to bypass the /tpa command cooldown. By default, the /tpa command has a 10 minute cooldown between uses.
 
 ***
 
