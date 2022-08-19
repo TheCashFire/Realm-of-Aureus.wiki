@@ -1,4 +1,4 @@
-![](https://i.imgur.com/scmyqYR.png)
+![](https://i.imgur.com/3J0kLMs.png)
 ***
 The Combust enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (10 * %level%)% chance to activate when an enemy hits your shield. When successfully activated, the attacker will be lit on fire for (3.0 * %level%) seconds. This enchantment may be added to shields only.
 
