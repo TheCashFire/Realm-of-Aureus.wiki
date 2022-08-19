@@ -50,6 +50,7 @@ Tier II Tomes have an equal chance of turning into the following enchantments;
 Tier III Tomes have an equal chance of turning into the following enchantments;
 * [Acclivity Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Acclivity-Arrows-%5BWEPN%5D)
 * [Bomb Arrows](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Bomb-Arrows-%5BWEPN%5D)
+* [Combust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Combust-%5BWEPN%5D)
 * [Disarm](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Disarm-%5BWEPN%5D)
 * [Infernus](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Infernus-%5BWEPN%5D)
 * [Nimble](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Nimble-%5BWEPN%5D)
@@ -65,6 +66,7 @@ Tier III Tomes have an equal chance of turning into the following enchantments;
 Tier IV Tomes have an equal chance of turning into the following enchantments;
 * [Compact](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Compact-%5BTOOL%5D)
 * [Dragonfire Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Dragonfire-Arrows-%5BWEPN%5D)
+* [Elemental Protection](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Elemental-Protection-%5BARMR%5D)
 * [Regrowth](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Regrowth-%5BARMR%5D)
 * [Tunnel](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Tunnel-%5BTOOL%5D)
 * [Veinmine](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Veinmine-%5BTOOL%5D)
