@@ -1,4 +1,4 @@
-![](https://i.imgur.com/mZTb7hf.png)
+![](https://i.imgur.com/MTcC8zg.png)
 ***
 The Elemental Protection enchantment is a Tier 4 enchantment. It has a maximum level of 5. It has a 100% chance to activate, meaning it is permanently active when worn. When on armor, it protects the wearer from Poison, Wither, Lightning, Freeze, and Magic damage done by potions by 0.1 damage per level of enchantment. This enchantment may be added to armor only.
 
