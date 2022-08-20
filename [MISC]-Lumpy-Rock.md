@@ -4,4 +4,4 @@ The Lumpy Rock is a rare item treasured only by the Wandering Trader. In exchang
 
 ***
 This item (first image) can be obtained from the following sources with the corresponding drop rate;
-* Stone - (1/10000) (0.01% / kill)
+* Stone - (1/10000) (0.01% / block broken)
