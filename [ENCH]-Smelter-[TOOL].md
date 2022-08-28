@@ -24,6 +24,8 @@ The list of affected blocks can be seen below. Each block will drop one of its a
 * Netherrack (_Nether Bricks (block)_)
 * Basalt (_Smooth Basalt_)
 * Wet Sponge (_Sponge_)
+* Stone (_Stone_)
+* Deepslate (_Deepslate_)
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Magma Cube - (1/75) (1.33% / kill)
