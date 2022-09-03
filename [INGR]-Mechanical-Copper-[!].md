@@ -1,5 +1,3 @@
-![](https://i.imgur.com/0b0jNHb.png)
-
 ![](https://i.imgur.com/rAj5eJH.png)
 ***
 Mechanical Copper is a Tier 2 material. It is used primarily in recipes that involve mechanical parts or automatic operations. It can be crafted into Raw Mechanical Copper Slag with the following ingredients;
