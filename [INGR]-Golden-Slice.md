@@ -4,4 +4,4 @@ Golden Slice is a fresh glistering melon used in crafting the [Trinket of Life](
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Melon Block - (1/1000) (0.1% / block broken)
+* Melon Block - (1/500) (0.2% / block broken)
