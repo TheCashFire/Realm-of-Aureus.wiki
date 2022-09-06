@@ -4,4 +4,4 @@ A Lucky Rabbit's Foot is a special rabbit's foot used in crafting the [Trinket o
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Rabbit - (1/1000) (0.1% / kill)
+* Rabbit - (1/500) (0.2% / kill)
