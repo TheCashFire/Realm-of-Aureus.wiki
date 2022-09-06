@@ -38,4 +38,5 @@ Each refresh, 7 items are chosen from the main table, and 7 microblocks from the
 * [Mysterious Tome (Tier III)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) - 1 [Earthen Emerald](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D) + 1 Book - (Limit 10 trades per refresh)
 * [Mysterious Tome (Tier IV)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) - 1 [Oceanic Lapis](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Oceanic-Lapis-%5B!%5D) + 1 Book - (Limit 10 trades per refresh)
 * [Mysterious Tome (Tier V)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) - 1 [Astral Diamond](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D) + 1 Book - (Limit 10 trades per refresh)
+* 2 Vindicator Spawn Eggs + 2 Piglin Spawn Eggs = 1 Piglin Brute Spawn Egg - (Limit 10 trades per refresh)
 ***
