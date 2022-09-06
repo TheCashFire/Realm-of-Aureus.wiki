@@ -4,4 +4,4 @@ A Notch's Apple is a very rare enchanted golden apple used in crafting the [Trin
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Piglin - (1/1000) (0.1% / kill)
+* Piglin - (1/750) (0.1333% / kill)
