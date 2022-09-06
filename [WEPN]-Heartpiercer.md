@@ -5,4 +5,4 @@ Heartpiercer is a Tier 3 bow. It can be used to craft [Uncut Earthen Emerald](ht
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Skeleton - (1/750) (0.1333% / kill)
+* Skeleton - (1/1000) (0.1% / kill)
