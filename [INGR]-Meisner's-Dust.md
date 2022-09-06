@@ -5,4 +5,4 @@ Meisner's Dust is a potent blaze powder catalyst used in many crafting recipes, 
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Blaze - (1/1500) (0.0667% / kill)
+* Blaze - (1/750) (0.1333% / kill)
