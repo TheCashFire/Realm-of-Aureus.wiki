@@ -1,6 +1,7 @@
+![](https://i.imgur.com/afgfsAx.png)
+***
 The Telekinesis enchantment is a Tier 5 enchantment. It has a maximum level of 4. It has a (25.0 * %level%)% chance to activate upon breaking a block. When successful, the mined block will be teleported into the inventory of the player wielding the enchantment. Experience mined from ores will still drop and will not be lost. 
 
-(Note: this enchantment is currently disabled in game due to a bug.)
 ***
 This Enchantment can be obtained in book form via the following sources with corresponding drop rates;
 * Ender Dragon - (1/6) (16.66%/kill)
