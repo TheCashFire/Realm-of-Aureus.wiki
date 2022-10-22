@@ -3,7 +3,7 @@
 The Sated enchantment is a Tier 2 enchantment. It has a maximum level of 3. It has a (33.3 * %level%) chance to activate every second when armor with the enchantment is worn. The formula for the amount of saturation gained per second from this enchantment is (%level% * 1.0). One point in this is equal to half a hunger bar. This enchantment may be added to armor only.
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Husk - (1/100) (1% / kill)
+* Husk - (1/200) (0.5% / kill)
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
