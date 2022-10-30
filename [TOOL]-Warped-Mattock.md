@@ -5,4 +5,4 @@ The Warped Mattock is a Tier 3 diamond pickaxe. It is enhanced with Fortune 4, h
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Warped Stem - (1/333) (0.333% / block)
+* Warped Stem - (1/400) (0.25% / block)
