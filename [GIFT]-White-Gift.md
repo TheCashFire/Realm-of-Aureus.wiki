@@ -20,5 +20,5 @@ The White Gift is a reward obtained from voting for the server during the First 
 * [Black Partyhat](https://github.com/TheCashFire/Aureus/wiki/%5BRARE%5D-Black-Partyhat) (1.5% / gift)
 
 ***
-* This item could be purchased from Jenna in Sirrus for 3 coins each in the First Age.
+* This item could be purchased from Jenna in Sirrus for 300 coins each in the First Age.
 * It could also be obtained from voting for the server in the First Age.
