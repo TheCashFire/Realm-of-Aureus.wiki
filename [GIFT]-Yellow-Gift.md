@@ -23,5 +23,5 @@ The Yellow Gift is a reward obtained from voting for the server during the Fourt
 * Ochre Froglight (2) (4% / gift)
 
 ***
-* This item could be purchased from Jenna in Sirrus for 12 coins each in the Fourth Age.
+* This item could be purchased from Jenna in Sirrus for 1,200 coins each in the Fourth Age.
 * It could also be obtained from voting for the server in the Fourth Age.
