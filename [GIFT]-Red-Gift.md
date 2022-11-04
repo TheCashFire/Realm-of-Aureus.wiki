@@ -22,5 +22,5 @@ The Red Gift is a reward obtained from voting for the server during the Second A
 * [PurpurHat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-PurpurHat) (1.0% / gift)
 
 ***
-* This item could be purchased from Jenna in Sirrus for 7 coins each in the Second Age.
+* This item could be purchased from Jenna in Sirrus for 700 coins each in the Second Age.
 * It could also be obtained from voting for the server in the Second Age.
