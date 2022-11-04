@@ -2,7 +2,7 @@
 ***
 The Red Gift is a reward obtained from voting for the server during the Second Age. It is free to open, and rewards one item from the table below. If a Purpurhat or Partyhat is rolled, the name inscribed on the item is that of the person who received it.
 
-* 3 coins (7.8% / gift)
+* 300 coins (7.8% / gift)
 * [Mending I](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending) Book (7.5% / gift)
 * Unbreaking II Book (8.8% / gift)
 * [Mysterious Tome (Tier II)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (7.2% / gift)
