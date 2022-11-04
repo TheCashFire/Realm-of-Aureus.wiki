@@ -2,7 +2,7 @@
 ***
 The Yellow Gift is a reward obtained from voting for the server during the Fourth Age. It is free to open, and rewards one item from the table below. If a rare item is rolled, the name inscribed on the item is that of the person who received it.
 
-* 5 coins (8.0% / gift)
+* 500 coins (8.0% / gift)
 * [Mending I](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending) Book (8.0% / gift)
 * Unbreaking II Book (10.0% / gift)
 * [Mysterious Tome (Tier I)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (7.0% / gift)
