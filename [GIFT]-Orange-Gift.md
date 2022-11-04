@@ -2,7 +2,7 @@
 ***
 The Orange Gift is a reward obtained from voting for the server during the Third Age. It is free to open, and rewards one item from the table below. If an Intellishell is rolled, the name inscribed on the item is that of the person who received it.
 
-* 4 coins (8.0% / gift)
+* 400 coins (8.0% / gift)
 * [Mending I](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending) Book (7.0% / gift)
 * Unbreaking II Book (9.0% / gift)
 * [Mysterious Tome (Tier I)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (5.0% / gift)
