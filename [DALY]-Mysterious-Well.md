@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/HapqBsk.png)
 ***
-The Mysterious Well is a daily event that allows you to reach your hand into a well for a chance at some rare loot. It can be opened once every 82,800 seconds, or 23 hours, and gives the user a choice of where to reach. Of the 27 tiles, each one rolls a drop; Drops are not specified to each tile per day. The drop table is listed below;
+The Mysterious Well is a daily event that allows you to reach your hand into a well for a chance at some rare loot. It can be opened once every 16 hours, and gives the user a choice of where to reach. Of the 27 tiles, each one rolls a drop; Drops are not specified to each tile per day. The drop table is listed below;
 
 * [Silver Drachma](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Silver-Drachma) (10% / roll)
 * [Golden Drachma](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Golden-Drachma) (5% / roll)
