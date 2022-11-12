@@ -29,7 +29,7 @@ By combining one of these items with Pure Netherite in a Smithing Table, the res
 
 * [Tassets of the Lunari](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Tassets-of-the-Lunari)
 
-![](https://i.imgur.com/ZIKUJlx.png)
+![](https://i.imgur.com/NjAziax.png)
 
 * [Petricite Guards](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Petricite-Guards)
 
