@@ -50,7 +50,7 @@ Tier II Tomes have an equal chance of turning into the following enchantments;
 Tier III Tomes have an equal chance of turning into the following enchantments;
 * [Acclivity Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Acclivity-Arrows-%5BWEPN%5D)
 * [Bomb Arrows](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Bomb-Arrows-%5BWEPN%5D)
-* [Combust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Combust-%5BWEPN%5D)
+* [Combust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Combust-%5BARMR%5D)
 * [Disarm](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Disarm-%5BWEPN%5D)
 * [Infernus](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Infernus-%5BWEPN%5D)
 * [Nimble](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Nimble-%5BWEPN%5D)
