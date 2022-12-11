@@ -8,5 +8,6 @@ This enchantment can be obtained in book form from the following sources with th
 * [White Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-White-Gift) - (7.5% / gift)
 * [Red Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Red-Gift) - (7.5% / gift)
 * [Orange Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Orange-Gift) - (7.0% / gift)
+* [Yellow Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Yellow-Gift) - (8.0% / gift)
 
 Mending is exempt from the 5 max rule, as it is a vanilla enchantment.
