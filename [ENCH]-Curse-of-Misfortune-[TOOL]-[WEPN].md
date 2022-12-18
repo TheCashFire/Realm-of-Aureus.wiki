@@ -6,6 +6,11 @@ The Curse of Misfortune enchantment is a Tier 0 curse. It has a maximum level of
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Zoglin - (1/50) (2% / kill)
 
+This enchantment conflicts with the following enchantments;
+
+* Fortune
+* Looting
+
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
 
