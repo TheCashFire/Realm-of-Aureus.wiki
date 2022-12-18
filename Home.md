@@ -64,3 +64,6 @@ Tags in the wiki are currently marked as follows:
 
 **Trailing Tags**
 * [!] - General Knowledge about a specific area
+
+**Note from the wikian:** Thanks for using the wiki! we're glad you make use of our resources!
+
