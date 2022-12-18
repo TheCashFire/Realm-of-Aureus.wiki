@@ -5,7 +5,7 @@ The Shock enchantment is a Tier 1 enchantment. It has a maximum level of 5. It h
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Slime - (1/75) (1.33% / kill)
 
-This enchantment conflicts with the following enchantments. 
+This enchantment conflicts with the following enchantments;
 
 * Veinmine
 * Tunnel
