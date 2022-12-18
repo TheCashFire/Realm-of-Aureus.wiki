@@ -7,6 +7,20 @@ As arrows typically fly farther than thrown enderpearls on account of the streng
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Enderman - (1/300) (0.333% / kill)
 
+This enchantment conflicts with any enchantment modifying a bow's projectile. These include; 
+
+* Acclivity Arrows
+* Blunt Arrows
+* Bomb Arrows (Unobtainable)
+* Dragonfire Arrows
+* Explosive Arrows
+* Poisoned Arrows
+* Spark Arrows
+* Withered Arrows
+* Punch
+* Flame 
+* Fireball
+
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
 
