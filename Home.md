@@ -22,7 +22,7 @@ Some items may also have a colored (+) preceding them. Each color means somethin
 
 Some people may also have suffixes attached to the end of their in-game names. They mean;
 * White [O] - Server Operator / Owner, only appears during network issues requiring override permissions
-* Green [MD] - Managing Director, secondary owner
+* Green [M] - Managing Director, secondary owner
 * Red [A] - Network Admin, responsible for technical support, capable of handling the most important situations
 * Red [GM] - GameMaster, listens to player feedback and controls the flow of the game as a whole
 * Purple [M] - Community Moderator, responsible for general server and event management as well as mouthpieces for the community leaders
@@ -46,7 +46,7 @@ Tags in the wiki are currently marked as follows:
 **Preceding Tags**
 * [ENCH] - Enchantments (Enchanted Books)
 * [INGR] - Ingredient, Material, Catalyst
-* [WEPN] - Weapons (Sword, Bow, Crossbow, Shield, Battleaxe, Pickaxe, Shovel, Hoe, Trident, Shield)
+* [WEPN] - Weapons (Sword, Bow, Crossbow, Shield, Battle Axe, Pickaxe, Shovel, Hoe, Trident, Shield)
 * [TOOL] - Tools (Axe, Pickaxe, Shovel, Hoe, Shears, Fishing Rod)
 * [ARMR] - Armors (Helmet, Chestplate, Leggings, Boots, Elytra)
 * [TRNK] - Trinkets
@@ -54,7 +54,7 @@ Tags in the wiki are currently marked as follows:
 * [TOKN] - Title tokens
 * [SCRL] - Scrolls
 * [TOME] - Mysterious Tomes
-* [CRTE] - Crates
+* [CRTE] - Crates, Chests
 * [GIFT] - Event Gifts
 * [RARE] - Rare Event Items
 * [ARTF] - Artifact
