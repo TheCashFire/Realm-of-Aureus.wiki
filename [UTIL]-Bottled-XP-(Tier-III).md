@@ -1,8 +1,8 @@
-![](https://i.imgur.com/C27OQAI.png)
+![](https://i.imgur.com/wBknulN.png)
 ***
-Bottled XP (Tier III) is crafted using 9 [Bottled XP (Tier II)](https://github.com/TheCashFire/Aureus/wiki/%5BUTIL%5D-Bottled-XP-(Tier-II)). It compacts experience down to a single, one-click item, saving the user time in gaining experience. It also allows the sale of XP, as nearly all creatures drop enchanting experience in the form of bottles.
+Bottled XP (Tier III) is crafted using 8 [Bottled XP (Tier II)](https://github.com/TheCashFire/Aureus/wiki/%5BUTIL%5D-Bottled-XP-(Tier-II)) and 1 Gold Ingot. It compacts experience down to a single, one-click item, saving the user time in gaining experience. It also allows the sale of XP, as nearly all creatures drop enchanting experience in the form of bottles.
 
-![](https://i.imgur.com/geVjju8.png)
+![](https://i.imgur.com/qahgPGf.png)
 
 ***
 Experience Bottles can be obtained from all of the following creatures;
