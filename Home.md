@@ -60,10 +60,11 @@ Tags in the wiki are currently marked as follows:
 * [ARTF] - Artifact
 * [NPCS] - NPC's of importance
 * [DALY] - Daily Events or Things-To-Do
+* [RUNE] - Runes, used in Magic and Spellwork
+* [SPBK] - Spellbooks, used to cast Magic and Spellwork
 * [MISC] - Other items that do not fit into these categories
 
 **Trailing Tags**
 * [!] - General Knowledge about a specific area
 
-**Note from the wikian:** Thanks for using the wiki! we're glad you make use of our resources!
-
+**Note from the Wikians:** Thanks for using the wiki! We're glad you make use of our resources!
