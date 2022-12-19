@@ -1,8 +1,8 @@
-![](https://i.imgur.com/KdyccOr.png)
+![](https://i.imgur.com/7JDNCwS.png)
 ***
-Bottled XP (Tier I) is crafted using 9 regular Bottles o' Enchanting. It compacts experience down to a single, one-click item, saving the user time in gaining experience. It also allows the sale of XP, as nearly all creatures drop enchanting experience in the form of bottles.
+Bottled XP (Tier I) is crafted using 8 regular Bottles o' Enchanting and 1 Copper Ingot. It compacts experience down to a single, one-click item, saving the user time in gaining experience. It also allows the sale of XP, as nearly all creatures drop enchanting experience in the form of bottles.
 
-![](https://i.imgur.com/geVjju8.png)
+![](https://i.imgur.com/0eYIDzm.png)
 
 ***
 Experience Bottles can be obtained from all of the following creatures;
