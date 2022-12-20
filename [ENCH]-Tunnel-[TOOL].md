@@ -52,4 +52,4 @@ The probability of getting a specific tier enchantment is outlined below;
 
 All enchantments of the same tier have the same chance of being rolled. Items will only roll enchantments that can fit on that item. The maximum number of enchantments that can come on a piece of mob-spawned gear is is 4; The maximum number of special enchantments is 1, per piece of gear. The level of the enchantments are randomized, within the range of that enchantment.
 
-Only a maximum of 5 custom enchantments may be added to any tool or weapon. any further attempts at adding an enchantment will destroy the wanted enchantment.
+A maximum of 5 custom enchantments may be added to any piece of equipment. Further attempts to add custom enchantments will destroy additional enchantments.
