@@ -18,7 +18,6 @@ Some items may also have a colored (+) preceding them. Each color means somethin
 * Green (+) - Item is from a server event
 * Magenta (+) - Item is one of a kind
 * White (+) - ???
-* Green ($) - Item can only be purchased from the server store
 
 Some people may also have suffixes attached to the end of their in-game names. They mean;
 * White [O] - Server Operator / Owner, only appears during network issues requiring override permissions
