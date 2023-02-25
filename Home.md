@@ -15,7 +15,7 @@ Some items may also have a colored (+) preceding them. Each color means somethin
 * Red (+) - Consumable item, Item that degrades to dust
 * Gold (+) - Item with a special effect or reuseable ability
 * Light Blue (+) - Item is unbreakable
-* Green (+) - Item is from a server event
+* Green (+) - Item is from a server event, Limited in quantity, Only obtainable once
 * Magenta (+) - Item is one of a kind
 * White (+) - ???
 
