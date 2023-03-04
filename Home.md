@@ -21,13 +21,13 @@ Some items may also have a colored (+) preceding them. Each color means somethin
 
 Some people may also have suffixes attached to the end of their in-game names. They mean;
 * White [O] - Server Operator / Owner, only appears during network issues requiring override permissions
-* Green [M] - Managing Director, secondary owner
-* Red [A] - Network Admin, responsible for technical support, capable of handling the most important situations
 * Red [GM] - GameMaster, listens to player feedback and controls the flow of the game as a whole
+* Green [M] - Managing Director, head of community management and sales support
+* Red [A] - Network Admin, responsible for technical support, capable of handling the most important situations
 * Purple [M] - Community Moderator, responsible for general server and event management as well as mouthpieces for the community leaders
 * Blue [M] - Player Moderator, responsible for community moderation
-* Red [YT] - YouTuber, responsible for content expression
-* Purple [T] - Twitch Streamer, responsible for content expression
+* Helper [H] - Helper, external owners and developers that lend a hand from time to time
+* Purple [S] - Streamer, responsible for content expression
 * Orange [III] - Tier III Member, Aureus
 * Yellow [II] - Tier II Member, Caseus
 * Silver [I] - Tier I Member, Argeus
