@@ -1,0 +1,27 @@
+![](https://i.imgur.com/PC6gr2i.png)
+***
+The Curse of Breaking enchantment is a Tier 0 curse. It has a maximum level of 5. This curse will make anything it is applied to break much quicker than normal. The formula for the trigger chance is (20 * %level%)% per hit, and the extra durability lost is equal to the (%level%) of the enchantment. For example, Curse of Breaking V will trigger 100% of the time, meaning every hit, and will remove 1 + (the level, so 5) = 6 durability from the item per hit. High levels of this curse will make gear fall to pieces very quickly. This curse can be applied to any item with a durability bar, but cannot be applied to anything with Unbreaking on it.
+
+***
+This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
+* Skeleton Horse - (1/10) (10% / kill)
+
+This enchantment conflicts with the following enchantments;
+
+* Unbreaking
+
+***
+This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
+
+The probability of getting a specific tier enchantment is outlined below;
+* Cursed (Tier 0) - 40%
+* Green (Tier 1) - 40%
+* Pink (Tier 2) - 30%
+* Red (Tier 3) - 15%
+* Yellow (Tier 4) - 10%
+* Gold (Tier 5) - 5%
+
+All enchantments of the same tier have the same chance of being rolled. Items will only roll enchantments that can fit on that item. The maximum number of total enchantments that can come on a loot-generated item is 5; The maximum number of special enchantments can is 3. The level of the enchantments are randomized, within the range of that enchantment.
+
+***
+This enchantment can also be obtained from fishing. The chance for an enchanted book or item to roll the special enchantment table is 10%. Once successfully rolled, a second roll uses the probabilities below to determine what tier enchantments get added to the book 
