@@ -4,7 +4,7 @@ The Sated enchantment is a Tier 2 enchantment. It has a maximum level of 3. It w
 
 * Level 1 - Feed 1/2 Hunger Bar per 10s, up to a cap of 2 Full Bars
 * Level 2 - Feed 1 Hunger Bar per 10s, up to a cap of 4 Full Bars
-* Level 3- Feed 1 1/2 Hunger Bars per 10s, up to a cap of 6 Full Bars
+* Level 3 - Feed 1 1/2 Hunger Bars per 10s, up to a cap of 6 Full Bars
 * Level 4 - Feed 2 Hunger Bars per 10s, up to a cap of 8 Full Bars
 * Level 5 - Feed 2 1/2 Hunger Bars per 10s, up to a cap of 10 Full Bars
 
