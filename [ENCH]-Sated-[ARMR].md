@@ -2,11 +2,11 @@
 ***
 The Sated enchantment is a Tier 2 enchantment. It has a maximum level of 3. It will activate every 10 seconds when a helmet with the enchantment is worn. The formula for the amount of saturation gained per second from this enchantment is (%level% * 1.0). One point in this is equal to half a hunger bar. The maximum amount of food that may be restored (the cap, persay) varies by the level of the enchantment.
 
-Level 1 - Feed 1/2 Hunger Bar per 10s, up to a cap of 2 Full Bars
-Level 2 - Feed 1 Hunger Bar per 10s, up to a cap of 4 Full Bars
-Level 3- Feed 1 1/2 Hunger Bars per 10s, up to a cap of 6 Full Bars
-Level 4 - Feed 2 Hunger Bars per 10s, up to a cap of 8 Full Bars
-Level 5 - Feed 2 1/2 Hunger Bars per 10s, up to a cap of 10 Full Bars
+* Level 1 - Feed 1/2 Hunger Bar per 10s, up to a cap of 2 Full Bars
+* Level 2 - Feed 1 Hunger Bar per 10s, up to a cap of 4 Full Bars
+* Level 3- Feed 1 1/2 Hunger Bars per 10s, up to a cap of 6 Full Bars
+* Level 4 - Feed 2 Hunger Bars per 10s, up to a cap of 8 Full Bars
+* Level 5 - Feed 2 1/2 Hunger Bars per 10s, up to a cap of 10 Full Bars
 
 This enchantment may be added to helmets or head items only.
 
