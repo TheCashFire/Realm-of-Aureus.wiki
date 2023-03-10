@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/3J0kLMs.png)
 ***
-The Combust enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (10 * %level%)% chance to activate when an enemy hits your shield. When successfully activated, the attacker will be lit on fire for (3.0 * %level%) seconds. This enchantment can be added to armor only.
+The Combust enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (10 * %level%)% chance to activate when an enemy hits you. When successfully activated, the attacker will be lit on fire for (3.0 * %level%) seconds. This enchantment can be added to chestplates only.
 
 ***
 This enchantment can be obtained in book form from [Mysterious Tomes (III)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome). 
