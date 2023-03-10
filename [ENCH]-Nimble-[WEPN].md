@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/ij526Z0.png)
 ***
-The Nimble enchantment is a Tier 3 enchantment. It has a maximum level of 5. This enchantment will give you a chance to receive a slain mobs drops straight to your inventory. The formula for the trigger chance is (20 * %level%)% per mob slain. When triggered, all mob drops from that kill will be placed in your inventory, if there is space. If there is no space, it will not be picked up. At level 5, loot will always be automatically collected. This enchantment may be applied to swords and axes.
+The Nimble enchantment is a Tier 3 enchantment. It has a maximum level of 5. This enchantment will allow you to receive a slain mobs drops straight in your inventory, if there is space. If there is no space, it will not be picked up. This enchantment may be applied to swords and axes.
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
