@@ -1,6 +1,10 @@
 ![](https://i.imgur.com/mORLH7D.png)
 ***
-The Sight enchantment is a Tier 1 enchantment. It has a maximum level of 2. It has a 100% chance to activate when wearing a helmet with this enchantment. The formula for the duration of the effect is (15.0 * %level%), in seconds. When a helmet with this enchantment is worn, the potion effect Night Vision is applied to the wearer for the duration. The effect level is always 1. This enchantment may be added to helmets only.
+The Sight enchantment is a Tier 1 enchantment. It has a maximum level of 2. It has a 100% chance to activate when wearing a helmet with this enchantment. When a helmet with this enchantment is worn, the potion effect Night Vision is applied to the wearer for the duration. The formula for the duration of the effect is based on the level and chart below. The effect level is always 1. This enchantment may be added to helmets only.
+
+* Level 1 - Grant Night Vision for 10s, reapplied every 10 seconds.
+* Level 2 - Grant Night Vision for 30s, reapplied every 10 seconds.
+
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Phantom - (1/100) (1% / kill)
