@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/afgfsAx.png)
 ***
-The Telekinesis enchantment is a Tier 5 enchantment. It has a maximum level of 4. It has a 100% chance to activate upon breaking a block, meaning it will always be active. When successful, the mined block will be teleported into the inventory of the player wielding the enchantment. Experience mined from ores will still drop and will not be lost. 
+The Telekinesis enchantment is a Tier 5 enchantment. It has a maximum level of 1. It has a 100% chance to activate upon breaking a block, meaning it will always be active. When successful, the mined block will be teleported into the inventory of the player wielding the enchantment. Experience mined from ores will still drop and will not be lost. 
 
 Mutually exclusive with the Wealth enchantment.
 
