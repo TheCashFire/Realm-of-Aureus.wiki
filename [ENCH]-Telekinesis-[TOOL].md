@@ -6,7 +6,7 @@ Mutually exclusive with the Wealth enchantment.
 
 ***
 This Enchantment can be obtained in book form via the following sources with corresponding drop rates;
-* Ender Dragon - (1/6) (16.66%/kill)
+* Ender Dragon - (1/20) (5.0% / kill)
 
 ***
 
