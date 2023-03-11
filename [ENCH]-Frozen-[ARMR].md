@@ -1,4 +1,4 @@
-![](https://i.imgur.com/3J0kLMs.png)
+![](https://i.imgur.com/uUZSX3D.png)
 ***
 The Frozen enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (10 * %level%)% chance to activate when an enemy hits you. When successfully activated, the attacker will be slowed for (3.0 * %level%) seconds. This enchantment can be added to chestplates only.
 
