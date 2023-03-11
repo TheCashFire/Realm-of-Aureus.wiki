@@ -1,4 +1,4 @@
-![](https://i.imgur.com/PC6gr2i.png)
+![](https://i.imgur.com/3zlCSns.png)
 ***
 The Curse of Fragility enchantment is a Tier 0 curse. It has a maximum level of 1. This curse will prevent any item it is on from being reworked in an anvil or grindstone, essentially making the item unforgeable. It is permanently active, and has no chance to activate. This curse can be applied to anything.
 
