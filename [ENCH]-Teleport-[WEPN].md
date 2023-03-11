@@ -5,7 +5,7 @@ The Teleport enchantment is a Tier 2 enchantment. It has a maximum level of 4. I
 As arrows typically fly farther than thrown enderpearls on account of the strength of the bow. Enderpearls summoned from this enchantment can be launched farther and with more precision than normal.
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Enderman - (1/300) (0.333% / kill)
+* Enderman - (1/1000) (0.1% / kill)
 
 This enchantment conflicts with any enchantment modifying a bow's projectile. These include; 
 
