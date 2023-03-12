@@ -7,6 +7,7 @@ The Designer's Emblem is an exclusive title token and trophy for having designed
 * Cuummy_Wummy - October 7th, 2022 (Fire's Muggin' Stick Concept)
 * KwispyBagel - October 7th, 2022 (Tavia's Miniquest)
 * Obviouslee - October 7th, 2022 (Various menu designs)
+* .SoulessFirst - March 12th, 2023 (Design of Sirrus Remodeling Housing)
 
 ***
 This item can not be obtained normally. The only way to obtain it is to be granted one as a reward from an Admin.
