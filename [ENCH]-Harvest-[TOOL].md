@@ -1,9 +1,9 @@
 ![](https://i.imgur.com/1ayo76q.png)
 ***
-The Harvest enchantment is a Tier 2 enchantment. It has a maximum level of 1. It has a 100% chance to activate when breaking a crop. When used on a fully grown crop, the crop will automatically be replanted and the produce will be dropped. When a non-fully-grown crop is broken, it will revert back to its first growth stage, giving no produce. Upon right-clicking a farmland block with a hoe, you will automatically plant crops from your inventory. This behavior also works when breaking the crops. This enchantment may be added to hoes only. 
+The Harvest enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (20 * %level%)% chance to activate when breaking a crop. When used on a fully grown crop, the crop will automatically be replanted and the produce will be dropped. When a non-fully-grown crop is broken, it will revert back to its first growth stage, giving no produce. Upon right-clicking a farmland block with a hoe, you will automatically plant crops from your inventory. This behavior also works when breaking the crops. This enchantment may be added to hoes only. 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Mooshroom - (1/500) (0.2% chance / kill)
+* Mooshroom - (1/100) (1.0% chance / kill)
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
