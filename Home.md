@@ -55,7 +55,7 @@ Tags in the wiki are currently marked as follows:
 * [TOME] - Mysterious Tomes
 * [CRTE] - Crates, Chests
 * [GIFT] - Event Gifts
-* [RARE] - Rare Event Items
+* [RARE] - Rare Event ItemsA
 * [ARTF] - Artifact
 * [NPCS] - NPC's of importance
 * [DALY] - Daily Events or Things-To-Do
