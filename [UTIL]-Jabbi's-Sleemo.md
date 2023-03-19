@@ -5,4 +5,4 @@ Jabbi's Sleemo is a utility item that will grant the user an astounding 30% armo
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Slime - (1/1000) (0.1% / kill)
+* Swamp Snail - (1/1000) (0.1% / kill)
