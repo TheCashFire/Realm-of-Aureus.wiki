@@ -7,7 +7,6 @@ Eggs cannot be obtained from creatures that spawn from spawner blocks.
 Spawn eggs are able to be used on spawners to create a spawner of that type of mob.
 
 There is a list of creatures you _cannot_ obtain eggs from. They are;
-* Allay
 * Axolotl
 * Bee
 * Blaze
