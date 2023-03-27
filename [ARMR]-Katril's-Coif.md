@@ -5,4 +5,4 @@ Katril's Coif is a Tier 2 chainmail helmet. It can be used to craft [Raw Imperia
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Pillager - (1/250) (0.4% / kill)
+* Pillager - (1/400) (0.25% / kill)
