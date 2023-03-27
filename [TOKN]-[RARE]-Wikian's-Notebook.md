@@ -5,6 +5,7 @@ The Wikian's Notebook is an exclusive title token and trophy for having contribu
 * RNGdice - February 13th, 2022
 * ChoccyChip - March 3rd, 2022
 * KwispyBagel - October 1st, 2022
+* flyingwithafish - March 27th, 2023
 
 ***
 This item can not be obtained normally. The only way to obtain it is to be granted one as a reward from an Admin.
