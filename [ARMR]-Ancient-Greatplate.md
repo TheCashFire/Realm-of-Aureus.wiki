@@ -5,4 +5,4 @@ An Ancient Greatplate is a Tier 5 diamond chestplate. It can be used to craft [U
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Wither - (1/25) (4% / kill)
+* Wither - (1/32) (3.125% / kill)
