@@ -7,4 +7,4 @@ An Astral Dragon Egg must be smelted in a blast furnace in order to make an Uncu
 ![](https://i.imgur.com/1jyoLrY.png)
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
-* Ender Dragon - (1/50) (2% / kill)
+* Ender Dragon - (1/100) (1% / kill)
