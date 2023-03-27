@@ -5,4 +5,4 @@ The Pickaxe of the Divine is a Tier 3 diamond pickaxe. It can be used to craft [
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* Ender Dragon - (1/6) (16.667% / kill)
+* Ender Dragon - (1/8) (12.5% / kill)
