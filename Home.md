@@ -57,9 +57,9 @@ Tags in the wiki are currently marked as follows:
 * [TOME] - Mysterious Tomes
 * [CRTE] - Crates, Chests
 * [GIFT] - Event Gifts
-* [RARE] - Rare Event ItemsA
+* [RARE] - Rare Event Items
 * [ARTF] - Artifact
-* [NPCS] - NPC's of importance
+* [NPCS] - NPC's of Importance
 * [DALY] - Daily Events or Things-To-Do
 * [RUNE] - Runes, used in Magic and Spellwork
 * [SPBK] - Spellbooks, used to cast Magic and Spellwork
