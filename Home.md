@@ -2,6 +2,8 @@ Welcome to the Realm of Aureus Wiki!
 
 Information on any custom item, enchantment, or other special process can be found here, by searching for its name in the search box on the right. If you come across any errors or believe something is missing, please let TheCashFire (ign: Divine_Mine) know.
 
+We hope you enjoy your stay!
+***
 For reference, the rarity scale is as follows;
 * Unspecial - White
 * Common (T1) - Lime Green
@@ -11,6 +13,7 @@ For reference, the rarity scale is as follows;
 * Legendary (T5) - Gold
 * Artifact (T6) - Light Blue
 
+***
 Some items may also have a colored (+) preceding them. Each color means something different:
 * Red (+) - Consumable item, Item that degrades to dust
 * Gold (+) - Item with a special effect or reuseable ability
@@ -19,6 +22,7 @@ Some items may also have a colored (+) preceding them. Each color means somethin
 * Magenta (+) - Item is one of a kind
 * White (+) - ???
 
+***
 Some people may also have suffixes attached to the end of their in-game names. They mean;
 * White [O] - Server Operator / Owner, only appears during network issues requiring override permissions
 * Red [GM] - GameMaster, listens to player feedback and controls the flow of the game as a whole
@@ -31,8 +35,6 @@ Some people may also have suffixes attached to the end of their in-game names. T
 * Orange [III] - Tier III Member, Aureus
 * Yellow [II] - Tier II Member, Caseus
 * Silver [I] - Tier I Member, Argeus
-
-Hope you enjoy your stay!
 
 ***
 Server IP - play.aureusmc.net
