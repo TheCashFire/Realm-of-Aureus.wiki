@@ -64,6 +64,7 @@ Tags in the wiki are currently marked as follows:
 * [DALY] - Daily Events or Things-To-Do
 * [RUNE] - Runes, used in Magic and Spellwork
 * [AMMO] - Ammunition
+* [RCPE] - Blueprints and Recipes
 * [SPBK] - Spellbooks, used to cast Magic and Spellwork
 * [MISC] - Other items that do not fit into these categories
 
