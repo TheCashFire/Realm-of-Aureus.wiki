@@ -63,6 +63,7 @@ Tags in the wiki are currently marked as follows:
 * [NPCS] - NPC's of Importance
 * [DALY] - Daily Events or Things-To-Do
 * [RUNE] - Runes, used in Magic and Spellwork
+* [AMMO] - Ammunition
 * [SPBK] - Spellbooks, used to cast Magic and Spellwork
 * [MISC] - Other items that do not fit into these categories
 
