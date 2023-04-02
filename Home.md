@@ -59,6 +59,7 @@ Tags in the wiki are currently marked as follows:
 * [GIFT] - Event Gifts
 * [RARE] - Rare Event Items
 * [ARTF] - Artifact
+* [COSM] - Cosmetic Item
 * [NPCS] - NPC's of Importance
 * [DALY] - Daily Events or Things-To-Do
 * [RUNE] - Runes, used in Magic and Spellwork
