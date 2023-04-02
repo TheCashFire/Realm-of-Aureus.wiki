@@ -65,6 +65,7 @@ Tags in the wiki are currently marked as follows:
 * [RUNE] - Runes, used in Magic and Spellwork
 * [AMMO] - Ammunition
 * [RCPE] - Blueprints and Recipes
+* [KEYS] - Keys
 * [SPBK] - Spellbooks, used to cast Magic and Spellwork
 * [MISC] - Other items that do not fit into these categories
 
