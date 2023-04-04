@@ -1,4 +1,4 @@
-Mikhail has a small magic hut within Lower [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas).
+Mikhail has a small hut within Lower [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas).
 
 Mikhail was once the last crystal miners for the forge, he had been working for 43 years before retiring and is willing to sell you a few of the souvenirs he’s picked up from his days mining gems.
 
