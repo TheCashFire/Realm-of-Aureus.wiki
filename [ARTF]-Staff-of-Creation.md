@@ -5,4 +5,4 @@ The Staff of Creation is one of the five godly artifacts left behind by the crea
 It also has a passive ability. When holding it in either a hand or inventory, the player will be under the constant effect of Regeneration I. Because of the creative abilities of this artifact, some of its power also seeps into the player, restoring them to full health over time.
 
 ***
-This artifact can be obtained from Nyla in the town of Sirrus for 75,000 coins.
+This artifact can be obtained from Nyla in the town of Sirrus for 150,000 coins.
