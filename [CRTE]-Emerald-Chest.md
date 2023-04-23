@@ -4,7 +4,7 @@ The Emerald Chest is the reward for defeating [Cicadus, the Blighted Pest](https
 
 The contents of the chest are listed below;
 
-* [Crystal Title (Emerald]() (1% / roll)
+* [Crystal Title (Emerald)]() (1% / roll)
 * [Pristine Emerald]() (1% / roll)
 * [Eye of Cicadus]() (1.67% / roll)
 * 1 [Scrap of Knowledge]() (6.67% / roll)
