@@ -53,22 +53,48 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 **J**
 * [[ENCH] Jump [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Jump-%5BARMR%5D)
 ***
-**K**
-* N/A
-***
-**L**
-* N/A
-***
 **M**
-*[[ENCH] Mending](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending)
+* [[ENCH] Mending](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending)
 ***
 **N**
 * [[ENCH] Nimble [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Nimble-%5BWEPN%5D)
 ***
-**O**
-* N/A
+
 ***
 **P**
 * [[ENCH] Paralyze [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Paralyze-%5BWEPN%5D)
 * [[ENCH] Poisoned Arrows [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Poisoned-Arrows-%5BWEPN%5D)
 * [[ENCH] Precise [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Precise-%5BTOOL%5D)
+***
+**R**
+* [[ENCH] Rage [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Rage-%5BTOOL%5D)
+* [[ENCH] Regrowth [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Regrowth-%5BARMR%5D)
+* [[ENCH] Rocket [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Rocket-%5BWEPN%5D)
+***
+**S**
+* [[ENCH] Sated [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Sated-%5BARMR%5D)
+* [[ENCH] Scavenger [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Scavenger-%5BWEPN%5D)
+* [[ENCH] Shock [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Shock-%5BTOOL%5D)
+* [[ENCH] Sight [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Sight-%5BARMR%5D)
+* [[ENCH] Smelter [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Smelter-%5BTOOL%5D)
+* [[ENCH] Sonic [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Sonic-%5BARMR%5D)
+* [[ENCH] Spark Arrows [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Spark-Arrows-%5BWEPN%5D)
+***
+**T**
+* [[ENCH] Telekinesis [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Telekinesis-%5BTOOL%5D)
+* [[ENCH] Teleport [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Teleport-%5BWEPN%5D)
+* [[ENCH] Temper [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Temper-%5BWEPN%5D)
+* [[ENCH] Thunder [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Thunder-%5BWEPN%5D)
+* [[ENCH] Tunnel [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Tunnel-%5BTOOL%5D)
+***
+**V**
+* [[ENCH] Vampire [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Vampire-%5BWEPN%5D)
+* [[ENCH] Veinmine [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Veinmine-%5BTOOL%5D)
+* [[ENCH] Venom [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Venom-%5BWEPN%5D)
+***
+**W**
+* [[ENCH] Wealth [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Wealth-%5BTOOL%5D)
+* [[ENCH] Whirlwind [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Whirlwind-%5BWEPN%5D)
+* [[ENCH] Wise [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Wise-%5BWEPN%5D)
+* [[ENCH] Wither [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Wither-%5BWEPN%5D)
+* [[ENCH] Withered Arrows [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Withered-Arrows-%5BWEPN%5D)
