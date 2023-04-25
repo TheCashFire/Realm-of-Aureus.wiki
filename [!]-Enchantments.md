@@ -33,11 +33,42 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 ***
 **F**
 * [[ENCH] Fatigue [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Fatigue-%5BARMR%5D)
-* 
-*
-*
-*
-*
-*
-*
-*
+* [[ENCH] Fireball [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Fireball-%5BWEPN%5D)
+* [[ENCH] Flame Walker [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Flame-Walker-%5BARMR%5D)
+* [[ENCH] Frozen [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Frozen-%5BARMR%5D)
+***
+**G**
+* [[ENCH] Genesis [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Genesis-%5BWEPN%5D)
+***
+**H**
+* [[ENCH] Hardened [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Hardened-%5BARMR%5D)
+* [[ENCH] Harvest [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Harvest-%5BTOOL%5D)
+* [[ENCH] Haste [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Haste-%5BTOOL%5D)
+* [[ENCH] Headhunter [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Headhunter-%5BWEPN%5D)
+***
+**I**
+* [[ENCH] Ice Aspect [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Ice-Aspect-%5BWEPN%5D)
+* [[ENCH] Infernus [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Infernus-%5BWEPN%5D)
+***
+**J**
+* [[ENCH] Jump [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Jump-%5BARMR%5D)
+***
+**K**
+* N/A
+***
+**L**
+* N/A
+***
+**M**
+*[[ENCH] Mending](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending)
+***
+**N**
+* [[ENCH] Nimble [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Nimble-%5BWEPN%5D)
+***
+**O**
+* N/A
+***
+**P**
+* [[ENCH] Paralyze [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Paralyze-%5BWEPN%5D)
+* [[ENCH] Poisoned Arrows [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Poisoned-Arrows-%5BWEPN%5D)
+* [[ENCH] Precise [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Precise-%5BTOOL%5D)
