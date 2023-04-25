@@ -70,6 +70,6 @@ Tags in the wiki are currently marked as follows:
 * [MISC] - Other items that do not fit into these categories
 
 **Trailing Tags**
-* [!] - General Knowledge about a specific area
+* [!] - General Knowledge about a specific area / Global Pages
 
 **Note from the Wikians:** Thanks for using the wiki! We're glad you make use of our resources!
