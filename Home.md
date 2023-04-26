@@ -70,6 +70,7 @@ Tags in the wiki are currently marked as follows:
 * [SPBK] - Spellbooks, used to cast Magic and Spellwork
 * [MOBS] - Unique, non-vanilla creatures
 * [BOSS] - Bosses
+* [AREA] - Special Areas
 * [MISC] - Other items that do not fit into these categories
 
 **Note from the Wikians:** Thanks for using the wiki! We're glad you make use of our resources!
