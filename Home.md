@@ -53,7 +53,7 @@ Tags in the wiki are currently marked as follows:
 * [ARMR] - Armors (Helmet, Chestplate, Leggings, Boots, Elytra)
 * [TRNK] - Trinkets
 * [UTIL] - Utility items, QOL items
-* [TOKN] - Title tokens
+* [TOKN] - Title tokens + Passes
 * [SCRL] - Scrolls
 * [TOME] - Mysterious Tomes
 * [CRTE] - Crates, Chests
