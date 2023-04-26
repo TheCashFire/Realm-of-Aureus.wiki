@@ -45,6 +45,7 @@ Discord - discord.aureusmc.net
 Tags in the wiki are currently marked as follows:
 
 **Preceding Tags**
+* [!] - General Knowledge
 * [ENCH] - Enchantments (Enchanted Books)
 * [INGR] - Ingredient, Material, Catalyst
 * [WEPN] - Weapons (Sword, Bow, Crossbow, Shield, Battle Axe, Pickaxe, Shovel, Hoe, Trident, Shield)
@@ -67,9 +68,8 @@ Tags in the wiki are currently marked as follows:
 * [RCPE] - Blueprints and Recipes
 * [KEYS] - Keys
 * [SPBK] - Spellbooks, used to cast Magic and Spellwork
+* [MOBS] - Unique, non-vanilla creatures
+* [BOSS] - Bosses
 * [MISC] - Other items that do not fit into these categories
-
-**Trailing Tags**
-* [!] - General Knowledge about a specific area / Global Pages
 
 **Note from the Wikians:** Thanks for using the wiki! We're glad you make use of our resources!
