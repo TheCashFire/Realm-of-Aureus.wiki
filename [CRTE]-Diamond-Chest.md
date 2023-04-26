@@ -13,7 +13,7 @@ The contents of the chest are listed below;
 * 1 [Astral Diamond](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D) (8% / roll)
 * 2 [Astral Diamonds](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D) (4% / roll)
 * 3 [Power Runes](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Power-Rune) (13.33% / roll)
-* 4 [Power Runes](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Power-Rune (6.67% / roll)
+* 4 [Power Runes](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Power-Rune) (6.67% / roll)
 * 3 [Dark Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAMMO%5D-Dark-Arrow) (13.33% / roll)
 * 6 [Dark Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAMMO%5D-Dark-Arrow) (10% / roll)
 * 9 [Dark Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAMMO%5D-Dark-Arrow) (6.67% / roll)
