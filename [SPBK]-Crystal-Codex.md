@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/W87Wu0V.png)
 ***
-The Crystal Codex is a Tier 4 bow. It is soulbound, meaning that upon death, the wielder will retain it. It has access to 7 unique spells, listed below;
+The Crystal Codex is a Tier 4 spellbook. It is soulbound, meaning that upon death, the wielder will retain it. It has access to 7 unique spells, listed below;
 
 * Smaragdus Stamine - Teleport to the Emerald Layer (World-3)
 * Amethystus Stamine - Teleport to the Amethyst Layer (World-3)
