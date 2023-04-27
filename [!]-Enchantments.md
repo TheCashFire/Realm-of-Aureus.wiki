@@ -59,8 +59,6 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 **N**
 * [[ENCH] Nimble [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Nimble-%5BWEPN%5D)
 ***
-
-***
 **P**
 * [[ENCH] Paralyze [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Paralyze-%5BWEPN%5D)
 * [[ENCH] Poisoned Arrows [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Poisoned-Arrows-%5BWEPN%5D)
