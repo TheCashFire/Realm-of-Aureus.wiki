@@ -11,6 +11,9 @@ Astral Diamond is the Tier 5 material. To create an Astral Diamond, you must eit
 It can also be crafted by smelting an Astral Dragon Egg in a blast furnace, producing 1 Uncut Astral Diamond.
 
 ![](https://i.imgur.com/1jyoLrY.png)
+
+Astral Diamond can also be obtained in their processed state in the Diamond Layer of the Crystal Caverns. The chance of getting an Astral Diamond from a cavernous Deepslate Diamond Ore is 0.5%/ore.
+
 ***
 Uncut Astral Diamond can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * [Ancient Greatplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Ancient-Greatplate)
