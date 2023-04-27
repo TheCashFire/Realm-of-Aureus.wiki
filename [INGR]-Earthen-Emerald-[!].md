@@ -12,6 +12,8 @@ It can also be crafted by smelting an Earthen Dragon Egg in a blast furnace, pro
 
 ![](https://i.imgur.com/DtxYFL8.png)
 
+Earthen Emeralds can also be obtained in their processed state in the Emerald Layer of the Crystal Caverns. The chance of getting an Earthen Emerald from a cavernous Emerald Ore is 0.5%/ore.
+
 ***
 Uncut Earthen Emerald can be crafted using any of the following items below as the center ingredient, so long as it fits the requirements of being full durability and remains exactly as it was dropped;
 * [A Fool's Errand](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-A-Fool's-Errand)
