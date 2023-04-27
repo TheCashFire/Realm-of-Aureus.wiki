@@ -14,3 +14,10 @@ To obtain Unrefined Alchemical Clusters, you must farm them from geodes.
 * Medium Amethyst Bud - (1/1000) (0.1% / bud)
 * Large Amethyst Bud - (1/750) (0.1333% / bud)
 * Amethyst Cluster - (1/500) (0.2% / bud)
+
+Alchemical Amethyst can also be obtained in their processed state in the Amethyst Layer of the Crystal Caverns. The drop rate is as follows;
+
+* Small Amethyst Bud - (1/1333) (0.075% / bud)
+* Medium Amethyst Bud - (1/833) (0.12% / bud)
+* Large Amethyst Bud - (1/556) (0.18% / bud)
+* Amethyst Cluster - (1/500) (0.20% / bud)
