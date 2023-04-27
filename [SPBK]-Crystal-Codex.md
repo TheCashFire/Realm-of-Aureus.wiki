@@ -2,9 +2,9 @@
 ***
 The Crystal Codex is a Tier 4 spellbook. It is soulbound, meaning that upon death, the wielder will retain it. It has access to 7 unique spells, listed below;
 
-* Smaragdus Stamine - Teleport to the Emerald Cavern. (World-3)
-* Amethystus Stamine - Teleport to the Amethyst Cavern. (World-3)
-* Adamas Stamine - Teleport to the Diamond Cavern. (World-3)
+* Smaragdus Stamine - Teleport to the Emerald Cavern.
+* Amethystus Stamine - Teleport to the Amethyst Cavern.
+* Adamas Stamine - Teleport to the Diamond Cavern.
 * Redoluit - Smelt resources using fire runes.
 * Mundi Subcinctus - Teleport to any server, instantly.
 * Provecta Alchemica - Convert complex materials into coins.
