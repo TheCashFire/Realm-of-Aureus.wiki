@@ -1,3 +1,3 @@
-// Explain How to obtain rune and what they are used for.
-
-The Nature Alter is located inside a small alcove within the Emerald Caverns of [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas).
+![](https://i.imgur.com/dyoKInD.png)
+***
+The Nature rune is a tier 1 magical rune. It is a catalytic rune, meaning that it is used in conjunction with elemental runes to produce spellwork. It can rarely be found through the slaying of wild creatures. It can be crafted through the use of the Nature Altar found in the Emerald Layer of the Crystal Caverns on [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas).
