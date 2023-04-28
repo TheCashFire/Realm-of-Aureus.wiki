@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/roUZzKp.png)
 ***
-A Crystal Axe is an unbreakable variant of the diamond axe. It is otherwise unmodified, and acts as an unbreakable template to construct your own weapon with. 
+A Crystal Axe is an unbreakable variant of the diamond axe. It is otherwise unmodified, and acts as an unbreakable template to construct your own gear with. 
 
 ***
 This item can be obtained from Khalisti in [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas). 
