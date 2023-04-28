@@ -1,4 +1,4 @@
-![](https://i.imgur.com/nELX1bX.png)
+![](https://i.imgur.com/Ehh3Scn.png)
 ***
 Emerald Keys are a kind of crystal key. They can be found primarily through the slaying of creatures in the Emerald Layer of the [Crystal Caverns](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-The-Crystal-Caverns). One key can be used for one attempt at [Cicadus, the Blighted Pest](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BBOSS%5D-Cicadus,-the-Blighted-Pest).
 
