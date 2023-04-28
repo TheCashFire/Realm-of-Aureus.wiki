@@ -5,6 +5,6 @@ Diamond Keys are a kind of crystal key. They can be found primarily through the 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* [Wraith]() - (1/80) (1.25% / kill)
-* [Kobold Warrior]() - (2/100) (2% / kill)
-* [Kobold Archer]() - (1/133) (0.75% / kill)
+* [Wraith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Wraith) - (1/80) (1.25% / kill)
+* [Kobold Warrior](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Kobold-Warrior) - (2/100) (2% / kill)
+* [Kobold Archer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Kobold-Archer) - (1/133) (0.75% / kill)
