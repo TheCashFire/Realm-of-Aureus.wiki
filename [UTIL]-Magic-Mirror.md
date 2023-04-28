@@ -10,3 +10,8 @@ To craft a Magic Mirror, use the crafting placement below. The required ingredie
 * 1 Painting
 
 ![](https://i.imgur.com/VIH9MdB.png)
+
+***
+This item can be obtained from the following sources with the corresponding drop rate;
+
+* [Amethyst Chest](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Amethyst-Chest) - (1/27.24) (3.67% / chest)
