@@ -1,6 +1,8 @@
-![](https://i.imgur.com/Rs2Oan5.png)
+![](https://i.imgur.com/JQIsLPz.png)
 ***
-A Crystal Pickaxe is an unbreakable variant of the diamond pickaxe. It is otherwise unmodified, and acts as an unbreakable template to construct your own tool with. 
+A Crystal Pickaxe is an unbreakable variant of the diamond pickaxe. It is otherwise unmodified, and acts as an unbreakable template to construct your own weapon with. 
 
 ***
-This item can be obtained from the [Crystal Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Crystal-Crate).
+This item can be obtained from Khalisti in [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas). 
+
+The old Crystal Pickaxe can be identified by checking its name tag color. If the nametag is a pink/white gradient, it dropped from a [Crystal Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Crystal-Crate) in the early days of Aureus.
