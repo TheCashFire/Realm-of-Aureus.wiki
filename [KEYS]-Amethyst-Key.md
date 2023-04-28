@@ -5,6 +5,6 @@ Amethyst Keys are a kind of crystal key. They can be found primarily through the
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
-* [Stone Golem]() - (1/100) (1% / kill)
-* [Mimic]() - (1/100) (1% / kill)
-* [Lava Salamander]() - (1/100) (1% / kill)
+* [Stone Golem](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Stone-Golem) - (1/100) (1% / kill)
+* [Mimic](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Mimic) - (1/100) (1% / kill)
+* [Lava Salamander](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Lava-Salamander) - (1/100) (1% / kill)
