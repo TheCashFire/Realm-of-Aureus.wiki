@@ -1,6 +1,8 @@
-![](https://i.imgur.com/1KIb0Vc.png)
+![](https://i.imgur.com/ocghSOF.png)
 ***
-A Crystal Hoe is an unbreakable variant of the diamond hoe. It is otherwise unmodified, and acts as an unbreakable template to construct your own tool with. 
+A Crystal Hoe is an unbreakable variant of the diamond hoe. It is otherwise unmodified, and acts as an unbreakable template to construct your own gear with. 
 
 ***
-This item can be obtained from the [Crystal Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Crystal-Crate).
+This item can be obtained from Khalisti in [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas). 
+
+The old Crystal Hoe can be identified by checking its name tag color. If the nametag is a pink/white gradient, it dropped from a [Crystal Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Crystal-Crate) in the early days of Aureus.
