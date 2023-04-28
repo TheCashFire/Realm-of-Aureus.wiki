@@ -6,10 +6,13 @@ Quicksilver Dust is a consumable powder that will cleanse the user of any and al
 
 To craft Quicksilver Dust, use the crafting placement below. The required ingredients are;
 
-![](https://i.imgur.com/Zwi3BzM.png)
+![](https://i.imgur.com/aPB4RgB.png)
 
 * 1 [Stygian Iron Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D)
 * 8 Sugar
 
 ***
-This item can also be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
+This item can also be obtained from the following sources;
+
+* [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader)
+* [Amethyst Chest](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Amethyst-Chest)
