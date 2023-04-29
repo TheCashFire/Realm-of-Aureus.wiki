@@ -7,5 +7,5 @@ This item can be obtained from the following sources with the corresponding drop
 
 * [Swamp Snail](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Swamp-Snail) - (1/200) (0.5% / kill)
 * [Emerald Salamander](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Emerald-Salamander) - (1/100) (1% / kill)
-* [Stone Minion](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Stone-Minion) - (1/100) (1% / kill)
+* [Stone Minion](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Stone-Minion) - (1/133) (0.75% / kill)
 * [Blighted Bloom](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Blighted-Bloom) - (1/100) (1% / kill)
