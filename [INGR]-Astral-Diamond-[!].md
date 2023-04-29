@@ -19,6 +19,7 @@ Uncut Astral Diamond can be crafted using any of the following items below as th
 * [Ancient Greatplate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Ancient-Greatplate)
 * [Aspect of the Bastion](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Aspect-of-the-Bastion)
 * [Chrysalis](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Chrysalis)
+* [Dragon's Maw](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Dragon%E2%80%99s-Maw)
 * [Eldritch Crossbow](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BWEPN%5D-Eldritch-Crossbow)
 * [Hellish Broadaxe](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Hellish-Broadaxe)
 * [Helm of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Helm-of-Neezniot)
