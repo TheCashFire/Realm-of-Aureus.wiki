@@ -1,6 +1,8 @@
-![](https://i.imgur.com/mgrP6L1.png)
+![](https://i.imgur.com/SfBnL99.png)
 ***
 Crystal Helmets are an unbreakable form of a regular diamond helmet. It is similar in every way, except for the fact that it is entirely unbreakable. It can be enchanted, upgraded, and used without having its unbreakable status removed.
 
 ***
-This item can be obtained from an [Crystal Crate](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BCRTE%5D-Crystal-Crate).
+This item can be obtained from Khalisti in [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas). 
+
+The old Crystal Helmet can be identified by checking its name tag color. If the nametag is a pink/white gradient, it dropped from a [Crystal Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Crystal-Crate) in the early days of Aureus.
