@@ -6,4 +6,4 @@ A Red Santa Hat is a commemorative hat received from [Yellow Gifts](https://gith
 This item can be obtained from opening [Yellow Gifts](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Yellow-Gift).
 
 ***
-Before the graphical update in the Fourth Age, Red Santa Hat's were red-dyed leather helmets. You can take these to Augustus in Sirrus to have them redeemed for modern variants with a proper model, as well as have the redeemers name imprinted upon the item.
+Before the graphical update in the Fourth Age, Red Santa Hats were red-dyed leather helmets. You can take these to Augustus in Sirrus to have them redeemed for modern variants with a proper model, as well as have the redeemers name imprinted upon the item.
