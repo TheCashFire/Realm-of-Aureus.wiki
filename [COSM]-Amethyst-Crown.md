@@ -1,1 +1,3 @@
-ඞ
+![](https://i.imgur.com/mXmh3wG.png)
+***
+The Amethyst Crown is a handcrafted cosmetic reward that can be purchased from Khalisti in [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas). It is largely cosmetic, yielding no offensive or defensive bonuses. When receiving one, the recipient will have their name imprinted upon the item permanently, even if traded or sold to another player. This way, you will always know who paid for this particular item.
