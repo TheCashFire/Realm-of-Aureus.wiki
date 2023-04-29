@@ -23,4 +23,4 @@ The Mysterious Well is a daily event that allows you to reach your hand into a w
 * [Scroll of Transport](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSCRL%5D-Scroll-of-Transport) (1) (6% / roll)
 
 ***
-This daily event is located in the [Sirrus Grove](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Sirrus-Grove).
+This daily event is located in the [Sirrus Grove](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Sirrus-Grove).
