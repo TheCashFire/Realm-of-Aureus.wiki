@@ -6,4 +6,4 @@ A White Partyhat is a commemorative hat received from [White Gifts](https://gith
 This item can be obtained from opening [White Gifts](https://github.com/TheCashFire/Aureus/wiki/%5BGIFT%5D-White-Gift).
 
 ***
-Before the graphical update in the Fourth Age, white Partyhats were white-dyed leather helmets. You can take these to Augustus in Sirrus to have them redeemed for modern variants with a proper model, as well as have the redeemers name imprinted upon the item.
+Before the graphical update in the Fourth Age, White Partyhats were white-dyed leather helmets. You can take these to Augustus in Sirrus to have them redeemed for modern variants with a proper model, as well as have the redeemers name imprinted upon the item.
