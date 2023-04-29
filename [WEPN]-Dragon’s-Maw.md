@@ -1,7 +1,6 @@
 ![](https://i.imgur.com/PY4sZN1.png)
 ***
-The Dragon's Maw is a Tier 4 crossbow. It can be used to craft [Uncut Astral Diamond](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D).
-
+The Dragon's Maw is a Tier 4 crossbow. It can be used to craft [[INGR] Oceanic Lapis [!]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Oceanic-Lapis-%5B!%5D)
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 
