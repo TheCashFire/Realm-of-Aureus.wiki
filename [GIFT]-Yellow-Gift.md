@@ -13,7 +13,7 @@ The Yellow Gift is a reward obtained from voting for the server during the Fourt
 * [Yellow Gift Box](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Yellow-Gift-Box) (10.0% / gift)
 * [Pumpkin Totem](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Pumpkin-Totem) (4.0% / gift)
 * [Ghostly Totem](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Ghostly-Totem) (4.0% / gift)
-* [Santa Hat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Santa-Hat) (3.0% / gift)
+* [Red Santa Hat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Red-Santa-Hat) (3.0% / gift)
 * [Gift Giver](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Gift-Giver) (1.0% / gift)
 * [Cosmetic Cloth](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Cosmetic-Cloth-%5B!%5D) (5.0% / gift)
 * Enchanted Golden Apple (6.0% / gift)
