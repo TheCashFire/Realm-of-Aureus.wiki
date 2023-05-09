@@ -1,4 +1,4 @@
-![](https://i.imgur.com/jvOXPr0.png)
+![](https://i.imgur.com/KGWLL4G.png)
 ***
 A Trinket of Shielding (U) is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Shielding (U) is 360 seconds. When activated, it applies 3 minutes of the Absorption potion effect, effectively granting 10 hearts of non-regenerative bonus health, and 3 minutes of the Glowing potion effect. After 80 uses, it will crumble to dust.
 
