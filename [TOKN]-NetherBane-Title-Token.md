@@ -1,4 +1,4 @@
-![](https://i.imgur.com/1c3F9Du.png)
+![](https://i.imgur.com/XseAIDw.png)
 ***
 The NetherBane Title Token is an uncraftable token unlock that will grant the consumer the NetherBane Title in the /titles menu. When searching, only Ancient Debris mined in the Nether will have a chance of dropping the title.
 
