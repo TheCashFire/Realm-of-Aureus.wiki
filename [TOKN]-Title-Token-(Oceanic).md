@@ -1,4 +1,4 @@
-![](https://i.imgur.com/xMRZ5O4.png)
+![](https://i.imgur.com/SQffae6.png)
 ***
 The Oceanic Title Token is a consumable item that will grant the user access to the Oceanic Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again.
 
