@@ -1,4 +1,4 @@
-![](https://i.imgur.com/QZ98rcQ.png)
+![](https://i.imgur.com/MmWyOQZ.png)
 ***
 The AquaBane Title Token is an uncraftable token unlock that will grant the consumer the AquaBane Title in the /titles menu.
 
