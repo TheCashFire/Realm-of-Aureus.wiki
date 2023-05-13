@@ -1,4 +1,4 @@
-![](https://i.imgur.com/dKRbvjy.png)
+![](https://i.imgur.com/UpboUMY.png)
 ***
 The Call of the Sea is a utility item that will allow you to summon an Elder Guardian. Used primarily for players who need to complete an achievement, it also could have other, more defensive capabilities.
 
