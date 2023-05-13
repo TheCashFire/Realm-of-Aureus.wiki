@@ -1,4 +1,4 @@
-![](https://i.imgur.com/VdVOhGb.png)
+![](https://i.imgur.com/GR3047u.png)
 ***
 The Astral Title Token is a consumable item that will grant the user access to the Astral Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again. 
 
