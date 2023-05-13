@@ -1,4 +1,4 @@
-![](https://i.imgur.com/6nVLU7h.png)
+![](https://i.imgur.com/hsYiIue.png)
 ***
 The Scroll of Learning is a consumable scroll that will teach the user something in a skill of their choice. It affects all skills, and the experience is gained as soon as the scroll is consumed. The experience gained is equal to (1,000 * the level of the skill) chosen. You can use multiple scrolls to gain experience as required.
 
