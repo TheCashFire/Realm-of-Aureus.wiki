@@ -1,4 +1,4 @@
-![](https://i.imgur.com/9DzN3XM.png)
+![](https://i.imgur.com/d9FMiOW.png)
 ***
 The ZomBane Title Token is an uncraftable token unlock that will grant the consumer the ZomBane Title in the /titles menu.
 
