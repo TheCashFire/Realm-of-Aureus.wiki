@@ -1,4 +1,4 @@
-![](https://i.imgur.com/EmZ2su6.png)
+![](https://i.imgur.com/yq6Rqls.png)
 ***
 The GameBreaker's Bomb is an exclusive title token and trophy for having discovered and reported a game-breaking bug to the support team. Because of the extremely rare requirement for critical circumstances, obtaining this title is exceedingly difficult. While one player can earn multiple community awards, they can only be consumed once to unlock the title, and only by the player they were awarded to. To date, 6 have been awarded to the following players;
 
