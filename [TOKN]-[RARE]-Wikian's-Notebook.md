@@ -1,4 +1,4 @@
-![](https://i.imgur.com/KJm7jsH.png)
+![](https://i.imgur.com/bH9iqdE.png)
 ***
 The Wikian's Notebook is an exclusive title token and trophy for having contributed worthwhile knowledge, graphs, statistics, spreadsheets, or compositions to the community pages. Because of the extreme dedication required, obtaining this title is exceedingly difficult. While one player can earn multiple community awards, they can only be consumed once to unlock the title, and only by the player they were awarded to. To date, 4 have been awarded to the following players;
 
