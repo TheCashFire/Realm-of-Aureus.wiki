@@ -1,4 +1,4 @@
-![](https://i.imgur.com/B8uVqTI.png)
+![](https://i.imgur.com/edYvHWl.png)
 ***
 A Trinket of Emberskin (U) is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Emberskin (U) is 245 seconds, or 5 seconds longer than the duration of the potion. When activated, it applies 4 minutes of the Fire Resistance potion effect. After 80 uses, it will crumble to dust.
 
