@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/BbyojJL.png)
 ***
-The Magic Mirror is a utility item that will teleport the user back to their sleeping point using the ability Traveler's Respite. It will teleport you to your bed home after 1 second.
+The Magic Mirror is a utility item that will teleport the user back to their sleeping point using the ability Traveler's Respite. It will teleport you to your bed home after 1 second. After 100 uses, it will crumble to dust.
 
 To craft a Magic Mirror, use the crafting placement below. The required ingredients are;
 * 1 Bed (must be white)
