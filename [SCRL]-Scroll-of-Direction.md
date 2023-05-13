@@ -1,4 +1,4 @@
-![](https://i.imgur.com/UbIgfTL.png)
+![](https://i.imgur.com/EnIomT0.png)
 ***
 The Scroll of Direction is a consumable scroll that will teach the user how bypass the /tpahere command cooldown. By default, the /tpahere command has a 10 minute cooldown between uses.
 
