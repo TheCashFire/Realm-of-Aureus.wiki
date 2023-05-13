@@ -1,4 +1,4 @@
-![](https://i.imgur.com/NCXdE1g.png)
+![](https://i.imgur.com/Bp2aD6H.png)
 ***
 Spark Berries are a common fruit found in deep caves. They are very useful for early game spelunking, as they grant 30 seconds of both slow falling and night vision. 
 
