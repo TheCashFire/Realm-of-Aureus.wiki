@@ -1,4 +1,4 @@
-![](https://i.imgur.com/ZSoGIAe.png)
+![](https://i.imgur.com/4qVWkSu.png)
 ***
 A Trinket of Life is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Life  is 40 seconds. When activated, it applies the equivalent of a Instant Health III potion, effectively healing 4 full hearts. After 50 uses, it will crumble to dust.
 
