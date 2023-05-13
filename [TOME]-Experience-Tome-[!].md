@@ -1,4 +1,4 @@
-![](https://i.imgur.com/pAUVhG4.png)
+![](https://i.imgur.com/2jjt1UF.png)
 
 ***
 An Experience Tome is a common text capable of granting the user some experience in the skill of that tome. Each skill has its equivalent tome, and will reward the user with experience following the scaling formula below;
