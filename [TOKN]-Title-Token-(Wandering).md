@@ -1,4 +1,4 @@
-![](https://i.imgur.com/ura1iL2.png)
+![](https://i.imgur.com/HjQRKNH.png)
 ***
 The Wandering Title Token is a consumable item that will grant the user access to the Wandering Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again. 
 
