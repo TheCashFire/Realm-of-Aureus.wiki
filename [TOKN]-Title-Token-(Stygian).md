@@ -1,4 +1,4 @@
-![](https://i.imgur.com/uskPaZr.png)
+![](https://i.imgur.com/gYKGkKh.png)
 ***
 The Stygian Title Token is a consumable item that will grant the user access to the Stygian Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again.
 
