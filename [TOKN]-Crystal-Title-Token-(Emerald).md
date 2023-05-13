@@ -1,4 +1,4 @@
-![](https://i.imgur.com/dWQamBw.png)
+![](https://i.imgur.com/oAZlh8b.png)
 ***
 The Emerald Crystal Title Token is an uncraftable token unlock that will grant the consumer the Emerald-colored Crystal Title in the /titles menu.
 
