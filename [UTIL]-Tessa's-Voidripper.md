@@ -1,4 +1,4 @@
-![](https://i.imgur.com/AMNRwfK.png)
+![](https://i.imgur.com/TAqsyPb.png)
 ***
 Tessa's Voidripper is a Tier 3 utility made by the great inventor Tessa. When used, it will produce 1 wither skull at a cost of 1 wither rose per activation. It has a 1 minute cooldown. After 100 activations, it will become unstable and crumble to dust.
 
