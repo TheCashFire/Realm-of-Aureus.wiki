@@ -1,4 +1,4 @@
-![](https://i.imgur.com/2fzfm8Z.png)
+![](https://i.imgur.com/wOGAouS.png)
 ***
 A Trinket of Regrowth (U) is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Rage (U) is 25 seconds, or 5 seconds longer than the duration of the potion. When activated, it applies 20 seconds of the Regeneration III potion effect. After 80 uses, it will crumble to dust.
 
