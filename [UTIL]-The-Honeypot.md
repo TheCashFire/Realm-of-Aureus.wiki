@@ -1,6 +1,6 @@
-![](https://i.imgur.com/TyuBzu2.png)
+![](https://i.imgur.com/WToFaeu.png)
 ***
-The Honeypot is a tool that will grant the user a honey bottle every 3 minutes while the item is in your inventory. After 60 bottles, the item will crumble to dust. This item is best used passively when performing other tasks.
+The Honeypot is a tool that will grant the user a honey bottle every 3 minutes while the item is in your inventory. So long as it is in your inventory, it will continue to drip, indefinitely. This item is best used passively when performing other tasks.
 
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
