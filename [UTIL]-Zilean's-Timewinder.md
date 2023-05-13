@@ -1,4 +1,4 @@
-![](https://i.imgur.com/fKA9x16.png)
+![](https://i.imgur.com/TkcsIav.png)
 ***
 Zilean's Timewinder is a utility item that will grant you experience points when used. Its ability, Time Crunch, grants 75 XP per use and has a 3 minute cooldown between uses.
 
