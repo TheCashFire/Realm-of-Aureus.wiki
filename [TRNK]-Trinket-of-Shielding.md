@@ -1,4 +1,4 @@
-![](https://i.imgur.com/5SXIbqz.png)
+![](https://i.imgur.com/7FJwIaR.png)
 ***
 A Trinket of Shielding is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Shielding is 240 seconds. When activated, it applies 2 minutes of the Absorption potion effect, effectively granting 6 hearts of non-regenerative bonus health, and 2 minutes of the Glowing potion effect. After 50 uses, it will crumble to dust.
 
