@@ -1,4 +1,4 @@
-![](https://i.imgur.com/bVA5852.png)
+![](https://i.imgur.com/pjwd1gP.png)
 ***
 A Trinket of Life (U) is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Life (U) is 40 seconds. When activated, it applies the equivalent of a Instant Health V potion, effectively healing 10 full hearts. After 80 uses, it will crumble to dust.
 
