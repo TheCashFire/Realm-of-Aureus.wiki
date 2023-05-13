@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Ok2NeCQ.png)
+![](https://i.imgur.com/LlCgxpM.png)
 ***
 Bottled XP (Tier II) is crafted using 8 [Bottled XP (Tier I)](https://github.com/TheCashFire/Aureus/wiki/%5BUTIL%5D-Bottled-XP-(Tier-I)) and 1 Iron Ingot. It compacts experience down to a single, one-click item, saving the user time in gaining experience. It also allows the sale of XP, as nearly all creatures drop enchanting experience in the form of bottles.
 
