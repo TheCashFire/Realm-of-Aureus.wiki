@@ -1,4 +1,4 @@
-![](https://i.imgur.com/YXjR36T.png)
+![](https://i.imgur.com/53Kzztg.png)
 ***
 The Golden Villager is a consumable utility item. Its ability, Savior, grants the consumer with 5 minutes of the effect 'Hero of the Village'. This grants significant discounts on trades for the duration of the effect.
 
