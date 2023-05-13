@@ -1,7 +1,7 @@
 A Mysterious Tome is a rare book capable of revealing a random unique enchantment to the user. The random enchantment received is determined by the quality tier of the book itself, and will always be a level 1 variant. There are 5 tiers of tomes, each with the following possible enchantments.
 
 ***
-![](https://i.imgur.com/wYRKPc4.png)
+![](https://i.imgur.com/wjzUYY5.png)
 
 Tier I Tomes have an equal chance of turning into the following enchantments;
 * [Bane of Netherspawn](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Bane-of-Netherspawn-%5BWEPN%5D)
@@ -23,7 +23,7 @@ Tier I Tomes have an equal chance of turning into the following enchantments;
 * [Wise](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Wise-%5BWEPN%5D)
 ***
 
-![](https://i.imgur.com/UjmkLUb.png)
+![](https://i.imgur.com/Fdy6myE.png)
 
 Tier II Tomes have an equal chance of turning into the following enchantments;
 * [Blast](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Blast-%5BARMR%5D)
@@ -45,7 +45,7 @@ Tier II Tomes have an equal chance of turning into the following enchantments;
 * [Wither](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Wither-%5BWEPN%5D)
 ***
 
-![](https://i.imgur.com/uxQBGtD.png)
+![](https://i.imgur.com/ZnAuVNY.png)
 
 Tier III Tomes have an equal chance of turning into the following enchantments;
 * [Acclivity Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Acclivity-Arrows-%5BWEPN%5D)
@@ -62,7 +62,7 @@ Tier III Tomes have an equal chance of turning into the following enchantments;
 * [Withered Arrows](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Withered-Arrows-%5BWEPN%5D)
 ***
 
-![](https://i.imgur.com/TWK7PVe.png)
+![](https://i.imgur.com/5AaeTa4.png)
 
 Tier IV Tomes have an equal chance of turning into the following enchantments;
 * [Compact](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Compact-%5BTOOL%5D)
@@ -74,7 +74,7 @@ Tier IV Tomes have an equal chance of turning into the following enchantments;
 * [Wealth](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Wealth-%5BTOOL%5D)
 ***
 
-![](https://i.imgur.com/yPlQSwF.png)
+![](https://i.imgur.com/zb1hbnn.png)
 
 Tier V Tomes have an equal chance of turning into the following enchantments;
 * [Explosive Arrows](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Explosive-Arrows-%5BWEPN%5D)
@@ -86,4 +86,5 @@ Tier V Tomes have an equal chance of turning into the following enchantments;
 These items can be obtained from the following sources;
 
 * As rewards for completing achievements and ranking up
+* Jeffrey, the Librarian
 * The [Mysterious Well](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BDALY%5D-Mysterious-Well)
