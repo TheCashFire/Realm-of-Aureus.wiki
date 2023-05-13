@@ -1,4 +1,4 @@
-![](https://i.imgur.com/j1vxV4X.png)
+![](https://i.imgur.com/0PqMjxd.png)
 ***
 The Raider Title Token is an uncraftable token unlock that will grant the consumer the Raider Title in the /titles menu.
 
