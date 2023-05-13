@@ -1,6 +1,6 @@
-![](https://i.imgur.com/QGoERar.png)
+![](https://i.imgur.com/VMzDjRn.png)
 ***
-A Raider's Compass is a consumable utility item. Its ability, Gloom, grants the consumer with 2 minutes 30 seconds of the effect Bad Omen. This helps attract raids to villages.
+A Raider's Compass is a consumable utility item. Its ability, Gloom, grants the consumer with 3 minutes of the effect Bad Omen. This helps attract raids to villages.
 
 ***
 
