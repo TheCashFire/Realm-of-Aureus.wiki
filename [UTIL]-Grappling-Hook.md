@@ -1,4 +1,4 @@
-![](https://i.imgur.com/12Z84aH.png)
+![](https://i.imgur.com/OJMzgh2.png)
 ***
 The Grappling Hook is a utility item that allows the user to swing through the air in the indicated direction of the hook. The farther the hook, the stronger the grapple.
 
