@@ -1,4 +1,4 @@
-![](https://i.imgur.com/PT11mNj.png)
+![](https://i.imgur.com/YfHMbzq.png)
 ***
 The Gift of the Sea is a consumable utility item. Its ability, Ocean Spray, grants the consumer with 2 minutes of the effects Water Breathing and Dolphin's Grace, alongside 15 seconds of Regeneration. This is an effective early game way of traversing the oceans with ease.
 
