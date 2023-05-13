@@ -1,4 +1,4 @@
-![](https://i.imgur.com/3NmH8z9.png)
+![](https://i.imgur.com/LfZArre.png)
 ***
 A Trinket of Travel is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Travel is 245 seconds, or 5 seconds longer than the duration of the potion. When activated, it applies 4 minutes of the Speed potion effect along with 4 minutes of the Jump potion effect. After 50 uses, it will crumble to dust.
 
