@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Rtk79V0.png)
+![](https://i.imgur.com/JIcoeI3.png)
 ***
 A Frozen Heart is a tool that will extinguish you if you are on fire using the passive Extinguish. It has a 30 second cooldown.
 
