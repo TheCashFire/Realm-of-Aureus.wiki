@@ -1,4 +1,4 @@
-![](https://i.imgur.com/xNPUTtu.png)
+![](https://i.imgur.com/UUXwT0n.png)
 ***
 The Diamond Crystal Title Token is an uncraftable token unlock that will grant the consumer the Diamond-colored Crystal Title in the /titles menu.
 
