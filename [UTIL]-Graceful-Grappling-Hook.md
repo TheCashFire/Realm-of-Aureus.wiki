@@ -1,4 +1,4 @@
-![](https://i.imgur.com/oRZiXGG.png)
+![](https://i.imgur.com/dodnl8I.png)
 ***
 The Graceful Grappling Hook is a utility item that allows the user to swing through the air in the indicated direction of the hook. The farther the hook, the stronger the grapple. 
 
