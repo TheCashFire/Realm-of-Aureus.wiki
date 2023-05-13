@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Apz0k9Q.png)
+![](https://i.imgur.com/HxBig1P.png)
 ***
 A Block of Limitless Soul Sand is an imbued source material that grants the redeemer the ability to summon the material infinitely from the [Staff of Creation](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Staff-of-Creation). Once unlocked, that material type is always accessible in the future, and the limitless block can not be consumed again by that player. This item can also be used in the crafting of Uncut Oceanic Lapis.
 
