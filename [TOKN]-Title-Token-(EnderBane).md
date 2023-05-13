@@ -1,4 +1,4 @@
-![](https://i.imgur.com/M8vgcoZ.png)
+![](https://i.imgur.com/zh8WdAw.png)
 ***
 The EnderBane Title Token is an uncraftable token unlock that will grant the consumer the EnderBane Title in the /titles menu.
 
