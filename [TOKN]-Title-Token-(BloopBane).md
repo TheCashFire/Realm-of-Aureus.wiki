@@ -1,4 +1,4 @@
-![](https://i.imgur.com/YjBtAGc.png)
+![](https://i.imgur.com/c9avf7Y.png)
 ***
 The BloopBane Title Token is an uncraftable token unlock that will grant the consumer the BloopBane Title in the /titles menu.
 
