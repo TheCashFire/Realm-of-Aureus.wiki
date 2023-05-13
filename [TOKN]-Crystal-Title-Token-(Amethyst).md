@@ -1,4 +1,4 @@
-![](https://i.imgur.com/2FZUWO5.png)
+![](https://i.imgur.com/llx8Jha.png)
 ***
 The Amethyst Crystal Title Token is an uncraftable token unlock that will grant the consumer the Amethyst-colored Crystal Title in the /titles menu.
 
