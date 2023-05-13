@@ -1,4 +1,4 @@
-![](https://i.imgur.com/qOD4F4Z.png)
+![](https://i.imgur.com/ddMcUYC.png)
 ***
 A Quintessence is a small ball of compacted experience that, when directed properly, can break even the toughest blocks through the use of the ability Destruct. This includes bedrock, end portal frames, and even barriers. To use it, look at the block you wish to destroy and consume the item. It takes 1 second to warm up, and has a 30 second cooldown between Quintessence uses. There is a 20 block radius, meaning that if you are looking at a block 25 units away, it will not be destroyed.
 
