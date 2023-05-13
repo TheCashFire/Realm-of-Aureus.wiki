@@ -1,4 +1,4 @@
-![](https://i.imgur.com/WmAQK7x.png)
+![](https://i.imgur.com/EGIegDm.png)
 ***
 A Block of Limitless Dirt is an imbued source material that grants the redeemer the ability to summon the material infinitely from the [Staff of Creation](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-Staff-of-Creation). Once unlocked, that material type is always accessible in the future, and the limitless block can not be consumed again by that player. This item can also be used in the crafting of Uncut Oceanic Lapis.
 
