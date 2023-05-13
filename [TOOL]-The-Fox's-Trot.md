@@ -1,4 +1,4 @@
-![](https://i.imgur.com/oTJepqs.png)
+![](https://i.imgur.com/xavezre.png)
 ***
 The Fox's Trot is a magic wand capable of spawning a fox where you are standing when activated. It has a cooldown of 30 seconds, and 100 initial charges. Once out of charges, the item will crumble to dust.
 
