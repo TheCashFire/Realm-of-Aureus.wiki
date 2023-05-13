@@ -1,4 +1,4 @@
-![](https://i.imgur.com/4G8t4DI.png)
+![](https://i.imgur.com/5azBiNm.png)
 ***
 The Amethyst Title Token is a consumable item that will grant the user access to the Amethyst Title. You can access this title from the /titles menu. Once the token is used, it will disappear and cannot be used again. Despite being able to obtain Budding Amethyst blocks, this title will only drop from naturally generated ones, and will not drop from player-placed ones.
 
