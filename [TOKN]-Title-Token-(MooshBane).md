@@ -1,4 +1,4 @@
-![](https://i.imgur.com/NvJPj2j.png)
+![](https://i.imgur.com/BWOGn8z.png)
 ***
 The MooshBane Title Token is an uncraftable token unlock that will grant the consumer the MooshBane Title in the /titles menu.
 
