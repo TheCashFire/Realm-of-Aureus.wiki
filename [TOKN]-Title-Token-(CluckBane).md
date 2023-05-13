@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Pqsw3dT.png)
+![](https://i.imgur.com/WcmAgly.png)
 ***
 The CluckBane Title Token is an uncraftable token unlock that will grant the consumer the CluckBane Title in the /titles menu.
 
