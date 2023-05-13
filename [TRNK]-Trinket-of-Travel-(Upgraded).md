@@ -1,4 +1,4 @@
-![](https://i.imgur.com/nhT8pyQ.png)
+![](https://i.imgur.com/A7ElNrK.png)
 ***
 A Trinket of Travel (U) is an enchanted trinket that grants the user a means of having stackable, lengthened potion effects. The cooldown on a Trinket of Travel (U) is 365 seconds, or 5 seconds longer than the duration of the potion. When activated, it applies 6 minutes of the Speed potion effect along with 6 minutes of the Jump potion effect. After 80 uses, it will crumble to dust.
 
