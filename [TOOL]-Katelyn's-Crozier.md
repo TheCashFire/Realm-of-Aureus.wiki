@@ -1,4 +1,4 @@
-![](https://i.imgur.com/a9rkRSu.png)
+![](https://i.imgur.com/ys6sptB.png)
 ***
 Katelyn's Crozier is a magic wand capable of spawning an axolotl where you are standing when activated. It has a cooldown of 30 seconds, and 100 initial charges. Once out of charges, the item will crumble to dust. The axolotl color is entirely random; There is no way to force a single color.
 
