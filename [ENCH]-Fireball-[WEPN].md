@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/piDk50f.png)
 ***
-The Fireball enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (20.0 * %level%)% chance to activate when an arrow is released from a bow or crossbow. The yield power is determined by the formula (1.0 * %level%). This means that 1.5 hearts are lost per level of Fireball when it makes contact. When successfully rolled, a fireball will be launched in the direction you are looking, and an arrow will be consumed. This effect works with the Infinity enchantment. This enchantment may be added to bows and crossbows.
+The Fireball enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (3.0 * %level%)% chance to activate when an arrow is released from a bow or crossbow. The yield power is determined by the formula (0.75 * %level%). This means that 1.5 hearts are lost per level of Fireball when it makes contact. When successfully rolled, a fireball will be launched in the direction you are looking, and an arrow will be consumed. This effect works with the Infinity enchantment. This enchantment may be added to bows and crossbows.
 
 This enchantment conflicts with Teleport, and cannot be used together.
 ***
