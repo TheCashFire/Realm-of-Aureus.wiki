@@ -2,6 +2,6 @@
 ***
 Ignore this. it's a throwaway page for now.
 
-      ^  ^  
--Cat (>w<)
+     /\___/\  
+-Cat (>0w0<)
 
