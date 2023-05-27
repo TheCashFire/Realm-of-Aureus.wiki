@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/sZNsjUu.png)
 ***
-Iron Gears are a tier 2 component used in portable devices. They can be crafted using the recipe below.
+Iron Gears are a tier 3 component used in portable devices. They can be crafted using the recipe below.
 
 To craft a Portable Redstone Cell, the required ingredients are;
 
