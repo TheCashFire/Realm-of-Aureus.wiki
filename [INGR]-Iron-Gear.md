@@ -4,6 +4,6 @@ Iron Gears are a tier 1 component used in mechanical devices. They can be crafte
 
 To craft an Iron Gear, the required ingredients are;
 
-![](https://i.imgur.com/UYlAv5T.png)
+![](https://i.imgur.com/HLA5QSc.png)
 
 * 4 [Stygian Iron Ingots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D)
