@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/2hHl5Z1.png)
 ***
-The Curse of Drowning enchantment is a Tier 0 curse. It has a maximum level of 5. This curse will result in a Drowned being fished up with a (5 * %level%)% chance of occuring. 
+The Curse of Drowning enchantment is a Tier 0 curse. It has a maximum level of 5. This curse will result in a Drowned being fished up with a (5 * %level%)% chance of occurring. This curse may be applied to fishing rods.
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
