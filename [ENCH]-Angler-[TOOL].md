@@ -1,4 +1,4 @@
-![](https://i.imgur.com/f4J3XdZ.png)
+![](https://i.imgur.com/KGwtDp2.png)
 ***
 The Angler enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (%level% * 20)% chance to automatically reel in your rod when the bobber is bitten. This enchantment may be applied to fishing rods.
 
