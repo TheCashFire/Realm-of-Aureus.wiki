@@ -8,6 +8,7 @@ The GameBreaker's Bomb is an exclusive title token and trophy for having discove
 * KwispyBagel - October 1st, 2022 (Gift Box Duplication Bug)
 * 275_ - March 3rd, 2023 (Crystal Cavern's Global Shared Loot Table Bug)
 * 275_ - March 10th, 2023 (Terraforming Tunnel Crash)
+* flyingwithafish - May 31st, 2023 (Network Item Detection failure found through Jeffrey, the Librarian)
 
 ***
 This item can not be obtained normally. The only way to obtain it is to be granted one as a reward from an Admin.
