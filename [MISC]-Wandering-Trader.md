@@ -39,4 +39,7 @@ Each refresh, 7 items are chosen from the main table, and 7 microblocks from the
 * [Mysterious Tome (Tier IV)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) = 1 [Oceanic Lapis](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Oceanic-Lapis-%5B!%5D) + 1 Book - (Limit 10 trades per refresh)
 * [Mysterious Tome (Tier V)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) = 1 [Astral Diamond](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D) + 1 Book - (Limit 10 trades per refresh)
 * 1 Piglin Brute Spawn Egg = 2 Vindicator Spawn Eggs + 2 Piglin Spawn Eggs - (Limit 10 trades per refresh)
+* [Emerald Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key) = 2 [Earthen Emeralds](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D) + 10 Blaze Rods - (Limit 5 trades per refresh)
+* [Amethyst Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Amethyst-Key) = 2 [Alchemical Amethysts](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Alchemical-Amethyst-%5B!%5D) + 15 Blaze Rods - (Limit 5 trades per refresh)
+* [Diamond Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Diamond-Key) = 2 [Astral Diamonds](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D) + 20 Blaze Rods - (Limit 5 trades per refresh)
 ***
