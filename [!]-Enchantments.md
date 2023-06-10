@@ -10,6 +10,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 * [[ENCH] Blindness [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Blindness-%5BWEPN%5D)
 * [[ENCH] Blunt Arrows [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Blunt-Arrows-%5BWEPN%5D)
 * [[ENCH] Bomb Arrows [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Bomb-Arrows-%5BWEPN%5D)
+* [[ENCH] Bountiful [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Bountiful-%5BTOOL%5D)
 * [[ENCH] Breath [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Breath-%5BARMR%5D)
 ***
 **C**
@@ -18,6 +19,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 * [[ENCH] Confusion [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Confusion-%5BWEPN%5D)
 * [[ENCH] Cure [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Cure-%5BWEPN%5D)
 * [[ENCH] Curse of Breaking [ARMR] [TOOL] [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Curse-of-Breaking-%5BARMR%5D-%5BTOOL%5D-%5BWEPN%5D)
+* [[ENCH] Curse of Drowning [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Curse-of-Drowning-%5BTOOL%5D)
 * [[ENCH] Curse of Fragility [ARMR] [TOOL] [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Curse-of-Fragility-%5BARMR%5D-%5BTOOL%5D-%5BWEPN%5D)
 * [[ENCH] Curse of Misfortune [TOOL] [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Curse-of-Misfortune-%5BTOOL%5D-%5BWEPN%5D)
 * [[ENCH] Cursed [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Cursed-%5BWEPN%5D)
@@ -36,6 +38,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 * [[ENCH] Fatigue [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Fatigue-%5BARMR%5D)
 * [[ENCH] Fireball [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Fireball-%5BWEPN%5D)
 * [[ENCH] Flame Walker [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Flame-Walker-%5BARMR%5D)
+* [[ENCH] Flycast [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Flycast-%5BTOOL%5D)
 * [[ENCH] Frozen [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Frozen-%5BARMR%5D)
 ***
 **G**
@@ -73,11 +76,13 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 **S**
 * [[ENCH] Sated [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Sated-%5BARMR%5D)
 * [[ENCH] Scavenger [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Scavenger-%5BWEPN%5D)
+* [[ENCH] Seasoned [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Seasoned-%5BTOOL%5D)
 * [[ENCH] Shock [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Shock-%5BTOOL%5D)
 * [[ENCH] Sight [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Sight-%5BARMR%5D)
 * [[ENCH] Smelter [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Smelter-%5BTOOL%5D)
 * [[ENCH] Sonic [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Sonic-%5BARMR%5D)
 * [[ENCH] Spark Arrows [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Spark-Arrows-%5BWEPN%5D)
+* [[ENCH] Survivalist [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Survivalist-%5BTOOL%5D)
 ***
 **T**
 * [[ENCH] Telekinesis [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Telekinesis-%5BTOOL%5D)
