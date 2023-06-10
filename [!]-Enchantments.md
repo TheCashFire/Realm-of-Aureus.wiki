@@ -2,7 +2,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 ***
 **A**
 * [[ENCH] Acclivity Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Acclivity-Arrows-%5BWEPN%5D)
-* [[ENCH] Angler TOOL](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Angler-%5BTOOL%5D)
+* [[ENCH] Angler [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Angler-%5BTOOL%5D)
 ***
 **B**
 * [[ENCH] Bane of Netherspawn [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Bane-of-Netherspawn-%5BWEPN%5D)
