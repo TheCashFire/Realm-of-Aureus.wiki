@@ -9,6 +9,7 @@
 * [[TYPE] Averik's Battleskirt](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Averik's-Battleskirt)
 ***
 **B**
+* [[HELM] Bascinet of Neezniot(https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Bascinet-of-Neezniot)
 ***
 **C**
 * [[TYPE]Caretta's Snelm](
