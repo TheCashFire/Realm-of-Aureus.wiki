@@ -1,12 +1,12 @@
 ***
 **A**
-* [[TYPE] A Fool's Errand](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-A-Fool's-Errand)
-* [[TYPE] Allihu's Deathvest](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Allihu's-Deathvest)
-* [[TYPE] Ancient Greatplate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Ancient-Greatplate)
-* [[TYPE] Apollo's Sandals](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Apollo's-Sandals)
-* [[TYPE] Armedea's Chainskirt](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Armedea's-Chainskirt)
-* [[TYPE] Arunite Platelegs](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Arunite-Platelegs)
-* [[TYPE] Averik's Battleskirt](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Averik's-Battleskirt)
+* [[HELM] A Fool's Errand](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-A-Fool's-Errand)
+* [[CHEST] Allihu's Deathvest](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Allihu's-Deathvest)
+* [[CHEST] Ancient Greatplate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Ancient-Greatplate)
+* [[BOOT] Apollo's Sandals](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Apollo's-Sandals)
+* [[PANT] Armedea's Chainskirt](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Armedea's-Chainskirt)
+* [[PANT] Arunite Platelegs](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Arunite-Platelegs)
+* [[PANT] Averik's Battleskirt](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Averik's-Battleskirt)
 ***
 **B**
 * [[HELM] Bascinet of Neezniot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Bascinet-of-Neezniot)
