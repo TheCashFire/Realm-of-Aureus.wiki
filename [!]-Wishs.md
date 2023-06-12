@@ -1,5 +1,5 @@
 
-* wishes are a one time use anything you want the following is a record of the wish's rules, how to obtain and a few past bad wish examples
+* Wishes are a one time, anything use you want the following is a record of the wish's rules, how to obtain, and a few past bad wish examples.
 
 * [1.] the wish granter holds the power to veto any wish that is deemed to be game balance breaking
 * [2.] do not try to wish for an item with the intent to harm the sever
@@ -9,7 +9,7 @@
 
 
 -----------
-* known way of getting wishes
+* Known way of getting Wishes
 
 * [1.] Trapping a higher staff in a box that is exactly 1by1 
 * [2.] turning in broken/illegal items to staff
@@ -18,6 +18,6 @@
 
 
 -----------
-* past wish's/unfair wish's
+* Past Wish's/unfair wish's
 
 thats odd nothings here
