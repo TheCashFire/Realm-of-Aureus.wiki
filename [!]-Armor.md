@@ -1,15 +1,17 @@
 ***
 **A**
-* Allihu's Deathvest
-* Ancient Greatplate
-* Apollo's Sandals
-* Armedea's Chainskirt
-* Arunite Platelegs
-* [[TYPE]Averik's Battleskirt]
+* [TYPE]Allihu's Deathvest
+* [TYPE]Ancient Greatplate
+* [TYPE]Apollo's Sandals
+* [TYPE]Armedea's Chainskirt
+* [TYPE]Arunite Platelegs
+* [TYPE]Averik's Battleskirt
 ***
 **B**
 ***
 **C**
+* [TYPE]
+* [TYPE]
 ***
 **D**
 ***
