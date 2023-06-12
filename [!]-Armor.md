@@ -1,11 +1,11 @@
 ***
 **A**
-Allihu's Deathvest
-Ancient Greatplate
-Apollo's Sandals
-Armedea's Chainskirt
-Arunite Platelegs
-Averik's Battleskirt
+*Allihu's Deathvest
+*Ancient Greatplate
+*Apollo's Sandals
+*Armedea's Chainskirt
+*Arunite Platelegs
+*Averik's Battleskirt
 ***
 **B**
 ***
