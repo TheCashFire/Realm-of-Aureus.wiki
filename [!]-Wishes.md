@@ -18,6 +18,6 @@
 
 
 -----------
-* Past Wishes/unfair wishes
+* a Few Past Wishes/unfair wishes
 
-thats odd nothings here.
+thats odd nothing is here.
