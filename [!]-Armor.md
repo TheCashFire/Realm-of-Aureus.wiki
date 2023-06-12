@@ -1,17 +1,29 @@
 ***
 **A**
-* [TYPE]Allihu's Deathvest
-* [TYPE]Ancient Greatplate
-* [TYPE]Apollo's Sandals
-* [TYPE]Armedea's Chainskirt
-* [TYPE]Arunite Platelegs
-* [TYPE]Averik's Battleskirt
+* [TYPE]A Fool's Errand(https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-A-Fool's-Errand)
+* [TYPE]Allihu's Deathvest(https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Allihu's-Deathvest)
+* [TYPE]Ancient Greatplate(https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Ancient-Greatplate)
+* [TYPE]Apollo's Sandals(https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Apollo's-Sandals)
+* [TYPE]Armedea's Chainskirt(https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Armedea's-Chainskirt)
+* [TYPE]Arunite Platelegs(https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Arunite-Platelegs)
+* [TYPE]Averik's Battleskirt(https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Averik's-Battleskirt)
 ***
 **B**
 ***
 **C**
-* [TYPE]
-* [TYPE]
+* [TYPE]Caretta's Snelm(
+* [TYPE]Caseus Bracers(
+* [TYPE]Caseus Chestplate(
+* [TYPE]Caseus Crown(
+* [TYPE]Caseus Elytra(
+* [TYPE]Caseus Platelegs(
+* [TYPE]Chrysalis(
+* [TYPE]Circlet of Calypso(
+* [TYPE]Creeper Mask(
+* [TYPE]Crystal Bracers( 
+* [TYPE]Crystal Crests(
+* [TYPE]Crystal Greaves(
+* [TYPE]Crystal Helmets(
 ***
 **D**
 ***
