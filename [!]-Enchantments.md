@@ -59,6 +59,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 ***
 **M**
 * [[ENCH] Mending](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending)
+* [[TOME][ENCH] Mysterious Tome](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome)
 ***
 **N**
 * [[ENCH] Nimble [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Nimble-%5BWEPN%5D)
