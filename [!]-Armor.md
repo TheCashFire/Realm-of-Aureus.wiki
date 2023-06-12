@@ -5,7 +5,7 @@
 *Apollo's Sandals
 *Armedea's Chainskirt
 *Arunite Platelegs
-*Averik's Battleskirt
+* [[TYPE]Averik's Battleskirt](HYPER LINK LINK)
 ***
 **B**
 ***
