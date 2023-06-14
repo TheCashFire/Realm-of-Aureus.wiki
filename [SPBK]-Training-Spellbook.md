@@ -15,3 +15,4 @@ This item can be obtained from the following sources with the corresponding drop
 
 * [Green Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Amethyst-Chest) - (1/12.5) (8% / gift)
 * Jeffrey, the Librarian - 5,000 coins
+* Witch - (1/100) (1% / kill)
