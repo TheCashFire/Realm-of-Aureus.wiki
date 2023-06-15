@@ -29,7 +29,7 @@ Some people may also have suffixes attached to the end of their in-game names. T
 * Green [M] - Managing Director, head of community management and sales support
 * Red [A] - Network Admin, responsible for technical support, capable of handling the most important situations
 * Purple [M] - Community Moderator, responsible for general server and event management as well as mouthpieces for the community leaders
-* Blue [M] - Player Moderator, responsible for community moderation
+* Blue [PM] - Player Moderator, responsible for community moderation
 * Helper [H] - Helper, external owners and developers that lend a hand from time to time
 * Purple [S] - Streamer, responsible for content expression
 * Orange [III] - Tier III Member, Aureus
