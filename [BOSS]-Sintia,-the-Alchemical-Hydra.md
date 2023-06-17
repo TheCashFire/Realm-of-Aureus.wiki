@@ -10,12 +10,14 @@
 During the fight, Sintia will employ a wide variety of strategies in combat, including the following attacks: 
 * Energy Beam
 * Crystal Rain
-* Sintia Focuses her energy
-*
-*
+* Sinta is Foucusing her Energy
+* Burrowing
+
 
 **Notes**:
-
+at the edge of the arena there are small holes where items can fall into 
 ***
 **Helpful Tips**:
+durring the burrowing phaze try running while recovering
+you can phase lock Sintia during her Charging phase if you have a high dps
 
