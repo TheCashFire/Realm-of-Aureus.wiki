@@ -34,78 +34,78 @@
 **E**
 ***
 **F**
-* [[Type]Fishbone Armor](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Fishbone-Armor)
+* [[CHEST]Fishbone Armor](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Fishbone-Armor)
 ***
 **G**
-* [[Type]name](link)
-* [[Type]name](link)
+* [[Type]Graceful Armor [!]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Graceful-Armor-%5B!%5D)
+* [[Type]Guthen's Chestplate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Guthen's-Chestplate)
 ***
 **H**
-* [[Type]name](link)
+* [[Type]Helm of Neezniot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Helm-of-Neezniot)
 ***
 **I**
 ***
 **J**
 ***
 **K**
-* [[Type]name](link)
+* [[Type]Katril's Coif](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Katril's-Coif)
 ***
 **L**
 ***
 **M**
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
+* [[Type][Maerik's Horn](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Maerik's-Horn)
+* [[Type][Mathias's Wizard Hat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Mathias's-Wizard-Hat)
+* [[Type][Mercury Treads](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Mercury-Treads)
+* [[Type][Mercury Treads](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Mercury-Treads)
+* [[Type][Miner's Tunic](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Miner's-Tunic)
+* [[Type][Mortal Reminder](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Mortal-Reminder)
 ***
 **N**
-* [[Type]name](link)
+* [[Type][Netherite Greatplate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Netherite-Greatplate)
 ***
 **O**
 ***
 **P**
-* [[Type]name](link)
-* [[Type]name](link)
+* [[Type][Petricite Guards](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Petricite-Guards)
+* [[Type][Phantom's Wing](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Phantom's-Wing)
 ***
 **Q**
 ***
 **R**
-* [[Type]name](link)
+* [[Type][Riftwalkers](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Riftwalkers)
 ***
 **S**
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
+* [[Type][Skeleton Mask](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Skeleton-Mask)
+* [[Type][Soul Sandals](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Soul-Sandals)
+* [[Type][Soulfire Boots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Soulfire-Boots)
+* [[Type][Sunwoven Breastplate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Sunwoven-Breastplate)
 ***
 **T**
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
+* [[Type][Tassets of the Lunari](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Tassets-of-the-Lunari)
+* [[Type][Tassets of the Solari](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Tassets-of-the-Solari)
+* [[Type][The Second Skin](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-The-Second-Skin)
+* [[Type][Tinx's Prototype Wings (Mk. I)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Tinx's-Prototype-Wings-(Mk.-I))
+* [[Type][Tinx's Prototype Wings (Mk. II)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Tinx's-Prototype-Wings-(Mk.-II))
+* [[Type][Tinx's Prototype Wings (Mk. III)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Tinx's-Prototype-Wings-(Mk.-III))
+* [[Type][Tinx's Prototype Wings (Mk. IV)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Tinx's-Prototype-Wings-(Mk.-IV))
+* [[Type][Tinx's Prototype Wings (Mk. V)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Tinx's-Prototype-Wings-(Mk.-V))
+* [[Type][Torek's Boots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Torek's-Boots)
+* [[TYPE][Training Armor Set](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Training-Armor-Set)
 ***
 **U**
 ***
 **V**
 ***
 **W**
-* [[Type]name](link)
-* [[Type]name](link)
-* [[Type]name](link)
+* [[Type][Wing of the Dragon](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Wing-of-the-Dragon)
+* [[Type][Wings of Icarus](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Wings-of-Icarus)
+* [[Type][Wither Mask](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Wither-Mask)
 ***
 **X**
-* [[Type]name](link)
+* [[Type][Xera's Boots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Xera's-Boots)
 ***
 **Y**
 ***
 **Z**
-* [[Type]name](link)
-[Turn on screen reader support](https://docs.google.com/spreadsheets/d/1ScZRPJcvl4ewgLx8XdGNmQjYJtT_Pw5h7EFRZ07zB1I/edit?pli=1#)
+* [[Type][Zombie Mask](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Zombie-Mask)
+[public spread sheet](https://docs.google.com/spreadsheets/d/1ScZRPJcvl4ewgLx8XdGNmQjYJtT_Pw5h7EFRZ07zB1I/edit?pli=1#)
