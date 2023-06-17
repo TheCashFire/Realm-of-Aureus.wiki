@@ -18,7 +18,7 @@ Only a blast furnace will allow you to heat this metal hot enough to purify it. 
 * [Aspect of the Bastion](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Aspect-of-the-Bastion)
 * 4 Godswords; [Saradi](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Saradi), [Zezimek](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Zezimek), [Gensei](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Gensei), and [Marimbe](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Godsword-of-Marimbe)
 
-By combining one of these items with Pure Netherite at the blacksmith npc Grum, the respective items will become the following;
+By combining one of these items with Pure Netherite at the blacksmith Npc Grum or at a smiting table, the respective items will become the following;
 * [Bascinet of Neezniot](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BARMR%5D-Bascinet-of-Neezniot)
 
 ![](https://i.imgur.com/KvpNBSq.png)
