@@ -1,4 +1,5 @@
-[Sintia befor being summoned]![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/134971283/44152470-990d-4745-a246-0880356f3912)
+WIP
+[Sintia before being summoned]![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/134971283/44152470-990d-4745-a246-0880356f3912)
 
 * Sintia (
 ![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/134971283/f8c40fe8-03de-4198-93f8-cc65e7100058)
