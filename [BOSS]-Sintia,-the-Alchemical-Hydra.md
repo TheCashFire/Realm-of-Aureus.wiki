@@ -1,5 +1,4 @@
-LINK
-*[Sintia un summoned
+[Sintia un summoned
 ](https://cdn.discordapp.com/attachments/1073071972000464977/1118014288368517120/2023-06-12_20.06.49.png)
 
 * _____(
