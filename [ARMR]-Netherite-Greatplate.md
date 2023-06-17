@@ -4,6 +4,6 @@ A Netherite Greatplate is the upgraded version of the Ancient Greatplate. It ret
 
 ![](https://cdn.discordapp.com/attachments/1119453909325467648/1119481158321836062/image.png)
 
-![](https://i.imgur.com/TxS77bZ.png)
+![](https://cdn.discordapp.com/attachments/1119453909325467648/1119481158321836062/image.png)
 
-![](https://i.imgur.com/O2BeyKn.png)
+![](https://cdn.discordapp.com/attachments/1119453909325467648/1119481158321836062/image.png)
