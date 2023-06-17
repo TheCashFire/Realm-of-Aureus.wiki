@@ -27,48 +27,85 @@
 * [[HELMET]Crystal Helms](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Crystal-Helmet)
 ***
 **D**
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
 ***
 **E**
 ***
 **F**
+* [[Type]name](link)
 ***
 **G**
+* [[Type]name](link)
+* [[Type]name](link)
 ***
 **H**
+* [[Type]name](link)
 ***
 **I**
 ***
 **J**
 ***
 **K**
+* [[Type]name](link)
 ***
 **L**
 ***
 **M**
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
 ***
 **N**
+* [[Type]name](link)
 ***
 **O**
 ***
 **P**
+* [[Type]name](link)
+* [[Type]name](link)
 ***
 **Q**
 ***
 **R**
+* [[Type]name](link)
 ***
 **S**
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
 ***
 **T**
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
 ***
 **U**
 ***
 **V**
 ***
 **W**
+* [[Type]name](link)
+* [[Type]name](link)
+* [[Type]name](link)
 ***
 **X**
+* [[Type]name](link)
 ***
 **Y**
 ***
-**Z**Arunite Platelegs
+**Z**
+* [[Type]name](link)
 [Turn on screen reader support](https://docs.google.com/spreadsheets/d/1ScZRPJcvl4ewgLx8XdGNmQjYJtT_Pw5h7EFRZ07zB1I/edit?pli=1#)
