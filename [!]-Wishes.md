@@ -1,15 +1,15 @@
 * Wishes are a one time use that can grant the player anything they desire, within reason. The following is a record of the wish's rules, how to obtain one, and a few past bad wish examples.
 
 * [1] The wish granter holds the power to veto any wish that is deemed to be game balance breaking.
-* [2] Do not try to wish for an item with the intent to harm the sever.
-* [3] Do not wish for an item with more than 5 custom enchants.
-* [4] Do not wish for something that would break the rules posted in the community Discord.
-* [5] You can not wish for something more powerful than currently exists for all other players to obtain.
+* [2] You cannot wish for an item with the intent to harm the server.
+* [3] You Cannot wish for an item with more than 5 custom enchants.
+* [4] You Cannot wish for something that would break the rules posted in the community Discord.
+* [5] You cannot wish for something more powerful than currently exists for all other players to obtain.
 
 -----------
 * Known ways of getting Wishes
 
-* [1] Trapping a GameMaster in a box that is exactly 1 x 1 x 2, or the size of a standard player model.
+* [1] Trapping a GameMaster or Owner in a box that is exactly 1 x 1 x 2, or the size of a standard player model.
 * [2] Turning in broken/illegal items to the staff team.
 * [3] Fulfilling hidden criteria.
 
