@@ -24,7 +24,7 @@
 * [[BOOT]Crystal Bracers](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Crystal-Bracers)
 * [[CHEST]Crystal Crests](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Crystal-Crest)
 * [[LEGGING]Crystal Greaves](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Crystal-Greaves)
-* [[HELMET]Crystal Helmets](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Crystal-Helmet)
+* [[HELMET]Crystal Helms](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Crystal-Helmet)
 ***
 **D**
 ***
