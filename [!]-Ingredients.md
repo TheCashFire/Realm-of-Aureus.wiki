@@ -1,10 +1,10 @@
 ***
 **A**
-*[[INGR] Alchemical Amethyst [!]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Alchemical-Amethyst-%5B!%5D)
-*[[INGR] Ancient Bone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ancient-Bone)
-*[[INGR] Astral Diamond [!]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D)
-*[[INGR] Astral Dragon Egg](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Dragon-Egg)
-*[[INGR] Automatic Module](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Automatic-Module)
+* [[INGR] Alchemical Amethyst [!]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Alchemical-Amethyst-%5B!%5D)
+* [[INGR] Ancient Bone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ancient-Bone)
+* [[INGR] Astral Diamond [!]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D)
+* [[INGR] Astral Dragon Egg](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Dragon-Egg)
+* [[INGR] Automatic Module](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Automatic-Module)
 ***
 **B**
 *[[INGR]Binding Stone [!]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Binding-Stone-%5B!%5D)
