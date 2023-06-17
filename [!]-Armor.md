@@ -28,13 +28,13 @@
 ***
 **D**
 * [[HELMET]Diadem of the Stars](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Diadem-of-the-Stars)
-* [[Type]Diana's Snowshoes](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Diana's-Snowshoes)
-* [[Type]Dragon Mask](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Dragon-Mask)
+* [[HELMET]Diana's Snowshoes](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Diana's-Snowshoes)
+* [[HELMET]Dragon Mask](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Dragon-Mask)
 ***
 **E**
 ***
 **F**
-* [[Type]Fishbone Armor](Fishbone Armor)
+* [[Type]Fishbone Armor](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Fishbone-Armor)
 ***
 **G**
 * [[Type]name](link)
