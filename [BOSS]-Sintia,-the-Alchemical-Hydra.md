@@ -20,7 +20,4 @@ Sintia is a boss who can deal high damage to melee players but has a weakness to
 ***
 
 **Helpful Tips**:
-* Move around, as most of Sintia's attacks have a long windup animation.
-* The most common strategy is to have a player/players harass Sintia with bows that are enchanted with Fireball or Explosive arrows, exploiting her main weakness. 
-* Because Sintia cannot use her ranged attacks during her Burrowing, you can use it as chance to heal up.
-* Because "Sintia is Focusing her Energy!" has a very long visual animation, it is possible to stun lock Sintia in this animation once it is first reached, if the party has a high enough DPS to get to the next focusing before her first animation finished.
+* Move around, as most of Sintia's attacks have a long windup animation. The most common strategy is to have a player/players harass Sintia with bows that are enchanted with Fireball or Explosive arrows, exploiting her main weakness. Because Sintia cannot use her ranged attacks during her Burrowing, you can use it as chance to heal up. Because "Sintia is Focusing her Energy!" has a very long visual animation, it is possible to stun lock Sintia in this animation once it is first reached, if the party has a high enough DPS to get to the next focusing before her first animation finished.
