@@ -19,5 +19,5 @@ Because of her extremely mobile kit and ability to juggle the player, it is heav
 ***
 **Helpful Tips**:
 
-Despite Cicadus's appearance as the easiest boss fought in the game, she should be taken seriously, and can even manage to pose a threat to the most well-prepared of players. it is advised to be well prepared before the fight, bringing in healing, plenty of ammunition, and escape options. an [Oi's Eye](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Oi's-Eye) can be an extremely valuable asset for this fight, as being able to cross the room quickly will allow you some time to recuperate. 
+* Despite Cicadus's appearance as the easiest boss fought in the game, she should be taken seriously, and can even manage to pose a threat to the most well-prepared of players. it is advised to be well prepared before the fight, bringing in healing, plenty of ammunition, and escape options. an [Oi's Eye](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Oi's-Eye) can be an extremely valuable asset for this fight, as being able to cross the room quickly will allow you some time to recuperate. 
 
