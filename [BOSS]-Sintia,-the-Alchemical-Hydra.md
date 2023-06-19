@@ -1,8 +1,7 @@
 * Sintia, The Alchemical Hydra.
-
+![](https://i.imgur.com/nCV3C0D.png?width=1790&height=550)
 * Sintia's Crystal, which must be broken to begin the fight.
-
-
+![](https://i.imgur.com/4hdXcYr.png?width=1790&height=550)
 
 Sintia is the second boss of the [Crystal Caverns](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-The-Crystal-Caverns), accessible through speaking with the NPC in front of the Emerald Layer's boss door. In exchange for an [Amethyst Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Amethyst-Key), the player will be able to challenge Sintia. Sintia will drop an [Amethyst Chest](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Amethyst-Chest) upon death, wich can reward a total of 3 items.
 
