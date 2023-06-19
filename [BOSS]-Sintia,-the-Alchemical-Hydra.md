@@ -1,19 +1,17 @@
-WIP
-[Sintia before being summoned]![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/134971283/44152470-990d-4745-a246-0880356f3912)
+* Sintia, The Alchemical Hydra.
 
-* Sintia (
-![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/134971283/f8c40fe8-03de-4198-93f8-cc65e7100058)
+* Sintia's Crystal, which must be broken to begin the fight.
 
 
 
 
 ***
 During the fight, Sintia will employ a wide variety of strategies in combat, including the following attacks: 
-* Energy Beam (she blasts you with a beam of energy shields are not effective aright it) 
-* Crystal Rain (it rains from the sky and they explode when they hit the ground) 
-* Sinta is Focusing her Energy (For each head that Sintia loses, her damage will be multiplied)
-* Burrowing (sintia digs down and becomes immune to damage while she is after a while she pops back out and douse bonus items)
-
+* Energy Beam: Sintia blasts the player with a beam of energy- shields are not effective against this.
+* Crystal Rain: Crystals rain from the sky and explode when they hit the ground. 
+* Sinta is Focusing her Energy!: For each head that Sintia loses, her damage will be multiplied.
+* Burrowing: Sintia burrows into the ground, lessening her hitbox and dealing more damage. 
+* Charge (Unnamed): Sintia will charge at the player at great speeds, dealing multiple instances of damage. Will shred shields.
 
 **Notes**:
 Sinta is tanked hydra and is weak to bows and other projectiles 
