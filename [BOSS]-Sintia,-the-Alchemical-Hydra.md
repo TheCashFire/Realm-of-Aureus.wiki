@@ -9,10 +9,10 @@ WIP
 
 ***
 During the fight, Sintia will employ a wide variety of strategies in combat, including the following attacks: 
-* Energy Beam
-* Crystal Rain
-* Sinta is Foucusing her Energy
-* Burrowing
+* Energy Beam (she blasts you with a beam of energy shields are not effective aright it) 
+* Crystal Rain (it rains from the sky and they explode when they hit the ground) 
+* Sinta is Focusing her Energy (For each head that Sintia loses, her damage will be multiplied)
+* Burrowing (sintia digs down and becomes immune to damage while she is after a while she pops back out and douse bonus items)
 
 
 **Notes**:
