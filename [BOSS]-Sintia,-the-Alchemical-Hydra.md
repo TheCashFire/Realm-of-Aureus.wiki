@@ -14,12 +14,13 @@ During the fight, Sintia will employ a wide variety of strategies in combat, inc
 * Charge (Unnamed): Sintia will charge at the player at great speeds, dealing multiple instances of damage. Will shred shields.
 
 **Notes**:
-Sinta is tanked hydra and is weak to bows and other projectiles 
-at the edge of the arena there are small holes where items can fall into 
-***
-**Helpful Tips**:
-* try to never stay in one spot for long 
-* the most used Strat to run and gun down Sintia using an explosive bow (be aware that the chest may be lost via explosion's) 
-* during the burrowing phase try running while recovering health 
-* you can phase lock Sintia during her Charging phase if you have a high dps
+Sintia is a boss who can deal high damage to melee players but has a weakness to explosive damage. having a party member focused on tanking her damage will be helpful.
 
+
+***
+
+**Helpful Tips**:
+* Move around, as most of Sintia's attacks have a long windup animation.
+* The most common strategy is to have a player/players harass Sintia with bows that are enchanted with Fireball or Explosive arrows, exploiting her main weakness. 
+* Because Sintia cannot use her ranged attacks during her Burrowing, you can use it as chance to heal up.
+* Because "Sintia is Focusing her Energy!" has a very long visual animation, it is possible to stun lock Sintia in this animation once it is first reached, if the party has a high enough DPS to get to the next focusing before her first animation finished.
