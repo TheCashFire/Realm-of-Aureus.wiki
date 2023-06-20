@@ -16,6 +16,7 @@ Tier I Tomes have an equal chance of turning into the following enchantments;
 * [Fatigue](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Fatigue-%5BARMR%5D)
 * [Headhunter](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Headhunter-%5BWEPN%5D)
 * [Jump](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Jump-%5BARMR%5D)
+* [Seasoned](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Seasoned-%5BTOOL%5D)
 * [Shock](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Shock-%5BTOOL%5D)
 * [Sight](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Sight-%5BARMR%5D)
 * [Smelter](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Smelter-%5BTOOL%5D)
@@ -40,6 +41,7 @@ Tier II Tomes have an equal chance of turning into the following enchantments;
 * [Sated](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Sated-%5BARMR%5D)
 * [Sonic](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Sonic-%5BARMR%5D)
 * [Spark Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Spark-Arrows-%5BWEPN%5D)
+* [Survivalist](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Survivalist-%5BTOOL%5D)
 * [Teleport](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Teleport-%5BWEPN%5D)
 * [Thunder](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Thunder-%5BWEPN%5D)
 * [Wither](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Wither-%5BWEPN%5D)
@@ -49,6 +51,7 @@ Tier II Tomes have an equal chance of turning into the following enchantments;
 
 Tier III Tomes have an equal chance of turning into the following enchantments;
 * [Acclivity Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Acclivity-Arrows-%5BWEPN%5D)
+* [Angler](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Angler-%5BTOOL%5D)
 * [Bomb Arrows](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Bomb-Arrows-%5BWEPN%5D)
 * [Combust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Combust-%5BARMR%5D)
 * [Disarm](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Disarm-%5BWEPN%5D)
@@ -65,6 +68,7 @@ Tier III Tomes have an equal chance of turning into the following enchantments;
 ![](https://i.imgur.com/5AaeTa4.png)
 
 Tier IV Tomes have an equal chance of turning into the following enchantments;
+* [Bountiful](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Bountiful-%5BTOOL%5D)
 * [Compact](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Compact-%5BTOOL%5D)
 * [Dragonfire Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Dragonfire-Arrows-%5BWEPN%5D)
 * [Elemental Protection](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Elemental-Protection-%5BARMR%5D)
@@ -78,6 +82,7 @@ Tier IV Tomes have an equal chance of turning into the following enchantments;
 
 Tier V Tomes have an equal chance of turning into the following enchantments;
 * [Explosive Arrows](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Explosive-Arrows-%5BWEPN%5D)
+* [Flycast](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Flycast-%5BTOOL%5D)
 * [Genesis](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Genesis-%5BWEPN%5D)
 * [Scavenger](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Scavenger-%5BWEPN%5D)
 * [Telekinesis](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Telekinesis-%5BTOOL%5D)
