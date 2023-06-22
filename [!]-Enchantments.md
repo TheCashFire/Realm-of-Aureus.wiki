@@ -70,7 +70,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 * [[ENCH] Precise [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Precise-%5BTOOL%5D)
 ***
 **R**
-* [[ENCH] Rage [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Rage-%5BTOOL%5D)
+* [[ENCH] Rage [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Rage-%5BWEPN%5D)
 * [[ENCH] Regrowth [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Regrowth-%5BARMR%5D)
 * [[ENCH] Rocket [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Rocket-%5BWEPN%5D)
 ***
