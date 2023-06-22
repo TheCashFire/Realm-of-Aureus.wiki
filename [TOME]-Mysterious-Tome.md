@@ -58,7 +58,7 @@ Tier III Tomes have an equal chance of turning into the following enchantments;
 * [Frozen](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Frozen-%5BARMR%5D)
 * [Infernus](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Infernus-%5BWEPN%5D)
 * [Nimble](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Nimble-%5BWEPN%5D)
-* [Rage](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Rage-%5BTOOL%5D)
+* [Rage](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Rage-%5BWEPN%5D)
 * [Stun](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Stun-%5BWEPN%5D)
 * [Vampire](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Vampire-%5BWEPN%5D)
 * [Whirlwind](https://github.com/TheCashFire/Aureus/wiki/%5BENCH%5D-Whirlwind-%5BWEPN%5D)
