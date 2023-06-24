@@ -8,7 +8,7 @@ The Orange Gift is a reward obtained from voting for the server during the Third
 * [Mysterious Tome (Tier I)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (5.0% / gift)
 * [Mysterious Tome (Tier II)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (4.0% / gift)
 * [Mysterious Tome (Tier III)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome) (3.0% / gift)
-* [Orange Gift Box](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Orange-Gift-Box) (10.0% / gift)
+* [Orange Gift Box](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Orange-Gift-Box) (8.0% / gift)
 * [Training Helmet](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Training-Armor-Set) (2.0% / gift)
 * [Training Vest](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Training-Armor-Set) (2.0% / gift)
 * [Training Pants](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Training-Armor-Set) (2.0% / gift)
@@ -28,7 +28,7 @@ The Orange Gift is a reward obtained from voting for the server during the Third
 * [Book of Learning (Magic)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Book-of-Learning-%5B!%5D) (3.0% / gift)
 * [Book of Learning (Forging)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Book-of-Learning-%5B!%5D) (3.0% / gift)
 * [Book of Learning (Divination)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Book-of-Learning-%5B!%5D) (3.0% / gift)
-* [Intellishell](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Intellishell) (1.0% / gift)
+* [Intellishell](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Intellishell) (3.0% / gift)
 ***
 * This item could be purchased from Jenna in Sirrus for 1,000 coins each in the Third Age.
 * It could also be obtained from voting for the server in the Third Age.
