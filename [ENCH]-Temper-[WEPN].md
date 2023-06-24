@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/T6hnqeq.png)
 ***
-The Temper enchantment is a Tier 5 enchantment. It has a maximum level of 5. It has a 100% chance to activate, meaning it will always be a permanently active effect. The lower the users health, the higher damage a weapon with Temper will do. The damage increase is in percentage form, and will increase by (0.01 * %level%) percent for every 1 lost heart. The maximum damage increase cap is set to 1.5x damage. This enchantment may be applied to swords and axes.
+The Temper enchantment is a Tier 5 enchantment. It has a maximum level of 5. It has a 100% chance to activate, meaning it will always be a permanently active effect. The lower the users health, the higher damage a weapon with Temper will do. The damage increase is in percentage form, and will increase by (0.01 * %level%) percent for every 2 lost health points, equal to one heart. The maximum damage increase cap is set to 1.5x damage. This enchantment may be applied to swords and axes.
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
