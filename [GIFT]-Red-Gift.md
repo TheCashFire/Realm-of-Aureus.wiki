@@ -11,15 +11,15 @@ The Red Gift is a reward obtained from voting for the server during the Second A
 * 2 Diamonds (5.5% / gift)
 * 3 Golden Apples (7.0% / gift)
 * 1 Golden Apple (Enchanted) (6.3% / gift)
-* [Orange Partyhat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Orange-Partyhat) (3.6% / gift)
+* [Orange Partyhat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Orange-Partyhat) (4.0% / gift)
 * [Costco Water Bottle](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Costco-Water-Bottle) (4.5% / gift)
 * [Sams's Club Cookie](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Sam's-Club-Cookie) (4.5% / gift)
 * [The Pointer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-The-Pointer) (3.9% / gift)
 * [HotDog's Brick](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-HotDog's-Brick) (3.1% / gift)
 * [Kenzie's Spoon](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Kenzie's-Spoon) (4.1% / gift)
 * [Bonky Stick](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Bonky-Stick) (4.2% / gift)
-* [Bomb Pie](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Bomb-Pie) (6.3% / gift)
-* [PurpurHat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-PurpurHat) (1.0% / gift)
+* [Bomb Pie](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Bomb-Pie) (5.0% / gift)
+* [PurpurHat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-PurpurHat) (2.0% / gift)
 
 ***
 * This item could be purchased from Jenna in Sirrus for 700 coins each in the Second Age.
