@@ -16,7 +16,7 @@ The Green Gift is a reward obtained from voting for the server during the Fifth 
 * [Law Rune](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Law-Rune) (4) (5% / gift)
 * [Spirit Rune](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Spirit-Rune) (4) (5% / gift)
 * [Training Spellbook](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSPBK%5D-Training-Spellbook) (8% / gift)
-* [Golden Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Golden-Gift) (3.5% / gift)
+* [Golden Drachma](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Golden-Drachma) (3.5% / gift)
 
 ***
 This gift could be obtained from voting for the server in the Fifth Age.
