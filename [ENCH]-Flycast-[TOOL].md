@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/Bgnq8GS.png)
 ***
-The Flycast enchantment is a Tier 5 enchantment. It has a maximum level of 5. It is permanently active, and will increase the range of a bobber when cast from a fishing rod. The formula for this increase is ((1.25 + %level%) / 5), meaning that at max rank, the bobber will fly an extra 1.25 blocks. This enchantment may be added to fishing rods, and may be used with grappling hooks.
+The Flycast enchantment is a Tier 5 enchantment. It has a maximum level of 5. It is permanently active, and will increase the velocity of a bobber when cast from a fishing rod. The formula for this increase is ((1.25 + %level%) / 5), meaning that at max rank, the bobber will fly with +125% of the normal casting power. This enchantment may be added to fishing rods, and may be used with grappling hooks.
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
