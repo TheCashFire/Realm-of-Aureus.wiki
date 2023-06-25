@@ -9,7 +9,7 @@
 -----------
 * Known ways of getting Wishes
 
-* [1] Trapping a GameMaster or Owner in a box that is exactly 1 x 1 x 2, or the size of a standard player model.
+* [1] Trapping a GameMaster or Owner in a box (while they are on shift) that is exactly 1 x 1 x 2, or the size of a standard player model.
 * [2] Turning in broken/illegal items to the staff team.
 * [3] Fulfilling hidden criteria.
 
