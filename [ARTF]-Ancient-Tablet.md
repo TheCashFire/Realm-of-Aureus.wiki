@@ -1,4 +1,4 @@
-![](https://i.imgur.com/qBmZz22.png)
+![](https://i.imgur.com/jbJa4ia.png)
 ***
 The Ancient Tablet is an ancient artifact left behind by the creators of Aureus. It is capable of helping the user focus the proper amount of energy towards runestone when crafting runes at an altar. It can be called upon once every 5 minutes, and has a cooldown of 5 minutes with no additional cost to use.
 
