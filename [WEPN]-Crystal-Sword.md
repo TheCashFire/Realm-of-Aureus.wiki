@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/6HMStdZ.png)
 ***
-A Crystal Sword is an unbreakable variant of the diamond sword. It is otherwise unmodified, and acts as an unbreakable template to construct your own gear with. 
+A Crystal Sword is an unbreakable variant of the diamond sword. It is similar in every way, except for the fact that it is entirely unbreakable and cannot burn. It can be enchanted, upgraded, and used without having its unbreakable status removed.
 
 ***
 This item can be obtained from Khalisti in [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas). 
