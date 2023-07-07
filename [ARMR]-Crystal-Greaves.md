@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/feV4tKa.png)
 ***
-Crystal Greaves are an unbreakable form of regular diamond leggings. It is similar in every way, except for the fact that it is entirely unbreakable. It can be enchanted, upgraded, and used without having its unbreakable status removed.
+Crystal Greaves are an unbreakable form of regular diamond leggings. It is similar in every way, except for the fact that it is entirely unbreakable and cannot burn. It can be enchanted, upgraded, and used without having its unbreakable status removed.
 
 ***
 This item can be obtained from Khalisti in [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas). 
