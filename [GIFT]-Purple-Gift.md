@@ -1,4 +1,5 @@
-IMAGEHERE
+![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/e28ddca6-6beb-4cc9-92fc-6cc93e58fc3b)
+
 ***
 
 The Purple Gift is a reward obtained from voting for the server during the Seventh Age. It is free to open, and rewards one item from the table below. If any rares are rolled, the name inscribed on the item is that of the person who received it.
