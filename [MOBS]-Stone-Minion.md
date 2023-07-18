@@ -24,6 +24,7 @@ The Stone Minion has three drop tables- one that is always dropped, one that has
 * 1 [Emerald Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key).
 * 1-2 [Earth Rune](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Earth-Rune).
 * 1-3 Tuff.
+* 1-3 Stone.
 * 1-2 Copper ore.
 * 2-3 Coal ore.
 * 1-3 Andesite.
