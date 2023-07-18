@@ -1,19 +1,29 @@
-(IMAGE)
 
-The Emerald Salamander is a low tier monster located in the (EMERALD CAVERN). It moves at a moderate pace and its attacks will apply slowness IV to the player. 
+![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/65007023-c326-4667-aaad-84f3e77e3ff4) 
+### "Nasty little things, sticky too- but cute, I do admit."
 
-It has ___ health, ____ armor, and is weak to __________________________
 
+The Emerald Salamander is a low tier monster located in the [Emerald Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Emerald-Layer). It moves at a moderate pace and its attacks will apply slowness IV to the player. 
+
+Health: 40
+Damage: 7
+
+The Emerald Salamander is weak to Smite and Potions of Instant Harming. it will heal from Potions of Instant Healing.
 ***
 
-**DROPTABLE**:
+**DROP TABLE**:
 
-(IMAGE)
+The Emerald Salamander has two drop tables- one that is always dropped, and another that is not. for the second drop table, one of the 10 items is chosen and dropped by itself.
 
-The Emerald Salamander can drop the following items. 
-
-1) ?% chance
-2) ?% chance
-...
-...
-
+* Two Experience Bottles, dropped 100% of the time.
+ 
+* 1 [Emerald Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key).
+* 1-2 [Water Rune](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Water-Rune).
+* 1 [Uncut Earthen Emerald](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D).
+* 1-2 Emeralds.
+* 1-2 Raw Cod.
+* 1-2 Slimeballs.
+* 2-3 Kelp.
+* 1-3 Prismarine Crystals.
+* 1-3 Prismarine Shards.
+* 1 Tadpole Bucket.
