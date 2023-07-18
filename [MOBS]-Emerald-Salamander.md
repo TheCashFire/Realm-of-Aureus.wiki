@@ -6,6 +6,7 @@
 The Emerald Salamander is a low tier monster located in the [Emerald Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Emerald-Layer). It moves at a moderate pace and its attacks will apply slowness IV to the player. 
 
 Health: 40
+
 Damage: 7
 
 The Emerald Salamander is weak to Smite and Potions of Instant Harming. it will heal from Potions of Instant Healing.
