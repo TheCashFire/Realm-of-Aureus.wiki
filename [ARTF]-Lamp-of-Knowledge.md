@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/fgJX1yI.png)
 ***
-The Ancient Tablet is an ancient artifact left behind by the creators of Aureus. It is capable of being an infinite wellspring of skill experience or [Scraps of Knowledge](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Scrap-of-Knowledge), useable every 15 minutes. It is a necessity for anyone looking to train skills quickly.
+The Lamp of Knowledge is an ancient artifact left behind by the creators of Aureus. It is capable of being an infinite wellspring of skill experience or [Scraps of Knowledge](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Scrap-of-Knowledge), useable every 15 minutes. It is a necessity for anyone looking to train skills quickly.
 
 It also has a passive ability. When holding it in either a hand or inventory slot, the player will have constant Night Vision on account of the lamp. Because of the enlightening abilities of this artifact, some of its power also seeps into the player, allowing them to see in the darkness so long as they hold the light.
 
