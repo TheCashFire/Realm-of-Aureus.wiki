@@ -1,4 +1,4 @@
-![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/58bbdb9a-f40f-414f-a308-25d83f28c030)
+![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/f0d4810c-2931-4371-ac38-f9d2eeb36c2c)
 ### "Nothing like the green kind. Stay away from these."
 
 ***
