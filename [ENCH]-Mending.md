@@ -9,7 +9,7 @@ This enchantment can be obtained in book form from the following sources with th
 * [Red Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Red-Gift) - (7.5% / gift)
 * [Orange Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Orange-Gift) - (7.0% / gift)
 * [Yellow Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Yellow-Gift) - (8.0% / gift)
-* [Greem Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Green-Gift) - (6.1% / gift)
+* [Green Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Green-Gift) - (6.1% / gift)
 * [Blue Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Blue-Gift) - (6.5% / gift)
 * [Purple Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Purple-Gift) - (6.5% / gift)
 
