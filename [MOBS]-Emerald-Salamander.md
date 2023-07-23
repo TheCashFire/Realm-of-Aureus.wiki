@@ -18,13 +18,13 @@ The Emerald Salamander has two drop tables- one that is always dropped, and anot
 
 * Two Experience Bottles, dropped 100% of the time.
  
-* 1 [Emerald Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key).
-* 1-2 [Water Rune](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Water-Rune).
-* 1 [Uncut Earthen Emerald](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D).
-* 1-2 Emeralds.
-* 1-2 Raw Cod.
-* 1-2 Slimeballs.
-* 2-3 Kelp.
-* 1-3 Prismarine Crystals.
-* 1-3 Prismarine Shards.
-* 1 Tadpole Bucket.
+* 1 [Emerald Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key). (1.0% - Kill)
+* 1-2 [Water Rune](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Water-Rune). (9.0% - Kill)
+* 1 [Uncut Earthen Emerald](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D). (4.0% - Kill)
+* 1-2 Emeralds. (6.0% - Kill)
+* 1-2 Raw Cod. (12.5% - Kill)
+* 1-2 Slimeballs. (15.0% - Kill)
+* 2-3 Kelp. (17.5% - Kill)
+* 1-3 Prismarine Crystals. (14.0% - Kill)
+* 1-3 Prismarine Shards. (19.0% - Kill)
+* 1 Tadpole Bucket. (4.0% - Kill)
