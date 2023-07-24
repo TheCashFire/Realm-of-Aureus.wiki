@@ -1,6 +1,6 @@
 Welcome to the Realm of Aureus Wiki!
 
-Information on any custom item, enchantment, or other special process can be found here, by searching for its name in the search box on the right. If you come across any errors or believe something is missing, please let TheCashFire (ign: Divine_Mine) know.
+Information on any custom item, enchantment, or other special process can be found here, by searching for its name in the search box on the right. If you come across any errors or believe something is missing, please let Wikians, or CashFire,(igns: Divine_Mine, KwispyBagel, & Flyingwithafish) know using the ticket feature in the server discord.
 
 We hope you enjoy your stay!
 ***
