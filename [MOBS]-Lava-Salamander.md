@@ -9,3 +9,9 @@ Damage: 15
 
 The Lava Salamander is immune to all forms of fire damage, including effects such as the enchantment [Combust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Combust-%5BARMR%5D).
 ***
+
+The Lava Salamander has two drop tables: one that is always guaranteed on kill, and one that is not. For the second drop table, one of the 9 possible items is chosen and dropped by itself.
+
+* 2-4 Experience Bottles, (100% / Kill)
+
+* (this droptable is on pause)
