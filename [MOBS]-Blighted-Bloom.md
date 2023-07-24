@@ -18,12 +18,12 @@ The Blighted Bloom has two drop tables- one that is always dropped, and another 
 
 * Two Experience Bottles dropped 100% of the time.
 
-* 1 [Emerald Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key).
-* 1-2 [Nature Rune](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Nature-Rune).
-* 1-2 [Magic String](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Magic-String).
-* 1-2 Poisonous Potatoes.
-* 1-3 Vines.
-* 1-3 Glow Lichen.
-* 2-3 Bamboo.
-* 1-2 Sugar Cane.
-* 1-2 Beetroot
+* 1 [Emerald Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key). (1.0% / Kill)
+* 1-2 [Nature Rune](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Nature-Rune). (7.5% / Kill)
+* 1-2 [Magic String](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Magic-String). (4.0% / Kill)
+* 1-2 Poisonous Potatoes. (8.0% / Kill)
+* 1-3 Vines. (25.0% / Kill)
+* 1-3 Glow Lichen. (22.5% / Kill)
+* 2-3 Bamboo. (15.5% / Kill)
+* 1-2 Sugar Cane. (17.5% / Kill)
+* 1-2 Beetroot (10.0% / Kill)
