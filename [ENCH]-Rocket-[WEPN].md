@@ -3,7 +3,7 @@
 The Rocket enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (4.0 * %level%)% chance to activate when an enemy is hit. When successfully rolled, it will launch the affected entity high into the air and explode. The formula for the firework power is (%level% * 0.25). The raw damage done to the entity is done by the exploding firework and potential drop height. This enchantment may be added to swords and axes only.
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Shulker - (1/40) (2.5% / kill)
+* Shulker - (1/25) (4.0% / kill)
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
