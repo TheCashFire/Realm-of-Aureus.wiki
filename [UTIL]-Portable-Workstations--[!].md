@@ -4,10 +4,15 @@ In general, the stations cost 10,000 coins, 10 of the respective station, 3 [Iro
 ***
 
 
-
-![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/1c80c246-b3c4-4bca-8bfd-e560de02c405wifth=10,height-10)
+### Portable Anvil
+![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/1c80c246-b3c4-4bca-8bfd-e560de02c405)
+### Portable Crafting Table
 ![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/5e63fd0d-8499-4035-86a8-604e03845ade)
+### Portable Grindstone
 ![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/c31d8cf0-8612-4ab7-a515-87cc7b554e60)
+### Portable Stonecutter
 ![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/f684bbbc-f27c-4300-b9c1-6e76c1303529)
+### Portable Loom
 ![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/8ac3c02e-7b28-4610-95d9-f176abdae426)
+### Portable Smithing Table
 ![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/fac1e35f-97dc-4c43-a657-8085f9c3cb10)
