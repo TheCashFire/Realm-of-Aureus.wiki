@@ -1,6 +1,6 @@
-enter text
+
 [INGR] Runestone 
-Runestone is an unrefined ingredient used in the crafting of runes. One runestone is required per attempt at crafting runes.
+[Runestone is an unrefined ingredient used in the crafting of runes. One runestone is required per attempt at crafting runes.
 ***
 This ingredient can be obtained from the following sources with the corresponding amount and drop rate;
 
