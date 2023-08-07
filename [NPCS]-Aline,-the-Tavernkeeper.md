@@ -1,7 +1,6 @@
-
+### Aline, the Tavernkeeper of lower Krevas.
 ![Imgur](https://i.imgur.com/5DGXrKj.png)
 
-* Aline, the Tavernkeeper
 
 Aline is the woman who runs the tavern in Krevas. she sells a number of useful items for adventurers who don't have food or healing items, or who would wish to seek more immersion within the game's world. 
 
