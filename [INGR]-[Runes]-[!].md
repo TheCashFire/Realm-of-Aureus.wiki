@@ -90,7 +90,7 @@ The Spirit rune is a tier 1 magical rune. It is a catalytic rune, meaning that i
 
 * Ghasts - 1/10 (10%/kill)
 * Vexes - 1/8 (12.5%/kill)
-* Allay - 1/8 12.5%/kill
+* Allay - 1/8 (12.5%/kill)
 ***
 ### Water Rune 
 ***
@@ -101,5 +101,5 @@ The Water rune is a tier 0 magical rune. It is one of the 4 base elemental runes
 It is used in spells requiring purity, restoration, and transmutation, and is the second weakest of the 4 elemental runes. It can be obtained by killing 
 * Dolphins -  1/6 (16%/kill) 
 * Guardians -  1/8 (12.5%/kill)
-* Elder Guardians - 1/2 (50%/kill) - (4)  1/2 (50%/kill)  (12) (This douse not stack)
+* Elder Guardians - 1/2 (50%/kill) - (4)  1/2 (50%/kill)  (12) (This dose not stack)
 ***
