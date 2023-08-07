@@ -1,0 +1,68 @@
+### Standard Dragon Egg
+***
+A Dragon Egg is a drop from the Ender Dragon. There are two kinds of unspecial egg; The first image depicts an egg that was dropped by the dragon and has not been placed. The second image depicts a dragon egg, of any type, after it has been placed and picked up. Note that once a dragon egg is placed, it loses all of its extra benefits permanently, and will not retain its naming or lore. This is most useful when a large amount of dragon eggs are required.
+***
+This item ![image](https://camo.githubusercontent.com/27d0a5fbc8516063d0a1014e919c6efee7f4106cf6dcc5aa7f7a588c5f682c44/68747470733a2f2f692e696d6775722e636f6d2f557458756b71322e706e67) can be obtained from the following sources with the corresponding drop rate;
+
+  *  Ender Dragon - (1/1.45) (69% / kill)
+
+This item ![image](https://camo.githubusercontent.com/e66c2c686388ac94b79683e68817a0f10b3e38d9b54b761abe26ae5e24266f28/68747470733a2f2f692e696d6775722e636f6d2f3132467479765a2e706e67) can be obtained from the following sources with the corresponding drop rate;
+
+    Placing and picking back up any kind of dragon egg (Astral, Stygian, Unspecial, etc.
+***
+### Stygian
+***
+A Stygian Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into a piece of Raw Stygian Iron, or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
+
+A Stygian Dragon Egg must be smelted in a blast furnace in order to make Raw Stygian Iron.
+
+This item can be obtained from the following sources with the corresponding drop rate;
+
+  *  Ender Dragon - (1/6.25) (16% / kill)
+
+***
+### Imperial 
+***
+
+An Imperial Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into a piece of Raw Imperial Gold, or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
+
+An Imperial Dragon Egg must be smelted in a blast furnace in order to make Raw Imperial Gold.
+
+This item can be obtained from the following sources with the corresponding drop rate;
+
+  *  Ender Dragon - (1/12.5) (8% / kill)
+
+***
+### Earthen 
+***
+An Earthen Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into an Uncut Earthen Emerald, or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
+
+An Earthen Dragon Egg must be smelted in a blast furnace in order to make an Uncut Earthen Emerald.
+
+This item can be obtained from the following sources with the corresponding drop rate;
+
+   * Ender Dragon - (1/25) (4% / kill)
+***
+### Oceanic 
+***
+
+An Oceanic Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into an Uncut Oceanic Lapis, or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
+
+An Oceanic Dragon Egg must be smelted in a blast furnace in order to make an Uncut Oceanic Lapis.
+
+This item can be obtained from the following sources with the corresponding drop rate;
+
+   * Ender Dragon - (1/50) (2% / kill)
+
+***
+### Astral 
+***
+
+An Astral Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into an Uncut Astral Diamond, or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
+
+An Astral Dragon Egg must be smelted in a blast furnace in order to make an Uncut Astral Diamond.
+
+This item can be obtained from the following sources with the corresponding drop rate;
+
+   * Ender Dragon - (1/100) (1% / kill)
+
