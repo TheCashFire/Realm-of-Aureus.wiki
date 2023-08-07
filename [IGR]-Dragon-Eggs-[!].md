@@ -16,9 +16,9 @@ This item: ![image](https://camo.githubusercontent.com/e66c2c686388ac94b79683e68
 ![image](https://i.imgur.com/jdhfoMD.png)
 
 
-A Stygian Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into a piece of Raw Stygian Iron, or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
+A Stygian Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into a piece of [Raw Stygian Iron](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D), or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
 
-A Stygian Dragon Egg must be smelted in a blast furnace in order to make Raw Stygian Iron.
+A Stygian Dragon Egg must be smelted in a blast furnace in order to make [Raw Stygian Iron](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Stygian-Iron-%5B!%5D).
 
 ![image](https://i.imgur.com/heJQdcA.png)
 
@@ -32,9 +32,9 @@ This item can be obtained from the following sources with the corresponding drop
 ![image](https://i.imgur.com/D4Tkelc.png)
 
 
-An Imperial Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into a piece of Raw Imperial Gold, or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
+An Imperial Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into a piece of [Raw Imperial Gold](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D), or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
 
-An Imperial Dragon Egg must be smelted in a blast furnace in order to make Raw Imperial Gold.
+An Imperial Dragon Egg must be smelted in a blast furnace in order to make [Raw Imperial Gold](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D).
 
 ![image](https://i.imgur.com/lyorfx2.png)
 
@@ -48,9 +48,9 @@ This item can be obtained from the following sources with the corresponding drop
 ![image](https://i.imgur.com/Tv9Lw9p.png)
 
 
-An Earthen Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into an Uncut Earthen Emerald, or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
+An Earthen Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into an [Uncut Earthen Emerald](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D), or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
 
-An Earthen Dragon Egg must be smelted in a blast furnace in order to make an Uncut Earthen Emerald.
+An Earthen Dragon Egg must be smelted in a blast furnace in order to make an [Uncut Earthen Emerald](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Earthen-Emerald-%5B!%5D).
 
 ![image](https://i.imgur.com/DtxYFL8.png)
 
@@ -63,9 +63,9 @@ This item can be obtained from the following sources with the corresponding drop
 ![image](https://i.imgur.com/982geEv.png)
 
 
-An Oceanic Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into an Uncut Oceanic Lapis, or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
+An Oceanic Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into an [Uncut Oceanic Lapis](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Oceanic-Lapis-%5B!%5D), or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
 
-An Oceanic Dragon Egg must be smelted in a blast furnace in order to make an Uncut Oceanic Lapis.
+An Oceanic Dragon Egg must be smelted in a blast furnace in order to make an [Uncut Oceanic Lapis](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Oceanic-Lapis-%5B!%5D).
 
 ![image](https://i.imgur.com/Ep94PMl.png)
 
@@ -79,9 +79,9 @@ This item can be obtained from the following sources with the corresponding drop
 ![image](https://i.imgur.com/uWyI9M9.png)
 
 
-An Astral Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into an Uncut Astral Diamond, or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
+An Astral Dragon Egg is a drop from the Ender Dragon. This egg can be smelted down into an [Uncut Astral Diamond](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D), or used as a decoration. When placed and picked up, it will not retain its naming or lore; After it is placed, it can no longer be smelted down.
 
-An Astral Dragon Egg must be smelted in a blast furnace in order to make an Uncut Astral Diamond.
+An Astral Dragon Egg must be smelted in a blast furnace in order to make an [Uncut Astral Diamond](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D).
 
 ![image](https://i.imgur.com/1jyoLrY.png)
 
