@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/P9G7yXW.png)
 ***
-Astral Diamond is the Tier 5 material. To create an Astral Diamond, you must either smelt down an [Astral Dragon Egg](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BINGR%5D-Earthen-Dragon-Egg) or craft it using a full durability, unmodified gold essence item and some regular diamonds. Only a blast furnace will allow you to heat this gem hot enough to cut it. The method and crafting recipe for doing this can be seen below;
+Astral Diamond is the Tier 5 material. To create an Astral Diamond, you must either smelt down an [Astral Dragon Egg](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BIGR%5D-Dragon-Eggs-%5B!%5D#astral-dragon-egg) or craft it using a full durability, unmodified gold essence item and some regular diamonds. Only a blast furnace will allow you to heat this gem hot enough to cut it. The method and crafting recipe for doing this can be seen below;
 
 ![](https://i.imgur.com/vF6Zl6D.png)
 
