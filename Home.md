@@ -63,7 +63,7 @@ Tags in the wiki are currently marked as follows:
 * [RARE] - Rare Event Items
 * [ARTF] - Artifact
 * [COSM] - Cosmetic Item
-* [NPCS] - NPC's of Importance
+* [NPCS] - NPC's
 * [DALY] - Daily Events or Things-To-Do
 * [RUNE] - Runes, used in Magic and Spellwork
 * [AMMO] - Ammunition
