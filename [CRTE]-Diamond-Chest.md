@@ -17,7 +17,7 @@ The contents of the chest are listed below;
 * 3 [Dark Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAMMO%5D-Dark-Arrow) (13.33% / roll)
 * 6 [Dark Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAMMO%5D-Dark-Arrow) (10% / roll)
 * 9 [Dark Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAMMO%5D-Dark-Arrow) (6.67% / roll)
-* 30 [Fire Runes](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Fire-Rune) (6.67% / roll)
+* 30 [Fire Runes](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-%5BRunes%5D-%5B!%5D#fire-rune)
 * [Arunite Platelegs](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Arunite-Platelegs) (2% / roll)
 * 4 Echo Shards (3.33% / roll)
 * 1 Wait Music Disc (3.33% / roll)
