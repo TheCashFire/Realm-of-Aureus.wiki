@@ -25,11 +25,11 @@ The Fire rune is a tier 0 magical rune. It is one of the 4 base elemental runes,
 
 It is used in spells requiring heat, forging, and alchemy, and is the strongest of the 4 elemental runes. It can be obtained by killing Blaze a rate of 1/10 from Vexes at 1/6 and Magma Cube at 1/20
 ***
-Law Rune (https://i.imgur.com/g4Df5sC.png)
+Law Rune ![image](https://i.imgur.com/g4Df5sC.png)
 ***
 The Law rune is a tier 1 magical rune. It is a catalytic rune, meaning that it is used in conjunction with elemental runes to produce spellwork. It can not be found in nature. It can be crafted through the use of the Law Altar in a cave under the Blackstone Keep in [Sirrus](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Sirrus).They can be obtained by killing Endermen and they drop runes at a rate of 1/16 and also drop from endermites at 1/6
 ***
-Nature Rune https://camo.githubusercontent.com/49ffe4d99406b7de484d74ecdb1eaab90f336c07ca0eaee8f0ab428771acdc2a/68747470733a2f2f692e696d6775722e636f6d2f64796f4b496e442e706e67
+Nature Rune ![image](https://camo.githubusercontent.com/49ffe4d99406b7de484d74ecdb1eaab90f336c07ca0eaee8f0ab428771acdc2a/68747470733a2f2f692e696d6775722e636f6d2f64796f4b496e442e706e67)
 ***
 The Nature rune is a tier 1 magical rune. It is a catalytic rune, meaning that it is used in conjunction with elemental runes to produce spellwork. It can rarely be found through the slaying of wild creatures. It can be crafted through the use of the Nature Altar found in the Emerald Layer of the Crystal Caverns on [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas). It can be obtained by killing foxes at a rate of 1/6 from Panda at 1/8 and Polar Bear at 1/6
 ***
