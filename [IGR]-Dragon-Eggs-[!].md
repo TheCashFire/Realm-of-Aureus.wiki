@@ -2,15 +2,16 @@
 ***
 A Dragon Egg is a drop from the Ender Dragon. There are two kinds of unspecial egg; The first image depicts an egg that was dropped by the dragon and has not been placed. The second image depicts a dragon egg, of any type, after it has been placed and picked up. Note that once a dragon egg is placed, it loses all of its extra benefits permanently, and will not retain its naming or lore. This is most useful when a large amount of dragon eggs are required.
 ***
-This item ![image](https://i.imgur.com/UtXukq2.png) can be obtained from the following sources with the corresponding drop rate;
+This item: ![image](https://i.imgur.com/UtXukq2.png) can be obtained from the following sources with the corresponding drop rate;
 
   *  Ender Dragon - (1/1.45) (69% / kill)
 
-This item ![image](https://camo.githubusercontent.com/e66c2c686388ac94b79683e68817a0f10b3e38d9b54b761abe26ae5e24266f28/68747470733a2f2f692e696d6775722e636f6d2f3132467479765a2e706e67) can be obtained from the following sources with the corresponding drop rate;
+This item: ![image](https://camo.githubusercontent.com/e66c2c686388ac94b79683e68817a0f10b3e38d9b54b761abe26ae5e24266f28/68747470733a2f2f692e696d6775722e636f6d2f3132467479765a2e706e67) can be obtained from the following sources with the corresponding drop rate;
 
-    Placing and picking back up any kind of dragon egg (Astral, Stygian, Unspecial, etc.
+* Placing and picking back up any kind of dragon egg (Astral, Stygian, Unspecial, etc, or by breaking the egg in the end spawned when killing a dragon.
+
 ***
-### Stygian
+### Stygian Dragon Egg
 ***
 ![image](https://i.imgur.com/jdhfoMD.png)
 
@@ -26,7 +27,7 @@ This item can be obtained from the following sources with the corresponding drop
   *  Ender Dragon - (1/6.25) (16% / kill)
 
 ***
-### Imperial 
+### Imperial Dragon Egg
 ***
 ![image](https://i.imgur.com/D4Tkelc.png)
 
@@ -42,7 +43,7 @@ This item can be obtained from the following sources with the corresponding drop
   *  Ender Dragon - (1/12.5) (8% / kill)
 
 ***
-### Earthen 
+### Earthen Dragon Egg
 ***
 ![image](https://i.imgur.com/Tv9Lw9p.png)
 
@@ -57,7 +58,7 @@ This item can be obtained from the following sources with the corresponding drop
 
    * Ender Dragon - (1/25) (4% / kill)
 ***
-### Oceanic 
+### Oceanic Dragon Egg
 ***
 ![image](https://i.imgur.com/982geEv.png)
 
@@ -73,7 +74,7 @@ This item can be obtained from the following sources with the corresponding drop
    * Ender Dragon - (1/50) (2% / kill)
 
 ***
-### Astral 
+### Astral Dragon Egg
 ***
 ![image](https://i.imgur.com/uWyI9M9.png)
 
