@@ -61,7 +61,7 @@ The Law rune is a tier 1 magical rune. It is a catalytic rune, meaning that it i
 ***
 ### Nature Rune
 ***
- ![image](https://camo.githubusercontent.com/49ffe4d99406b7de484d74ecdb1eaab90f336c07ca0eaee8f0ab428771acdc2a/68747470733a2f2f692e696d6775722e636f6d2f64796f4b496e442e706e67)
+ ![image](https://i.imgur.com/dyoKInD.png)
 
 
 The Nature rune is a tier 1 magical rune. It is a catalytic rune, meaning that it is used in conjunction with elemental runes to produce spellwork. It can rarely be found through the slaying of wild creatures. It can be crafted through the use of the Nature Altar found in the Emerald Layer of the Crystal Caverns on [Krevas](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Krevas). It can be obtained by 
@@ -72,7 +72,7 @@ The Nature rune is a tier 1 magical rune. It is a catalytic rune, meaning that i
 ***
 ### Power Rune 
 ***
-![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/134971283/6e9001d9-f318-42f1-96b5-d3d5ecfb9399)
+![image](https://i.imgur.com/3r7tbVt.png)
 
 
 The Power rune is a tier 2 magical rune. It can primarily be obtained by defeating bosses, and cannot be crafted. It is used in spells that require a large amount of magical energy.
