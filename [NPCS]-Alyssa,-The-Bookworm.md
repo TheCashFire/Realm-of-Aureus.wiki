@@ -1,4 +1,4 @@
-* Alyssa, Krevas's resident Bookworm.
+**Alyssa, Krevas's resident Bookworm.**
 
 ![Imgur](https://i.imgur.com/mG1aBIK.png)
 
