@@ -1,5 +1,2 @@
-### Test 1
+### Global Pages
 
-[[!] Armor](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Armor)
-
-### Test 2
