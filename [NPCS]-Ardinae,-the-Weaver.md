@@ -1,4 +1,4 @@
-### Ardinae, the Weaver
+**Ardinae, the Weaver**
 
 ![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/e193bb05-1b77-4ade-b11c-80ea85740c78)
 
