@@ -18,6 +18,7 @@ The Mysterious Well is a daily event that allows you to reach your hand into a w
 * [Yellow Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Yellow-Gift) (1) (1.33% / roll)
 * [Green Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Green-Gift) (1) (1.33% / roll)
 * [Blue Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Blue-Gift) (1) (1.33% / roll)
+* [Purple Gift](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BGIFT%5D-Purple-Gift) (1) (1.33% /roll)
 * [Cosmetic Cloth](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Cosmetic-Cloth-%5B!%5D) (1) (4% / roll)
 * [Bag of Coins (Small)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMISC%5D-Bag-of-Coins-(Small)) (1) (4% / roll)
 * [Scroll of Transport](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSCRL%5D-Scroll-of-Transport) (1) (6% / roll)
