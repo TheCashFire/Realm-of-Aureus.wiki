@@ -1,4 +1,4 @@
-**Jacosta, the Wise.**
+**Jacosta, the Enchantress.**
 
 ![Imgur](https://i.imgur.com/UN5H08E.png)
 
