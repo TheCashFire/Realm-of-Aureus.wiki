@@ -1,4 +1,4 @@
-**Hans**
+**Hans, the Veteran**
 
 ![Imgur](https://i.imgur.com/sZ6fpHg.png)
 
