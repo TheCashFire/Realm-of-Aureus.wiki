@@ -1,4 +1,4 @@
-**Bardo, the Acrobat.**
+**Bardo, the Trainer.**
 
 ![Imgur](https://i.imgur.com/QOeEjjf.png)
 
