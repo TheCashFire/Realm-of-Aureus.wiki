@@ -1,4 +1,4 @@
-**Agustus, the Designer**
+**Agustus, the Stylist**
 
 ![Imgur](https://i.imgur.com/1aGxDUb.png)
 
