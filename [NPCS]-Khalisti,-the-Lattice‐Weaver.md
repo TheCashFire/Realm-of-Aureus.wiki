@@ -1,4 +1,4 @@
-**Khalisti, the Crystalsmith.**
+**Khalisti, the Lattice-Weaver.**
 
 ![Imgur](https://i.imgur.com/ksihVay.png)
 
