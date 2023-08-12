@@ -1,4 +1,4 @@
-**Jenna, the Gift-Giver**
+**Jenna, the Life of the Party**
 
 ![Imgur](https://i.imgur.com/Oq2wVf1.png)
 
