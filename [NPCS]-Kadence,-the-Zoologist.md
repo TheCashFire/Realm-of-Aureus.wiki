@@ -1,4 +1,4 @@
-**Kadence, the Curious.**
+**Kadence, the Zoologist.**
 
 ![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/ff09d802-c337-48a3-bb19-ad4517ef4d8c)
 
