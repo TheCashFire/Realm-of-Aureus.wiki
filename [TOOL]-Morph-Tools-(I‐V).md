@@ -34,7 +34,7 @@ Morph Tool (II) is the second lowest tier of the morph tool. it is made of diamo
 * 2 [Mechanical Copper Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Mechanical-Copper-%5B!%5D)
 * 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component)
 * 1 [Ensouled Quartz](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ensouled-Quartz-%5B!%5D)
-*23,000 Coins
+* 23,000 Coins
 
 The Tool can be obtained from [Barr, the Toolsmith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BNPCS%5D-Barr,-the-Toolsmith).
 
