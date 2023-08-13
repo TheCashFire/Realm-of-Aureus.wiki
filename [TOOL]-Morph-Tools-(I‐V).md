@@ -38,6 +38,8 @@ Morph Tool (II) is the second lowest tier of the morph tool. it is made of diamo
 
 The Tool can be obtained from [Barr, the Toolsmith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BNPCS%5D-Barr,-the-Toolsmith).
 
+*** 
+
 ### Morph Tool (III)
 
 ![Imgur](https://i.imgur.com/j8tpiHe.png)
@@ -51,5 +53,41 @@ Morph Tool (III) is the Third tier of the morph tool. it is made of diamond, and
 * 2 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component)
 * 1 [Ensouled Quartz](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ensouled-Quartz-%5B!%5D)
 * 45,000 Coins
+
+The Tool can be obtained from [Barr, the Toolsmith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BNPCS%5D-Barr,-the-Toolsmith).
+
+*** 
+
+### Morph Tool (IV) 
+
+![Imgur](https://i.imgur.com/biR7B3q.png)
+
+(Morph Tool (IV) as viewed in Barr's Shop.)
+
+Morph Tool (IV) is the fourth tier of the morph tool. it is made of netherite, and its constituent tools are all enchanted with level two efficiency and silk touch. The costs and purchase location are as follows. 
+
+* 3 [Pure Netherite Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Pure-Netherite-Ingot-(!))
+* 3 [Mechanical Copper Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Mechanical-Copper-%5B!%5D)
+* 2 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component)
+* 1 [Ensouled Quartz](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ensouled-Quartz-%5B!%5D)
+* 70,000 Coins
+
+The Tool can be obtained from [Barr, the Toolsmith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BNPCS%5D-Barr,-the-Toolsmith).
+
+*** 
+
+### Morph Tool (V) 
+
+![Imgur](https://i.imgur.com/q6uyq1A.png)
+
+(Morph Tool (V) as viewed in Barr's Shop.)
+
+Morph Tool (V) is the fifth and final tier of the morph tool. it is made of netherite, and its constituent tools are all enchanted with level five efficiency, Telekinesis, and silk touch. The costs and purchase location are as follows. 
+
+* 3 [Pure Netherite Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Pure-Netherite-Ingot-(!))
+* 5 [Mechanical Copper Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Mechanical-Copper-%5B!%5D)
+* 3 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component)
+* 2 [Ensouled Quartz](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ensouled-Quartz-%5B!%5D)
+* 120,000 Coins
 
 The Tool can be obtained from [Barr, the Toolsmith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BNPCS%5D-Barr,-the-Toolsmith).
