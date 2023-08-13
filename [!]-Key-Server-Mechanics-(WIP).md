@@ -1,4 +1,4 @@
-The Realm of Aureus is a vanilla-lite experience that intends to change the game to make it more fun and interactive than vanilla, while also not being a complete overhaul of many beloved vanilla standards. There are a number of game mechanics that are not explained directly ingame, and this page is meant to get newer players up to speed on some of the more common areas of confusion.
+The Realm of Aureus is a vanilla-lite experience that intends to change the game to make it more fun and interactive than vanilla, while also not being a complete overhaul of many beloved vanilla standards. There are a number of game mechanics that are not explained directly in game- this page is meant to get newer players up to speed on some of the more common areas of confusion, as well as provide a possible idea of what to do.
 
 ***
 **Three Worlds**
