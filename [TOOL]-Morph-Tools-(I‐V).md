@@ -16,6 +16,7 @@ Morph Tool (I) is the lowest tier of the morph tool. it is made of iron, is rela
 * [Mechanical Copper Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Mechanical-Copper-%5B!%5D)
 * [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component)
 *  [Ensouled Quartz](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ensouled-Quartz-%5B!%5D)
+* 12,000 Coins
 
 The Tool can be obtained from [Barr, the Toolsmith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BNPCS%5D-Barr,-the-Toolsmith).
 
@@ -33,5 +34,22 @@ Morph Tool (II) is the second lowest tier of the morph tool. it is made of diamo
 * 2 [Mechanical Copper Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Mechanical-Copper-%5B!%5D)
 * 1 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component)
 * 1 [Ensouled Quartz](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ensouled-Quartz-%5B!%5D)
+*23,000 Coins
+
+The Tool can be obtained from [Barr, the Toolsmith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BNPCS%5D-Barr,-the-Toolsmith).
+
+### Morph Tool (III)
+
+![Imgur](https://i.imgur.com/j8tpiHe.png)
+
+(Morph Tool (III) as viewed in Barr's Shop.)
+
+Morph Tool (III) is the Third tier of the morph tool. it is made of diamond, and its constituent tools are all enchanted with level one efficiency. The costs and purchase location are as follows. 
+
+* 3 [Astral Diamonds](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Astral-Diamond-%5B!%5D)
+* 3 [Mechanical Copper Ingot](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Mechanical-Copper-%5B!%5D)
+* 2 [Masterwork Component](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Masterwork-Component)
+* 1 [Ensouled Quartz](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Ensouled-Quartz-%5B!%5D)
+* 45,000 Coins
 
 The Tool can be obtained from [Barr, the Toolsmith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BNPCS%5D-Barr,-the-Toolsmith).
