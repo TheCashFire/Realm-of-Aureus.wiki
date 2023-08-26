@@ -1,8 +1,8 @@
 Welcome to the Realm of Aureus Wiki!
 
-Information on any custom item, enchantment, or other special process can be found here, by searching for its name in the search box on the right. If you come across any errors or believe something is missing, please let Wikians, or CashFire,(igns: Divine_Mine, KwispyBagel, & Flyingwithafish) know using the ticket feature in the server discord.
+Information on any custom item, enchantment, or other special process can be found here, by searching for its name in the search box on the right. If you come across any errors or believe something is missing, please make a ticket and send it to 'Wiki Information' in the server discord.
 
-[**Note**: The wiki is a work in progress and does not contain all important information. We apologize for the inconvenience, and if you are having trouble understanding a mechanic or feature we encourage you to ask one of the Wikians listed above]
+[**Note**: The wiki is a work in progress and does not contain all important information. We apologize for the inconvenience, and if you are having trouble understanding a mechanic or feature we encourage you to ask in the Discord!]
 
 We hope you enjoy your stay!
 ***
@@ -20,7 +20,7 @@ Some items may also have a colored (+) preceding them. Each color means somethin
 * Red (+) - Consumable item, Item that degrades to dust
 * Gold (+) - Item with a special effect or reuseable ability
 * Light Blue (+) - Item is unbreakable
-* Green (+) - Item is from a server event, Limited in quantity, Only obtainable once
+* Green (+) - Item is from a server event, Limited in quantity
 * Magenta (+) - Item is one of a kind
 * White (+) - ???
 
@@ -29,14 +29,14 @@ Some people may also have suffixes attached to the end of their in-game names. T
 * White [O] - Server Operator / Owner, only appears during network issues requiring override permissions
 * Red [GM] - GameMaster, listens to player feedback and controls the flow of the game as a whole
 * Green [M] - Managing Director, head of community management and sales support
-* Red [A] - Network Admin, responsible for technical support, capable of handling the most important situations
-* Purple [M] - Community Moderator, responsible for general server and event management as well as mouthpieces for the community leaders
+* Purple [SM] - Senior Mod, responsible for management of staff activities
+* Purple [M] - Community Moderator, responsible for general server development and upkeep
 * Blue [PM] - Player Moderator, responsible for community moderation
 * Helper [H] - Helper, external owners and developers that lend a hand from time to time
 * Purple [S] - Streamer, responsible for content expression
-* Orange [III] - Tier III Member, Aureus
-* Yellow [II] - Tier II Member, Caseus
-* Silver [I] - Tier I Member, Argeus
+* Gold [III] - Tier III Member, Aureus
+* Silver [II] - Tier II Member, Argeus
+* Orange [I] - Tier I Member, Cuprum
 
 ***
 Server IP - play.aureusmc.net
