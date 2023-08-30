@@ -5,7 +5,7 @@
 
 The Emerald Salamander is a hostile mob that spawns in the [Emerald Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Emerald-Layer). It has a base health of 40 (20 hearts). It moves at a moderate pace and takes extra damage from the Smite enchantment.
 
-The Emerald Salamander deals 7 damage on a hit, or 3.5 hearts. Additionally, its attacks inflict Slowness IV.
+The Emerald Salamander attacks by biting, dealing 7 damage on a hit, or 3.5 hearts. Additionally, its attacks inflict Slowness IV on the target.
 ***
 
 ## Drop Table
