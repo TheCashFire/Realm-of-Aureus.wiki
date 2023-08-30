@@ -2,28 +2,62 @@
 ### "Not like your mother's flowers."
 
 
-The Blighted Bloom is a low tier monster located in the [Emerald Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Emerald-Layer). it cannot move but boasts a moderate amount of health and damage. 
+The Blighted Bloom is a hostile mob that spawns in the [Emerald Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Emerald-Layer). It has a base health of 50 (25 hearts). It cannot move and is immune to knockback. It also takes extra damage from the Smite enchantment.
 
-Health: 50
-
-Damage: 12
-
-The Blighted Bloom is weak to Smite and Potions of Instant Harming. It will heal from Potions of Instant Healing.
-
+The Blighted Bloom deals 12 damage on a hit, or 6 hearts.
 ***
 
-**DROP TABLE**:
-
-The Blighted Bloom has two drop tables- one that is always dropped, and another that is not. for the second drop table, one of the 9 items is chosen and dropped by itself.
-
-* Two Experience Bottles dropped 100% of the time.
-
-* 1 [Emerald Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key). (1.0% / Kill)
-* 1-2 [Nature Rune](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Nature-Rune). (7.5% / Kill)
-* 1-2 [Magic String](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Magic-String). (4.0% / Kill)
-* 1-2 Poisonous Potatoes. (8.0% / Kill)
-* 1-3 Vines. (25.0% / Kill)
-* 1-3 Glow Lichen. (22.5% / Kill)
-* 2-3 Bamboo. (15.5% / Kill)
-* 1-2 Sugar Cane. (17.5% / Kill)
-* 1-2 Beetroot (10.0% / Kill)
+## Drop Table
+<table>
+    <thead>
+        <tr>
+            <th>Item</th>
+            <th>Drop Chance</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td>Experience Bottle (2)</td>
+            <td>100%</td>
+        </tr>
+        <tr>
+            <th colspan=2>One of the following items will always drop.</th>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key">Emerald Key</a></td>
+            <td>1%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Nature-Rune">Nature Rune (1-2)</a></td>
+            <td>7.5%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Magic-String">Magic String (1-2)</a></td>
+            <td>5%</td>
+        </tr>
+        <tr>
+            <td>Poisonous Potato (1-2)</td>
+            <td>8%</td>
+        </tr>
+        <tr>
+            <td>Vine (1-3)</td>
+            <td>15%</td>
+        </tr>
+        <tr>
+            <td>Glow Lichen (1-3)</td>
+            <td>20.5%</td>
+        </tr>
+        <tr>
+            <td>Bamboo (2-3)</td>
+            <td>15.5%</td>
+        </tr>
+        <tr>
+            <td>Sugar Cane (1-2)</td>
+            <td>17.5%</td>
+        </tr>
+        <tr>
+            <td>Beetroot (1-3)</td>
+            <td>10%</td>
+        </tr>
+    </tbody>
+</table>
