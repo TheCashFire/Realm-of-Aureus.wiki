@@ -3,29 +3,66 @@
 ### "Once thought of stealing one for my garden. Too heavy."
 
 
-The Stone Minion is a low tier monster located in the [Emerald Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Emerald-Layer). it moves slowly, and can roll towards the player, increasing its movement speed and damage. For an unknown reason, they drop keys at a slower rate.
+The Stone Minion is a hostile mob that spawns in the [Emerald Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Emerald-Layer). It has a base health of 55 (27.5 hearts). It moves at a moderate speed, is immune to fire and lava, and takes extra damage from the Smite enchantment. Additionally, it takes 1/2 damage from projectiles such as arrows.
 
-Health: 55
-
-Damage: 6
-
-The Stone Minion is weak to Smite and Potions of Instant Harming. It will heal from Potions of Instant Healing. It takes 0.5% damage from ranged attacks, such as bows or tridents.
-
+The Stone Minion deals 6 damage on a hit, or 3 hearts.
 ***
 
-**DROP TABLE**:
-
-The Stone Minion has three drop tables- one that is always dropped, one that has a high chance, and another that is not. for the third drop table, one of the 7 items is chosen and dropped by itself.
-
-* Two Experience Bottles, dropped 100% of the time.
-
-* 1 [Runestone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Runestone-%5B!%5D), (75.0% / Kill.)
-
-* 1 [Emerald Key](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key). (0.75% / Kill)
-* 1-2 [Earth Rune](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Earth-Rune). (9.8% / Kill)
-* 1-3 Tuff. (20.0% / Kill)
-* 1-3 Stone. (25.0% / Kill)
-* 1-2 Copper ore. (1.0% / Kill)
-* 2-3 Coal ore. (12.0% / Kill)
-* 1-3 Andesite. (8.0% / Kill)
-* 1 Iron Pickaxe. (10.0% / Kill)
+## Drop Table
+<table>
+    <thead>
+        <tr>
+            <th>Item</th>
+            <th>Drop Chance</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td>Experience Bottle (3)</td>
+            <td>100%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Runestone-%5B!%5D">Runestone</a></td>
+            <td>75%</td>
+        </tr>
+        <tr>
+            <th colspan=2>One of the following items will always drop.</th>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Emerald-Key">Emerald Key</a></td>
+            <td>0.75%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Earth-Rune">Earth Rune (1-2)</a></td>
+            <td>9.5%</td>
+        </tr>
+        <tr>
+            <td>Iron Pickaxe</td>
+            <td>10%</td>
+        </tr>
+        <tr>
+            <td>Stone (1-3)</td>
+            <td>20%</td>
+        </tr>
+        <tr>
+            <td>Tuff (1-3)</td>
+            <td>20%</td>
+        </tr>
+        <tr>
+            <td>Andesite (1-3)</td>
+            <td>8.5%</td>
+        </tr>
+        <tr>
+            <td>Iron Ore (1-2)</td>
+            <td>7.5%</td>
+        </tr>
+        <tr>
+            <td>Copper Ore (1-2)</td>
+            <td>10.5%</td>
+        </tr>
+        <tr>
+            <td>Coal Ore (2-3)</td>
+            <td>13.25%</td>
+        </tr>
+    </tbody>
+</table>
