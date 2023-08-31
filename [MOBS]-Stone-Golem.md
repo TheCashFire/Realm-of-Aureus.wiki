@@ -20,7 +20,7 @@ The Stone Golem deals 10 damage on a hit, or 5 hearts.
             <td>100%</td>
         </tr>
         <tr>
-            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Runestone-%5B!%5D">Runestone</a></td>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Runestone-%5B!%5D">Runestone (1-2)</a></td>
             <td>100%</td>
         </tr>
         <tr>
