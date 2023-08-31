@@ -15,4 +15,4 @@ To craft a Raider's Compass, use the crafting placement below. The required ingr
 ***
 This item can be obtained from the following sources with the corresponding drop rate;
 * Pillager - (1/300) (0.333% chance / kill)
-* [Mimic](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Mimic) - (1/25) (2% chance / kill)
+* [Mimic](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Mimic) - (1/25) (4% chance / kill)
