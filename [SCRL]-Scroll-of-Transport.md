@@ -4,4 +4,11 @@ The Scroll of Transport is a consumable scroll that will call down a passing shi
 
 ***
 
-This item can be obtained from the [Wandering Trader](https://github.com/TheCashFire/CheezyCraftWiki/wiki/%5BMISC%5D-Wandering-Trader).
+This item can be obtained from the following sources with the corresponding drop rate;
+
+Wandering Trader - (Trade) <br>
+[Wraith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Wraith) - (9/200) (4.5% / kill)
+
+
+
+
