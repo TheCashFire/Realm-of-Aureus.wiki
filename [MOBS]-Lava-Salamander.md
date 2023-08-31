@@ -1,17 +1,66 @@
 ![image](https://github.com/TheCashFire/Realm-of-Aureus/assets/108215524/f0d4810c-2931-4371-ac38-f9d2eeb36c2c)
 ### "Nothing like the [green ones](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Emerald-Salamander). Stay away from these."
 
-The Lava Salamander is a mid-tier monster residing in the [Amethyst Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Amethyst-Layer). The Lava Salamander moves at a moderate pace, and has average damage and health. It's attacks will set the target on fire.
+The Lava Salamander is a hostile mob that spawns in the [Amethyst Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Amethyst-Layer). It has a base health of 75 (37.5 hearts). It moves at a moderate speed, is immune to fire and lava, and takes extra damage from the Smite enchantment.
 
-Health: 75
-
-Damage: 15
-
-The Lava Salamander is immune to all forms of fire damage, including effects such as the enchantment [Combust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Combust-%5BARMR%5D).
+The Lava Salamander attacks by biting, dealing 15 damage on a hit, or 7.5 hearts. Additionally, its attacks set the target on fire.
 ***
 
-The Lava Salamander has two drop tables: one that is always guaranteed on kill, and one that is not. For the second drop table, one of the 9 possible items is chosen and dropped by itself.
-
-* 2-4 Experience Bottles, (100% / Kill)
-
-* (this droptable is on pause)
+## Drop Table
+<table>
+    <thead>
+        <tr>
+            <th>Item</th>
+            <th>Drop Chance</th>
+        </tr>
+    </thead>
+    <tbody> 
+        <tr>
+            <td>Experience Bottle (2-4)</td>
+            <td>100%</td>
+        </tr>
+        <tr>
+            <th colspan=2>One of the following items will always drop.</th>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BKEYS%5D-Amethyst-Key">Amethyst Key</a></td>
+            <td>1%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Fire-Rune">Fire Rune (1-2)</a></td>
+            <td>8%</td>
+        </tr>
+        <tr>
+            <td>Obsidian (1-2)</td>
+            <td>17%</td>
+        </tr>
+        <tr>
+            <td>Magma Block (1-2)</td>
+            <td>20%</td>
+        </tr>
+        <tr>
+            <td>Redstone (1-2)</td>
+            <td>12%</td>
+        </tr>
+        <tr>
+            <td>Magma Cream (1-2)</td>
+            <td>15%</td>
+        </tr>
+        <tr>
+            <td>Blaze Powder (1-2)</td>
+            <td>8%</td>
+        </tr>
+        <tr>
+            <td>Crimson Roots (1-2)</td>
+            <td>10%</td>
+        </tr>
+        <tr>
+            <td>Crimson Fungus (1-2)</td>
+            <td>6%</td>
+        </tr>
+        <tr>
+            <td>Bucket of Lava</td>
+            <td>6%</td>
+        </tr>
+    </tbody>
+</table>
