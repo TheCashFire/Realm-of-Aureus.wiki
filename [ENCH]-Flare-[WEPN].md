@@ -1,6 +1,6 @@
 (Imagemissing)
 ***
-The Flare enchantment is a tier ? enchantment with a maximum level of 5. this enchantment causes any arrow fired from a bow to have a chance at placing down a torch at the site of impact, with a 20% x (%level%) chance. the torches do not expire and can be picked up and used as normal torches.
+The Flare enchantment is a tier 1 enchantment with a maximum level of 5. this enchantment causes any arrow fired from a bow to have a chance at placing down a torch at the site of impact, with a 20% x (%level%) chance. the torches do not expire and can be picked up and used as normal torches.
 ***
 
 This enchantment can be obtained in book form from the following sources with the corresponding droprate
