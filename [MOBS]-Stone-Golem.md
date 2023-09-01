@@ -24,6 +24,9 @@ The Stone Golem deals 10 damage on a hit, or 5 hearts.
             <td>100%</td>
         </tr>
         <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Tenacity-%5BARMR%5D">Tenacity Book</a></td>
+            <td>2.5%</td>
+        <tr>
             <th colspan=2>One of the following items will always drop.</th>
         </tr>
         <tr>
