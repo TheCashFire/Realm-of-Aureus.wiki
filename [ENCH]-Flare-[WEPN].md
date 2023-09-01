@@ -1,6 +1,11 @@
-(Imagemissing)
+![Flare 1 book in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/8cf3fdd2-3c42-4e73-aade-416c8fba9ad8)
 ***
-The Flare enchantment is a tier 1 enchantment with a maximum level of 5. this enchantment causes any arrow fired from a bow to have a chance at placing down a torch at the site of impact, with a 20% x (%level%) chance. the torches do not expire and can be picked up and used as normal torches.
+The Flare enchantment is a Tier 1 enchantment. It has a maximum level of 5. When applied to a bow, it causes any arrow fired to have a chance to placing down a torch on the block the arrow hits with an increasing chance per level as seen in the chart below. The torches generated from this enchantment do not disappear, and can be picked up and used as normal torches.
+* Level 1 - 20% chance to spawn a torch
+* Level 2 - 40% chance to spawn a torch
+* Level 3 - 60% chance to spawn a torch
+* Level 4 - 80% chance to spawn a torch
+* Level 5 - 100% chance to spawn a torch
 ***
 
 This enchantment can be obtained in book form from the following sources with the corresponding droprate
