@@ -1,6 +1,6 @@
 ![Tenacity 1 book in-game](https://i.imgur.com/LivEoCF.png)
 ***
-The Tenacity enchantment is a Tier 3 enchantment. It has a maximum level of 5. When worn, it has a chance of reducing knockback by a certain amount, dependent on the level as seen below. This enchantment can only be added to leggings.
+Tenacity is a Tier 3 enchantment. It has a maximum level of 5. When worn, it has a chance of reducing knockback by a certain amount, dependent on the level as seen below. This enchantment can only be added to leggings.
 
 * Level 1 - 20% chance to trigger, reduces knockback by 10%
 * Level 2 - 40% chance to trigger, reduces knockback by 20%
