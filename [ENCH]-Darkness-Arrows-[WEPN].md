@@ -2,11 +2,11 @@
 ***
 Darkness Arrows is a Tier 2 enchantment. It has a maximum level of 5. When applied to a bow, it has a chance to inflict Blindness 1 on a target for a short duration, dependent on the level as seen below. This enchantment can only be added to bows.
 
-* Level 1 - 2% chance to trigger, effect lasts for 5 seconds
-* Level 2 - 4% chance to trigger, effect lasts for 6 seconds
-* Level 3 - 6% chance to trigger, effect lasts for 7 seconds
-* Level 4 - 8% chance to trigger, effect lasts for 8 seconds
-* Level 5 - 10% chance to trigger, effect lasts for 9 seconds
+* Level 1 - 4% chance to trigger, effect lasts for 5 seconds
+* Level 2 - 6% chance to trigger, effect lasts for 6 seconds
+* Level 3 - 8% chance to trigger, effect lasts for 7 seconds
+* Level 4 - 10% chance to trigger, effect lasts for 8 seconds
+* Level 5 - 12% chance to trigger, effect lasts for 9 seconds
 
 ***
 This enchantment can be obtained in book form from the following mobs:
