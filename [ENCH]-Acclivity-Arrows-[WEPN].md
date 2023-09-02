@@ -1,6 +1,11 @@
-![](https://i.imgur.com/O958lFe.png)
+![Acclivity Arrows 1 book in-game](https://i.imgur.com/O958lFe.png)
 ***
-The Acclivity Arrows enchantment is a Tier 3 enchantment. It has a maximum level of 5. This enchantment applies the Levitation effect to an entity for (2.0 + (%level% * 3.0)) seconds when successful. The chance to trigger the enchantment is (2.0 + (%level% * 2.0)), scaling up from level 1 to 5. Without a way to clear the levitation, the affected will continue to float away until the effect ends, when they will take fall damage from the drop. This enchantment may be added to bows and crossbows.
+Acclivity Arrows is a Tier 3 enchantment. It has a maximum level of 5. When applied to a weapon, it gives a chance to apply Levitation to the target for a short duration, dependent on the level as seen below. This enchantment may be added to bows and crossbows.
+* Level 1 - 4% chance to trigger, effect lasts for 5 seconds
+* Level 2 - 6% chance to trigger, effect lasts for 8 seconds
+* Level 3 - 8% chance to trigger, effect lasts for 11 seconds
+* Level 4 - 10% chance to trigger, effect lasts for 14 seconds
+* Level 5 - 12% chance to trigger, effect lasts for 17 seconds
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
