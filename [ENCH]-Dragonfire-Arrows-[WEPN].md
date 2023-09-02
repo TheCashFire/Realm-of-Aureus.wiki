@@ -1,6 +1,11 @@
-![](https://i.imgur.com/9lzRNPM.png)
+![Dragonfire Arrows 1 book in-game](https://i.imgur.com/9lzRNPM.png)
 ***
-The Dragonfire Arrows enchantment is a Tier 4 enchantment. It has a maximum level of 5. This enchantment creates a scaling size pool of dragons breath at the arrows location. Unlike Spark Arrows, Dragonfire Arrows does not require contact to create a pool of dragon's breath, and will create a pool horizontally at the height upon which the arrow lands. The chance to trigger the enchantment is (2.0 + (%level% * 2.0)), scaling up from level 1 to 5. When successful, the arrow will create a pool of radius (2.0 + (%level%) blocks for a duration of (%level% * 3.0) seconds. This enchantment may be added to bows and crossbows.
+Dragonfire Arrows is a Tier 4 enchantment. It has a maximum level of 5. When applied to a bow, it causes any arrow fired to have a chance to create a pool of dragon's breath where the arrow lands for a short duration, dependent on the enchantment's level as seen below. The size of this effect is also determined by the enchantment's level. This enchantment may be added to bows and crossbows.
+* Level 1 - 4% chance to trigger, effect lasts for 3 seconds, 3 block radius
+* Level 2 - 6% chance to trigger, effect lasts for 6 seconds, 4 block radius
+* Level 3 - 8% chance to trigger, effect lasts for 9 seconds, 5 block radius
+* Level 4 - 10% chance to trigger, effect lasts for 12 seconds, 6 block radius
+* Level 5 - 12% chance to trigger, effect lasts for 15 seconds, 7 block radius
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
