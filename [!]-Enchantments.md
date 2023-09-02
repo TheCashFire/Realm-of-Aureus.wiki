@@ -83,7 +83,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 * [[ENCH] Sated [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Sated-%5BARMR%5D)
 * [[ENCH] Scavenger [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Scavenger-%5BWEPN%5D)
 * [[ENCH] Seasoned [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Seasoned-%5BTOOL%5D)
-* [[ENCH] Shadow [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Shadow-%5BWEPN%5D)
+* [[ENCH] Shadow [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Shadow-%5BARMR%5D)
 * [[ENCH] Shock [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Shock-%5BTOOL%5D)
 * [[ENCH] Sight [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Sight-%5BARMR%5D)
 * [[ENCH] Smelter [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Smelter-%5BTOOL%5D)
