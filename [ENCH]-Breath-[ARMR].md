@@ -1,9 +1,9 @@
-![](https://i.imgur.com/9KSZpzQ.png)
+![Breath 1 book in-game](https://i.imgur.com/9KSZpzQ.png)
 ***
-The Breath enchantment is a Tier 1 enchantment. It has a maximum level of 2. It has a 100% chance to activate when a helmet is worn, and the formula for effect duration is scalable based on the level and chart below. When worn, the potion effect of water breathing is applied for the duration. This enchantment may be added to helmets only.
+Breath is a Tier 1 enchantment. It has a maximum level of 2. When applied to a helmet, it reapplies Water Breathing every 10 seconds to the wearer. At level 2, the effect lasts long enough to be active constantly as long as an item with the enchantment is worn. This enchantment can only be added to helmets.
 
-* Level 1 - Grant Water Breathing for 5s, reapplied every 10 seconds.
-* Level 2 - Grant Water Breathing for 15s, reapplied every 10 seconds.
+* Level 1 - Effect lasts for 5s
+* Level 2 - Effect lasts for 15s
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
