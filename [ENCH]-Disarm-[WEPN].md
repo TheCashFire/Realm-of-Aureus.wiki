@@ -1,8 +1,11 @@
-![](https://i.imgur.com/scmyqYR.png)
+![Disarm 1 book in-game](https://i.imgur.com/scmyqYR.png)
 ***
-The Disarm enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (0.75 * %level%)% chance to activate when an enemy is hit. The damage modifier for a successful roll is (%level% / 100)%, meaning disarmed gear will take 1% max durability damage at level 1 when forcefully removed. The item removed is random, and can choose between your on-hand, off-hand, and armor slots. This enchantment may be added to melee weapons only.
-
-This enchantment is powerful against highly-armored opponents, as a successful roll will likely remove a piece of their armor, allowing for an easier fight.
+Disarm is a Tier 3 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to remove a piece of gear from a target (main hand, off-hand, or armor), dependent on the level as seen below. Additionally, gear will take increased durability damage when removed in this way, also dependent on the level. Due to the ability to remove armor, it can be incredibly effective in PvP. This enchantment may be added to all melee weapons.
+* Level 1 - 0.75% chance to trigger, removes 1% of max durability
+* Level 2 - 1.5% chance to trigger, removes 2% of max durability
+* Level 3 - 2.25% chance to trigger, removes 3% of max durability
+* Level 4 - 3% chance to trigger, removes 4% of max durability
+* Level 5 - 3.75% chance to trigger, removes 5% of max durability
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Drowned - (1/150) (0.667% / kill)
