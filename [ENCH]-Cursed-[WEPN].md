@@ -1,6 +1,9 @@
-![](https://i.imgur.com/k4HE1VT.png)
+![Cursed 1 book in-game](https://i.imgur.com/k4HE1VT.png)
 ***
-The Cursed enchantment is a Tier 1 enchantment. It has a maximum level of 3. It has a (10.0 * %level%)% chance to activate when hitting an enemy. The effect level will be (%level%), and the duration will be (%level% * 5.0), in seconds. When successfully rolled, it will apply a random potion effect to the enemy. It is currently unknown what potion effects can be rolled. This enchantment may be added to swords and axes.
+Cursed is a Tier 1 enchantment. It has a maximum level of 3. When applied to a weapon, it has a chance to apply a random potion effect on a target for a short duration, dependent on the level as seen below. The effect level is also dependent on the enchantment level. It is currently unknown what potion effects can be applied. This enchantment may be added to all melee weapons.
+* Level 1 - 10% chance to trigger, effect is level 1 and lasts for 5 seconds
+* Level 2 - 20% chance to trigger, effect is level 2 and lasts for 10 seconds
+* Level 3 - 30% chance to trigger, effect is level 3 and lasts for 15 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Witch - (1/25) (4% / kill)
