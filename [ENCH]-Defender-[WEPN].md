@@ -1,6 +1,11 @@
-![](https://i.imgur.com/O6cc8nQ.png)
+![Defender 1 book in-game](https://i.imgur.com/O6cc8nQ.png)
 ***
-The Defender enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a 100% chance to activate when hitting any illager. When applied, extra damage will be done to the illager. The damage boost applies to Pillagers, Evokers, Illusioners, and Vindicators. The damage added to the hit will be (0.20 * %level%), meaning at level 1 damage will be 1.2x, level 2 will be 1.4x, etc. This enchantment may be added to swords and axes.
+Defender is a Tier 1 enchantment. It has a maximum level of 5. When applied to a weapon, it deals increased damage to illagers (pillagers, evokers, vindicators, and illusioners), dependent on the level as seen below. This enchantment may be added to all melee weapons.
+* Level 1 - 20% more damage
+* Level 2 - 40% more damage
+* Level 3 - 60% more damage
+* Level 4 - 80% more damage
+* Level 5 - 100% more damage
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Iron Golem - (1/33) (3.333% / kill)
