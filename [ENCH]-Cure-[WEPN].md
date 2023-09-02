@@ -1,6 +1,6 @@
 ![Cure 1 book in-game](https://i.imgur.com/X5V1UFa.png)
 ***
-Cure is a Tier 1 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to cure a piglin or a zombie villager, turning them into a pig and a villager respectively. The chance of it activating is dependent on the enchantment's level, as seen below. 
+Cure is a Tier 1 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to cure a piglin or a zombie villager, turning them into a pig or a villager respectively. The chance of it activating is dependent on the enchantment's level, as seen below. 
 When a villager is cured using this enchantment, if they previously had locked trades, they will all be reset when recured. This enchantment may be added to melee weapons only.
 * Level 1 - 20% chance to trigger
 * Level 2 - 40% chance to trigger
