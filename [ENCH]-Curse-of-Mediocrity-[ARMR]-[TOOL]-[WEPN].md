@@ -1,6 +1,6 @@
 ![Curse of Mediocrity I book in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/c44ca7c3-d517-46df-bb4c-f7288462bb0d))
 ***
-Curse of Mediocrity is a Tier 0 enchantment. It has a maximum level of 5. When added to an item, it will give it a chance to disenchant that item upon being dropped by a creature upon death, dependent on the level as seen below. This enchantment can be applied to all armor, tools, and weapons.
+Curse of Mediocrity is a Tier 0 enchantment, or a curse. It has a maximum level of 5. When added to an item, it will give it a chance to disenchant that item upon being dropped by a creature upon death, dependent on the level as seen below. This enchantment can be applied to all armor, tools, and weapons.
 
 * Level 1 - 20% chance to disenchant item on drop
 * Level 2 - 40% chance to disenchant item on drop
