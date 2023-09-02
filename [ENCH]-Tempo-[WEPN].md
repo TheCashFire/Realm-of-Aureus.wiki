@@ -9,7 +9,7 @@ Tempo is a Tier 4 enchantment. It has a maximum level of 5. When applied to a bo
 * Level 5 - 100% chance to trigger, arrow is 2x faster than normal
 
 ***
-This enchantment can be added to bows through the enchantment table. The enchantment requires 6 experience levels per level of enchantment (6 for level 1, 12 for level 2, 18 for level 3, 24 for level 4, and 30 for level 5).
+This enchantment can be added to bows through the enchantment table. The enchantment requires 6 experience levels per level of enchantment (6 for level 1, 12 for level 2, 18 for level 3, 24 for level 4, and 30 for level 5). The chance for a special enchantment to roll from an enchantment table is 4.0% per item enchanted.
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
