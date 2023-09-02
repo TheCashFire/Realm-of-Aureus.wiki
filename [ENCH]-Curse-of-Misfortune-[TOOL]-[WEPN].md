@@ -1,7 +1,11 @@
-![](https://i.imgur.com/iUW6fMV.png)
+![Curse of Misfortune 1 book in-game](https://i.imgur.com/iUW6fMV.png)
 ***
-The Curse of Misfortune enchantment is a Tier 0 curse. It has a maximum level of 5. This curse will make anything it is applied to produce substantially less material. The formula for the trigger chance is (20 * %level%)% per interaction, whether that be a mob slain or a block broken. When triggered, nothing will be dropped as loot, either from mobs or from blocks harvested. At level 5, no loot will be dropped at all. This curse can be applied to any tool or weapon.
-
+Curse of Misfortune is a Tier 0 enchantment, or a curse. It has a maximum level of 5. When applied to an item, it will give a chance to destroy all drops from a mob or block, dependent on the level as seen below. This enchantment can be applied to any tool or weapon.
+* Level 1 - 20% chance to destroy all drops
+* Level 2 - 40% chance to destroy all drops
+* Level 3 - 60% chance to destroy all drops
+* Level 4 - 80% chance to destroy all drops
+* Level 5 - 100% chance to destroy all drops
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Zoglin - (1/50) (2% / kill)
