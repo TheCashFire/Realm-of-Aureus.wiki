@@ -1,6 +1,11 @@
-![](https://i.imgur.com/ZBFrC8Q.png)
+![Blunt Arrows 1 book in-game](https://i.imgur.com/ZBFrC8Q.png)
 ***
-The Blunt Arrows enchantment is a Tier 1 enchantment. It has a maximum level of 5. This enchantment applies the Nausea effect to an entity for (3.0 + (%level% * 2.0)) seconds when successful. The chance to trigger the enchantment is (3.0 + (%level% * 2.0)), scaling up from level 1 to 5. Because of the way mob AI works, they will not be affected by the Nausea enchantment as effectively as players, if they are affected at all. This makes Blunt Arrows most effective in a PvP environment. This enchantment may be added to bows and crossbows.
+Blunt Arrows is a Tier 1 enchantment. It has a maximum level of 5. When applied to a bow, it has a chance to inflict Nausea 1 on a target for a short duration, dependent on the level as seen below. Because of the way mob AI works, they will not be affected by the Nausea effect as much as players, if they are affected at all. This makes Blunt Arrows most effective in a PvP environment. This enchantment may be added to bows and crossbows.
+* Level 1 - 5% chance to trigger, effect lasts for 5 seconds
+* Level 2 - 8% chance to trigger, effect lasts for 8 seconds
+* Level 3 - 11% chance to trigger, effect lasts for 11 seconds
+* Level 4 - 14% chance to trigger, effect lasts for 14 seconds
+* Level 5 - 17% chance to trigger, effect lasts for 17 seconds
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
