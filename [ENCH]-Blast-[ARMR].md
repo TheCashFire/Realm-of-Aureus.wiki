@@ -1,6 +1,12 @@
-![](https://i.imgur.com/DebXaBt.png)
+![Blast 1 book in-game](https://i.imgur.com/DebXaBt.png)
 ***
-The Blast enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a 100% chance to activate on death. The explosion size is based off of the level, using the formula (3.0 + %level%) to find the radius. This enchantment acts similarly to a dropped grenade on death, in that it will damage entities nearby within its radius. Currently, this enchantment does not damage blocks in any fashion. This enchantment may be added to chestplates only.
+Blast is a Tier 2 enchantment. It has a maximum level of 5. When applied to a chestplate, the wearer explodes upon dying, dealing damage to all entities in an area around them. The size of this explosion is determined by the enchantment's level, as seen in the chart below. Explosions created by this enchantment do not destroy blocks. This enchantment may be added to chestplates only.
+
+* Level 1 - 4 block radius
+* Level 2 - 5 block radius
+* Level 3 - 6 block radius
+* Level 4 - 7 block radius
+* Level 5 - 8 block radius
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Creeper - (1/50) (2% chance / kill)
