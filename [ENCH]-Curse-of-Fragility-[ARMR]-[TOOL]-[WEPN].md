@@ -1,10 +1,10 @@
-![](https://i.imgur.com/3zlCSns.png)
+![Curse of Fragility 1 book in-game](https://i.imgur.com/3zlCSns.png)
 ***
-The Curse of Fragility enchantment is a Tier 0 curse. It has a maximum level of 1. This curse will prevent any item it is on from being reworked in an anvil or grindstone, essentially making the item unforgeable. It is permanently active, and has no chance to activate. This curse can be applied to anything.
+Curse of Fragility is a Tier 0 enchantment, or a curse. It has a maximum level of 1. When applied to an item, it will prevent the item from being used in an anvil or grindstone, essentially making the item unforgeable. This enchantment can be applied to all armor, tools, and weapons.
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Wraith - (1/200) (0.5% / kill)
+* [Wraith](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Wraith) - (1/200) (0.5% / kill)
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
