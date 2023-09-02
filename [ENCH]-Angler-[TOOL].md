@@ -1,6 +1,6 @@
 ![Angler 1 book in-game](https://i.imgur.com/KGwtDp2.png)
 ***
-Angler is a Tier 3 enchantment. It has a maximum level of 1. When applied to a fishing rod, it gives a 100% chance to automatically reel in your rod when an item has been caught. This enchantment may be applied to fishing rods.
+Angler is a Tier 3 enchantment. It has a maximum level of 1. When applied to a fishing rod, it will automatically reel in when an item has been caught. This enchantment may be applied to fishing rods.
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
