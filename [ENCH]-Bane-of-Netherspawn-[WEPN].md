@@ -1,6 +1,12 @@
-![](https://i.imgur.com/3Nm2UzO.png)
+![Bane of Netherspawn 1 book in-game](https://i.imgur.com/3Nm2UzO.png)
 ***
-The Bane of Netherspawn enchantment is a Tier 1 enchantment. It has a maximum level of 5. This enchantment applies a damage modifier when killing creatures of the nether. The formula for the damage modifier is simple; Bonus +10% damage to nether mobs per level of enchantment, capping at 50% bonus damage. This enchantment is always in effect when on a weapon. Does not apply to non-nether creatures. This enchantment may be added to all melee weapons.
+Bane of Netherspawn is a Tier 1 enchantment. It has a maximum level of 5. When applied to a weapon, it deals increased damage to nether enemies, dependent on the level as seen below. This enchantment may be added to all melee weapons.
+* Level 1 - 10% more damage
+* Level 2 - 20% more damage
+* Level 3 - 30% more damage
+* Level 4 - 40% more damage
+* Level 5 - 50% more damage
+
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Axolotl - (1/40) (5% / kill)
