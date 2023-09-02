@@ -1,10 +1,14 @@
-![](https://i.imgur.com/CzBA3Zv.png)
+![Bountiful 1 book in-game](https://i.imgur.com/CzBA3Zv.png)
 ***
-The Bountiful enchantment is a Tier 4 enchantment. It has a maximum level of 5. It has a (%level% * 4)% chance to double any drops received from a successful catch. This enchantment may be added to fishing rods.
-
+Bountiful is a Tier 4 enchantment. It has a maximum level of 5. When applied to a fishing rod, it grants a chance to double any items caught, dependent on the level as seen below. This enchantment may be added to fishing rods.
+* Level 1 - 4% chance to trigger
+* Level 2 - 8% chance to trigger
+* Level 3 - 12% chance to trigger
+* Level 4 - 16% chance to trigger
+* Level 5 - 20% chance to trigger
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Fishing, with a rod, in the Amethyst Layer of the [Crystal Caverns](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-The-Crystal-Caverns) - (1/300) (0.33% / successful catch)
+* Fishing in the [Amethyst Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Amethyst-Layer) of the [Crystal Caverns](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-The-Crystal-Caverns) - (1/300) (0.33% / successful catch)
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
