@@ -1,6 +1,11 @@
-![](https://i.imgur.com/jq0GpvM.png)
+![Blindness 1 book in-game](https://i.imgur.com/jq0GpvM.png)
 ***
-The Blindness enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a (%level% * 2.5)% chance to activate per hit, and the formula for effect duration is (%level% * 1). When successfully rolled, the enemy hit will be blinded, reducing their vision radius to one block for the duration of the effect. This enchantment may be added to all melee weapons.
+Blindness is a Tier 1 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to inflict Blindness 1 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to all melee weapons.
+* Level 1 - 2.5% chance to trigger, effect lasts for 1 second
+* Level 2 - 5% chance to trigger, effect lasts for 2 seconds
+* Level 3 - 7.5% chance to trigger, effect lasts for 3 seconds
+* Level 4 - 10% chance to trigger, effect lasts for 4 seconds
+* Level 5 - 12.5% chance to trigger, effect lasts for 5 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Guardian - (1/80) (1.25% / kill)
