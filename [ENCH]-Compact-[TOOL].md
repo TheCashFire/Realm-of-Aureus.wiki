@@ -1,6 +1,6 @@
-![](https://i.imgur.com/mZTb7hf.png)
+![Compact 1 book in-game](https://i.imgur.com/mZTb7hf.png)
 ***
-The Compact enchantment is a Tier 4 enchantment. It has a maximum level of 1. When on an axe, it always has a 100% chance to activate. When it activates, breaking a chest will keep all the items inside it contained within the chest, mimicking a shulker box. This is useful for people who prefer chests over shulker boxes, or for an early game storage alternative to the end. This enchantment may be added to axes only.
+Compact  is a Tier 4 enchantment. It has a maximum level of 1. When applied to an axe, breaking a chest will keep all the items inside it contained within the chest, mimicking a shulker box. This is useful for people who prefer chests over shulker boxes, or for an early game storage alternative to the End. This enchantment may be added to axes only.
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
