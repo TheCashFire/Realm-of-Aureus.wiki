@@ -1,6 +1,11 @@
-![](https://i.imgur.com/Y1pr29A.png)
+![Confusion 1 book in-game](https://i.imgur.com/Y1pr29A.png)
 ***
-The Confusion enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a 20% chance to activate when a weapon is used, and the formula for effect duration is (2.0 + (%level% * 1.0)). The effect level is 1. When successfully rolled, the effect nausea is applied to the enemy for the duration. This enchantment may be added to melee weapons only.
+Confusion is a Tier 1 enchantment. It has a maximum level of 5. When applied to a weapon, it has a 20% chance to inflict Nausea 1 on a target for a short duration, dependent on the level as seen below. Because of the way mob AI works, they will not be affected by the Nausea effect as much as players, if they are affected at all. This makes Blunt Arrows most effective in a PvP environment. This enchantment may be added to melee weapons only.
+* Level 1 - Effect lasts for 3 seconds
+* Level 2 - Effect lasts for 4 seconds
+* Level 3 - Effect lasts for 5 seconds
+* Level 4 - Effect lasts for 6 seconds
+* Level 5 - Effect lasts for 7 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Squid - (1/50) (2% / kill)
