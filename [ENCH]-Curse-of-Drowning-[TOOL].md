@@ -1,10 +1,15 @@
-![](https://i.imgur.com/2hHl5Z1.png)
+![Curse of Drowning 1 book in-game](https://i.imgur.com/2hHl5Z1.png)
 ***
-The Curse of Drowning enchantment is a Tier 0 curse. It has a maximum level of 5. This curse will result in a Drowned being fished up with a (5 * %level%)% chance of occurring. This curse may be applied to fishing rods.
+Curse of Drowning is a Tier 0 enchantment, or a curse. It has a maximum level of 5. When applied to a fishing rod, it will give a chance of fishing up a Drowned whenever the rod is reeled in. This enchantment may be applied to fishing rods.
+* Level 1 - 5% chance to trigger
+* Level 2 - 10% chance to trigger
+* Level 3 - 15% chance to trigger
+* Level 4 - 20% chance to trigger
+* Level 5 - 25% chance to trigger
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Fishing, with a rod - (1/100) (1% / successful catch)
+* Fishing - (1/100) (1% / successful catch)
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
