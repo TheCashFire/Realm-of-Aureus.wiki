@@ -2,11 +2,11 @@
 ***
 Tempo is a Tier 4 enchantment. It has a maximum level of 5. When applied to a bow, it has a chance to shoot arrows faster than normal, dependent on the level as seen below. This enchantment can only be added to bows.
 
-* Level 1 - 4% chance to trigger, effect lasts for 5 seconds
-* Level 2 - 6% chance to trigger, effect lasts for 6 seconds
-* Level 3 - 8% chance to trigger, effect lasts for 7 seconds
-* Level 4 - 10% chance to trigger, effect lasts for 8 seconds
-* Level 5 - 12% chance to trigger, effect lasts for 9 seconds
+* Level 1 - 20% chance to trigger, arrow is 1.2x faster than normal
+* Level 2 - 40% chance to trigger, arrow is 1.4x faster than normal
+* Level 3 - 60% chance to trigger, arrow is 1.6x faster than normal
+* Level 4 - 80% chance to trigger, arrow is 1.8x faster than normal
+* Level 5 - 100% chance to trigger, arrow is 2x faster than normal
 
 ***
 This enchantment can be added to bows through the enchantment table. The enchantment requires 6 experience levels per level of enchantment (6 for level 1, 12 for level 2, 18 for level 3, 24 for level 4, and 30 for level 5).
