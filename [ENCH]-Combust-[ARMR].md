@@ -1,6 +1,11 @@
-![](https://i.imgur.com/3J0kLMs.png)
+![Combust 1 book in-game](https://i.imgur.com/3J0kLMs.png)
 ***
-The Combust enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (10 * %level%)% chance to activate when an enemy hits you. When successfully activated, the attacker will be lit on fire for (3.0 * %level%) seconds. This enchantment can be added to chestplates only.
+Combust is a Tier 3 enchantment. It has a maximum level of 5. When applied to a chestplate, being damaged has a chance to light an attack on fire for a short duration, dependent on the level as seen below. This enchantment may be added to chestplates only.
+* Level 1 - 10% chance to trigger, effect lasts for 4 seconds
+* Level 2 - 20% chance to trigger, effect lasts for 5 seconds
+* Level 3 - 30% chance to trigger, effect lasts for 6 seconds
+* Level 4 - 40% chance to trigger, effect lasts for 7 seconds
+* Level 5 - 50% chance to trigger, effect lasts for 8 seconds
 
 ***
 This enchantment can be obtained in book form from [Mysterious Tomes (III)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome). 
