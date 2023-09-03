@@ -1,3 +1,5 @@
+_For the equivalent enchantment for melee weapons, see [Confusion](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Confusion-%5BWEPN%5D)._<br><br>
+
 ![Blunt Arrows 1 book in-game](https://i.imgur.com/ZBFrC8Q.png)
 ***
 Blunt Arrows is a Tier 1 enchantment. It has a maximum level of 5. When applied to a bow, it has a chance to inflict Nausea 1 on a target for a short duration, dependent on the level as seen below. Because of the way mob AI works, they will not be affected by the Nausea effect as much as players, if they are affected at all. This makes Blunt Arrows most effective in a PvP environment. This enchantment may be added to bows and crossbows.
