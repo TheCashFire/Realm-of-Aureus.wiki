@@ -1,6 +1,6 @@
 ![Blast 1 book in-game](https://i.imgur.com/DebXaBt.png)
 ***
-Blast is a Tier 2 enchantment. It has a maximum level of 5. When applied to a chestplate, the wearer explodes upon dying, dealing damage to all entities in an area around them. The size of this explosion is determined by the enchantment's level, as seen in the chart below. Explosions created by this enchantment do not destroy blocks. This enchantment may be added to chestplates only.
+Blast is a Tier 2 enchantment. It has a maximum level of 5. When applied to a chestplate, the wearer explodes upon dying, dealing damage to all entities in an area around them. The size of this explosion is determined by the enchantment's level, as seen below. Explosions created by this enchantment do not destroy blocks. This enchantment may be added to chestplates only.
 
 * Level 1 - 4 block radius
 * Level 2 - 5 block radius
