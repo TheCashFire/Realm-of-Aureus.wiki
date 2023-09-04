@@ -1,6 +1,6 @@
 ![Skills menu reached via /skills](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/63159a64-2293-40fe-8d8c-5365e30def90)
 ***
-Skills are one of the biggest mechanics in all of Aureus. Increasing your skills unlocks special abilities, both active and passive, alongside providing increases to your [Stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B%21%5D-Stats). You can increase skills by doing normal actions such as sprinting, taking damage, fishing, and more. Some items are capable of providing you with experience bonuses for as long as you wear them, increasing the speed that you can level up your skills.
+Skills are one of the biggest mechanics in all of Aureus. Increasing your skills unlocks special abilities, both active and passive, alongside providing increases to your [stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B%21%5D-Stats). You can increase skills by doing normal actions such as sprinting, taking damage, fishing, and more. Some items are capable of providing you with experience bonuses for as long as you wear them, increasing the speed that you can level up your skills.
 
 Leveling up in a skill grants you money, which increases by level. The amount of experience needed to level up also increases exponentially per level.
 
