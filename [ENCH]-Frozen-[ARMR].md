@@ -1,6 +1,10 @@
-![](https://i.imgur.com/uUZSX3D.png)
+![Frozen 1 book in-game](https://i.imgur.com/uUZSX3D.png)
 ***
-The Frozen enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (10 * %level%)% chance to activate when an enemy hits you. When successfully activated, the attacker will be slowed for (3.0 * %level%) seconds. This enchantment can be added to chestplates only.
+Frozen is a Tier 3 enchantment. It has a maximum level of 5. When applied to a piece of armor, being damaged has a chance to inflict Slowness 1 on an attacker for a short duration, dependent on the level as seen below. This enchantment may be added to chestplates only.
+* Level 2 - 20% chance to trigger, effect lasts for 6 seconds
+* Level 3 - 30% chance to trigger, effect lasts for 9 seconds
+* Level 4 - 40% chance to trigger, effect lasts for 12 seconds
+* Level 5 - 50% chance to trigger, effect lasts for 15 seconds
 
 ***
 This enchantment can be obtained in book form from [Mysterious Tomes (III)](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome). 
