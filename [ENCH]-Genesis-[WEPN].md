@@ -1,27 +1,48 @@
-![](https://i.imgur.com/WKWB1mB.png)
+![Genesis 1 book in-game](https://i.imgur.com/WKWB1mB.png)
 ***
-The Genesis enchantment is a Tier 5 enchantment. It has a maximum level of 5. It has a (0.4 * %level%)% chance to activate when killing an entity. When successfully rolled, the creature will drop a spawn egg of that creatures type. This enchantment may be added to swords and axes. 
+Genesis is a Tier 5 enchantment. It has a maximum level of 5. When applied to a weapon, it gives slain mobs a chance to drop their spawn egg, dependent on the level as seen below. Spawn eggs can be used on a mob spawner to change it to a spawner of that type of mob. This enchantment may be added to all melee weapons.
+* Level 1 - 0.4% chance to trigger
+* Level 2 - 0.8% chance to trigger
+* Level 3 - 1.2% chance to trigger
+* Level 4 - 1.6% chance to trigger
+* Level 5 - 2.0% chance to trigger
 
-Eggs cannot be obtained from creatures that spawn from spawner blocks.
+Eggs cannot be obtained from creatures that spawn from mob spawners. Additionally, some creatures are unable to drop spawn eggs:
 
-Spawn eggs are able to be used on spawners to create a spawner of that type of mob.
 
-There is a list of creatures you _cannot_ obtain eggs from. They are;
 
-* Cat
-* Enderman
-* Ender Dragon
-* Elder Guardian
-* Evoker
-* Ravager
-* Shulker
-* Villager
-* Warden
-* Wandering Trader
-* Wither
-* Wither Skeleton
-* Wolf
-* Zombie Villager
+<table style="width:65%">
+    <tbody>
+        <tr>
+            <td>Cat</td>
+            <td>Enderman</td>
+        </tr>
+        <tr>
+            <td>Ender Dragon</td>
+            <td>Elder Guardian</td>
+        </tr>
+        <tr>
+            <td>Evoker</td>
+            <td>Ravager</td>
+        </tr>
+        <tr>
+            <td>Shulker</td>
+            <td>Villager</td>
+        </tr>
+        <tr>
+            <td>Warden</td>
+            <td>Wandering Trader</td>
+        </tr>
+        <tr>
+            <td>Wither</td>
+            <td>Wither Skeleton</td>
+        </tr>
+        <tr>
+            <td>Wolf</td>
+            <td>Zombie Villager</td>
+        </tr>
+    </tbody>
+</table>
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
