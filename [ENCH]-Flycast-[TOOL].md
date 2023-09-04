@@ -1,10 +1,15 @@
-![](https://i.imgur.com/Bgnq8GS.png)
+![Flycast 1 book in-game](https://i.imgur.com/Bgnq8GS.png)
 ***
-The Flycast enchantment is a Tier 5 enchantment. It has a maximum level of 5. It is permanently active, and will increase the velocity of a bobber when cast from a fishing rod. The formula for this increase is ((1.25 + %level%) / 5), meaning that at max rank, the bobber will fly with +125% of the normal casting power. This enchantment may be added to fishing rods, and may be used with grappling hooks.
+Flycast is a Tier 5 enchantment. It has a maximum level of 5. When applied to a fishing rod, it will permanently increase the velocity of the bobber by a certain amount, dependent on the level as seen below. This enchantment may be added to fishing rods and grappling hooks.
+* Level 1 - 145% normal velocity
+* Level 2 - 165% normal velocity
+* Level 3 - 185% normal velocity
+* Level 4 - 205% normal velocity
+* Level 5 - 225% normal velocity
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
-* Fishing, with a rod, in the Diamond Layer of the [Crystal Caverns](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-The-Crystal-Caverns) - (1/300) (0.33% / successful catch)
+* Fishing in the [Diamond Layer](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Diamond-Layer) of the [Crystal Caverns](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-The-Crystal-Caverns) - (1/300) (0.33% / successful catch)
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
