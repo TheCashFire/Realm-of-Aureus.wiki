@@ -1,4 +1,4 @@
-_For the (unobtainable) bow enchantment that launches TNT instead of arrows, see [Bomb Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Bomb-Arrows-%5BWEPN%5D)._<br> <br>
+_For the (unobtainable) bow enchantment that launches TNT in place of an arrow, see [Bomb Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Bomb-Arrows-%5BWEPN%5D)._<br> <br>
 
 ![Explosive Arrows 1 book in-game](https://i.imgur.com/txWIISf.png)
 ***
