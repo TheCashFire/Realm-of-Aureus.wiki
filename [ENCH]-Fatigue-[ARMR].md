@@ -1,6 +1,11 @@
-![](https://i.imgur.com/wzLd06v.png)
+![Fatigue 1 book in-game](https://i.imgur.com/wzLd06v.png)
 ***
-The Fatigue enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a 20% chance to activate when hit, and the formula for effect duration is (%level%). The effect level is 1. When successfully rolled, the effect of mining fatigue is applied to the attacker, reducing their attack speed by (10 * %level%)%. This enchantment may be added to chestplates only.
+Fatigue is a Tier 1 enchantment. It has a maximum level of 5. When applied to a chestplate, there is a 20% chance to apply Mining Fatigue 1 to an attacker when hit, lowering their attack speed. The duration and attack speed reduction are both dependent on the enchantment's level, as seen below. This enchantment may be added to chestplates only.
+* Level 1 - Effect lasts for 1 second, attack speed reduced by 10%
+* Level 2 - Effect lasts for 2 seconds, attack speed reduced by 20%
+* Level 3 - Effect lasts for 3 seconds, attack speed reduced by 30%
+* Level 4 - Effect lasts for 4 seconds, attack speed reduced by 40%
+* Level 5 - Effect lasts for 5 seconds, attack speed reduced by 50%
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Zombie - (1/150) (0.667% / kill)
