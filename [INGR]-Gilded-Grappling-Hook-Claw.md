@@ -1,3 +1,3 @@
-![](https://i.imgur.com/N9DTitw.png)
+![Gilded Grappling Hook Claw as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/15eae8d4-f0ff-4fb7-8ffd-a6251c20c53b)
 ***
 The Gilded Grappling Hook Claw is an ingredient necessary to create the [Graceful Grappling Hook](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Graceful-Grappling-Hook). Once used, the [Graceful Grappling Hook](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Graceful-Grappling-Hook) will have 2500 uses before crumbling to dust.
