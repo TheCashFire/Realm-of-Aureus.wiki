@@ -1,6 +1,13 @@
-![](https://i.imgur.com/txWIISf.png)
+_For the (unobtainable) bow enchantment that causes arrows to have a chance to fire TNT, see [Bomb Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Bomb-Arrows-%5BWEPN%5D)._<br> <br>
+
+![Explosive Arrows 1 book in-game](https://i.imgur.com/txWIISf.png)
 ***
-The Explosive Arrows enchantment is a Tier 5 enchantment. It has a maximum level of 5. It has a (%level% * 3.0)% chance to activate when a bow is fired. The formula for the radius of the explosion is (%level%) blocks. When the explosive arrow hits the ground, it will explode, dealing damage to all blocks and entities in its radius. You can tell an explosive arrow from another by the distinctive black smoke trail it leaves. This enchantment may be added to bows and crossbows only.
+Explosive Arrows is a Tier 5 enchantment. It has a maximum level of 5. When applied to a bow, it causes any arrow fired to have a chance to explode on impact, damaging entities and destroying blocks in the area around it. The size of this explosion is determined by the enchantment's level, as seen below. Arrows created by this enchantment will have a black trail of smoke following behind them. This enchantment may be added to bows and crossbows only.
+* Level 1 - 3% chance to trigger, 1 block radius
+* Level 2 - 6% chance to trigger, 2 block radius
+* Level 3 - 9% chance to trigger, 3 block radius
+* Level 4 - 12% chance to trigger, 4 block radius
+* Level 5 - 15% chance to trigger, 5 block radius
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Blaze - (1/200) (0.5% / kill)
