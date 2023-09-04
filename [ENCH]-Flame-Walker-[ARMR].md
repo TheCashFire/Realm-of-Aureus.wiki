@@ -1,6 +1,9 @@
-![](https://i.imgur.com/5QVDiMJ.png)
+![Flame Walker 1 book in-game](https://i.imgur.com/5QVDiMJ.png)
 ***
-The Flame Walker enchantment is a Tier 2 enchantment. It has a maximum level of 3. It has a 100% chance to activate when wearing boots and walking over lava. It also activates when dropping vertically onto lava blocks. It will only allow passage over lava source blocks, and will do nothing over lava flows. When walking over lava, a radius of (%level% + 1) blocks will turn into magma temporarily. The magma you generate will decay at a rate of (5 + %level% * 2) seconds after they are created, making higher level enchantments more effective at generating walkable trails for other players. Similarly to the Frost Walker enchantment, standing still will result in the floor slowly decaying away under you, so remember to keep running! As a side ability, Flame Walker will allow a player to walk over magma without getting burned. This enchantment may be added to boots only.
+Flame Walker is a Tier 2 enchantment. It has a maximum level of 3. When applied to boots, it allows the wearer to safely walk over lava in a way similar to the Frost Walker enchantment. Lava source blocks will temporarily turn into magma blocks in a radius around the player, dependent on the level as seen below. Like Frost Walker, Flame Walker will allow a player to walk over magma without being damaged. This enchantment may be added to boots only.
+* Level 1 - 2 block radius, decays after 9 seconds
+* Level 2 - 3 block radius, decays after 11 seconds
+* Level 3 - 4 block radius, decays after 13 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Strider - (1/50) (2% / kill)
