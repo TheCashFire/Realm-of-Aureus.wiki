@@ -1,6 +1,13 @@
-![](https://i.imgur.com/piDk50f.png)
+_For the bow enchantment that places a torch where the arrow lands, see [Flare](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Flare-%5BWEPN%5D)._<br><br>
+
+![Fireball 1 book in-game](https://i.imgur.com/piDk50f.png)
 ***
-The Fireball enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (3.0 * %level%)% chance to activate when an arrow is released from a bow or crossbow. The yield power is determined by the formula (0.75 * %level%). This means that 1.5 hearts are lost per level of Fireball when it makes contact. When successfully rolled, a fireball will be launched in the direction you are looking, and an arrow will be consumed. This effect works with the Infinity enchantment. This enchantment may be added to bows and crossbows.
+Fireball is a Tier 2 enchantment. It has a maximum level of 5. When applied to a bow, it causes any arrow fired to have a chance to shoot a fireball instead, dealing damage based on the level of the level, as seen below. (Note: the damage is based on yield, so the damages are approximate) This enchantment may be added to bows and crossbows.
+* Level 1 - 3% chance to trigger, fireball deals 1.5 hearts of damage
+* Level 2 - 6% chance to trigger, fireball deals 3 hearts of damage
+* Level 3 - 9% chance to trigger, fireball deals 4.5 hearts of damage
+* Level 4 - 12% chance to trigger, fireball deals 6 heart of damage
+* Level 5 - 15% chance to trigger, fireball deals 7.5 heart of damage
 
 This enchantment conflicts with Teleport, and cannot be used together.
 ***
