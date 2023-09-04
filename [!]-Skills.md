@@ -11,7 +11,7 @@ Becoming the first to reach level 99 in a specific skill will earn you a statue 
 There are 15 skills currently in the game. Most of them can be leveled up through normal Minecraft actions, though some are specific to custom features in Aureus.
 
 * [Attack](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Attack)
-* Archery
+* [Archery](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Archery)
 * Defense
 * Endurance
 * Agility
