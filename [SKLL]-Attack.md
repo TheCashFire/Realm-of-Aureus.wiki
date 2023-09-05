@@ -1,7 +1,7 @@
 ![Description for the Attack skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/f3bcc571-eda4-4a78-825d-f5c105d9f3c2)
 ***
 
-Attack is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by killing mobs with melee weapons, such as swords and axes. Leveling it up increases the Strength and Regeneration stats. There are 5 abilities associated with this skill, geared toward dealing increased damage to both mobs and players, and generally making melee weapons more effective.
+Attack is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by killing mobs with melee weapons, such as swords and axes. Leveling it up increases the Strength and Regeneration stats. There are 6 abilities associated with this skill, geared toward dealing increased damage to both mobs and players, and generally making melee weapons more effective.
 ***
 ### Crit Damage
 Crit Damage is a passive ability unlocked at Attack 2. It increases damage dealt by critical hits with melee weapons. At its base level, it increases damage on a critical hit by 1%, and it scales up to 39% at Crit Damage 20, acquired at Attack 97. <br><br>
