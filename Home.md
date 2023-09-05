@@ -74,5 +74,7 @@ Tags in the wiki are currently marked as follows:
 * [BOSS] - Bosses
 * [AREA] - Special Areas
 * [MISC] - Other items that do not fit into these categories
+* [SKLL] - Skills
+* [STAT] - Stats
 
 **Note from the Wikians:** Thanks for using the wiki! We're glad you make use of our resources!
