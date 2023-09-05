@@ -1,4 +1,4 @@
-![Description for the Defense skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/9771a98d-6246-46f9-9f24-08d570660aed)
+![Description for the Defense skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/e700033d-6795-41be-887d-22f2fa2a4ffe)
 ***
 Defense is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by taking damage from mobs and other players. Leveling it up increases the Toughness and Health stats. There are 6 abilities associated with this skill, geared toward negating and reducing damage taken from attacks.
 ***
