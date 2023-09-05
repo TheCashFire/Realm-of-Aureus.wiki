@@ -1,7 +1,7 @@
 ![Description for the Archery skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/1cae4d91-dcf3-4fcf-bbe3-9264c766ae0b)
 ***
 
-Archery is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by killing mobs with bows and crossbows. Leveling it up increases the Luck and Strength stats. There are 6 abilities associated with this skill, geared toward dealing increased damage to both mobs and players, and generally making bows and crossbows more effective.
+
 ***
 ### Crit Chance
 Crit Chance is a passive ability unlocked at Archery 2. It grants a chance to turn a hit on a creature into a critical hit, dealing increased damage like with melee attacks. At its base level, the chance to trigger a critical hit is 1%, and it scales up to 58% at Crit Chance 20, acquired at Archery 97. <br><br>
