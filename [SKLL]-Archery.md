@@ -1,4 +1,4 @@
-![Description for the Archery skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/1cae4d91-dcf3-4fcf-bbe3-9264c766ae0b)
+![Description for the Archery skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/13dadf21-df71-473f-b081-9f369aa3d134)
 ***
 
 
