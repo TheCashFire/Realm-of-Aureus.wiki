@@ -1,6 +1,6 @@
 ![Description for the Archery skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/13dadf21-df71-473f-b081-9f369aa3d134)
 ***
-
+Archery is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by killing mobs with bows and crossbows. Leveling it up increases the Luck and Strength stats. There are 6 abilities associated with this skill, geared toward dealing increased damage to both mobs and players, and generally making bows and crossbows more effective.
 
 ***
 ### Crit Chance
