@@ -1,6 +1,6 @@
 ![Description for the Endurance skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/5e7c9db4-be09-41b0-b91a-556a1a1ac70a)
 ***
-Endurance is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by walking, sprinting, and swimming. Leveling it up increases the Regeneration and Toughness stats. There are 5 abilities associated with this skill, geared toward making hunger decay slower and making regeneration (both the effect and the mechanic) more effective.
+Endurance is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by walking, sprinting, and swimming. Leveling it up increases the [Regeneration](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Regeneration) and [Toughness](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Toughness) [stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats). There are 5 abilities associated with this skill, geared toward making hunger decay slower and making regeneration (both the effect and the mechanic) more effective.
 ***
 ## Anti Hunger
 Anti Hunger is a passive ability unlocked at Endurance 2. It grants a chance to not lose hunger when you otherwise would. At its base level, it gives a 2% chance to not lose hunger, and it scales up to 32.4% at Anti Hunger 20, acquired at Endurance 97. <br><br>
