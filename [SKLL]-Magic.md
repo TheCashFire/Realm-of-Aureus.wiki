@@ -1,6 +1,6 @@
 ![Description for the Magic skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/91e72194-8a53-4974-8177-27d9219de4c8)
 ***
-Magic is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by enchanting items. Leveling it up increases the Wisdom and Luck stats. There are 5 abilities associated with this skill, geared toward giving more experience and making enchantments more effective.
+Magic is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by enchanting items. Leveling it up increases the [Wisdom](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Wisdom) and [Luck](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Luck) [stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats). There are 5 abilities associated with this skill, geared toward giving more experience and making enchantments more effective.
 ***
 ## XP Convert
 XP Convert is a passive ability unlocked at Magic 2. It allows you to earn experience points based on how much skill experience you earn. At its base level, it gives 1 experience point for every 20 skill experience earned, and it scales up to 1 experience point for every 12.4 skill experience at XP Convert 20, acquired at Magic 97. <br><br>
