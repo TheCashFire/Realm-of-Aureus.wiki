@@ -1,6 +1,6 @@
 ![Description for the Woodcutting skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/ce4189c9-3869-4352-8161-2eb0d24a32ad)
 ***
-Woodcutting is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by chopping wood and breaking leaves. Leveling it up increases the Strength and Toughness stats. There are 6 abilities associated with this skill, geared toward making axes more effective as tools and as weapons.
+Woodcutting is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by chopping wood and breaking leaves. Leveling it up increases the [Strength](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Strength) and [Toughness](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Toughness) [stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats). There are 6 abilities associated with this skill, geared toward making axes more effective as tools and as weapons.
 ***
 ## Lumberjack
 Lumberjack is a passive ability unlocked at Woodcutting 2. It grants a chance to receive double drops from logs destroyed. At its base level, the chance for double drops is 1%, and it scales up to 23.8% at Lumberjack 20, acquired at Woodcutting 97. <br><br>
