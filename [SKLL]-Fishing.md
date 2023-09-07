@@ -1,6 +1,6 @@
 ![Description for the Fishing skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/e2a05d98-af83-49eb-9404-a7ac8d499b37)
 ***
-Fishing is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by fishing up items, including junk, fish, and rare loot. Leveling it up increases the Luck and Health stats. There are 6 abilities associated with this skill, geared toward making fishing more valuable and making fishing rods more viable in combat.
+Fishing is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by fishing up items, including junk, fish, and rare loot. Leveling it up increases the [Luck](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Luck) and [Health](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Health) [stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats). There are 6 abilities associated with this skill, geared toward making fishing more valuable and making fishing rods more viable in combat.
 ***
 ## Lucky Catch
 Lucky Catch is a passive ability unlocked at Fishing 2. It grants a chance to receive double drops from fishing. At its base level, the chance for double drops is 1%, and it scales up to 24.8% at Lucky Catch 20, acquired at Fishing 97. <br><br>
