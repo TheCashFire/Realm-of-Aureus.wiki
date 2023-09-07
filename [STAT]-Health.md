@@ -1,0 +1,5 @@
+![Description for the Health stat, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/48e271c8-f3b3-4620-8924-ca568900b011)
+***
+Health is a [stat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats) in Aureus. It can be leveled up by achieving certain levels in the [Fishing](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Fishing), [Alchemy](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Alchemy), [Sorcery](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Sorcery), [Defense](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Defense), and [Farming](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Farming) [skills](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills). It increases the amount of health you have.
+
+Health can be increased to a maximum of level 148. Your maximum health increases by 0.3 health per level, up to a maximum of 44.4 health, more than tripling your base health. 
