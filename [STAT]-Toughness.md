@@ -1,0 +1,5 @@
+![Description for the Toughness stat, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/7dcb6080-94aa-4a6d-83f2-6a339b06b025)
+***
+Toughness is a [stat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats) in Aureus. It can be leveled up by achieving certain levels in the [Woodcutting](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Woodcutting), [Mining](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Mining), [Endurance](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Endurance), [Defense](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Defense), and [Forging](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Forging) [skills](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills). It decreases the amount of damage you take from attacks.
+
+Toughness can be increased to a maximum of level 108. Your damage reduction increases by approximately 0.18% per level, up to a maximum reduction of 19.34%.
