@@ -4,9 +4,9 @@ Stats are a key mechanic in Aureus. By leveling up [Skills](https://github.com/T
 ***
 
 There are 6 stats currently in the game.
-* Strength
-* Health
-* Regeneration
-* Luck
-* Wisdom
-* Toughness
+* [Strength](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Strength)
+* [Health](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Health)
+* [Regeneration](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Regeneration)
+* [Luck](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Luck)
+* [Wisdom](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Wisdom)
+* [Toughness](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Toughness)
