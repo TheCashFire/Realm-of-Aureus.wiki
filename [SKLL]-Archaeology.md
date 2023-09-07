@@ -1,6 +1,6 @@
 ![Description for the Archaeology skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/bc4a7ca9-905b-42d9-88b8-9f35c975b591)
 ***
-Archaeology is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by digging most blocks that shovels are effective on, such as dirt, sand, and clay. Leveling it up increases the Regeneration and Luck stats. There are 5 abilities associated with this skill, geared toward making digging more valuable and shovels more powerful.
+Archaeology is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by digging most blocks that shovels are effective on, such as dirt, sand, and clay. Leveling it up increases the [Regeneration](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Regeneration) and [Luck](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Luck) [stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats). There are 5 abilities associated with this skill, geared toward making digging more valuable and shovels more powerful.
 ***
 ## Metal Detector
 Metal Detector is a passive ability unlocked at Archaeology 2. It grants a chance to get rare loot when digging blocks. At its base level, the chance to get rare loot is 0.5%, and it scales up to 8.1% at Metal Detector 20, acquired at Archaeology 97. <br><br>
