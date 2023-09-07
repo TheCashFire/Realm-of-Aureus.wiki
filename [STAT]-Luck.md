@@ -1,0 +1,5 @@
+![Description for the Luck stat, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/d4d26370-6cea-405b-87a8-57b1d5c0fcd3)
+***
+Luck is a [stat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats) in Aureus. It can be leveled up by achieving certain levels in the [Magic](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Magic), [Fishing](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Fishing), [Mining](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Mining), [Archaeology](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Archaeology), and [Archery](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSKLL%5D-Archery) [skills](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills). It increases your [luck attribute](https://minecraft.fandom.com/wiki/Luck), which determines drop table results, and increases your chance to get double drops.
+
+Luck can be increased to a maximum of level 100. Your luck attribute increases by 0.15 per level, up to a maximum of 15; and your chance to get double drops increases by 0.20% per level, up to a maximum of 20%.
