@@ -1,6 +1,6 @@
 ![Description for the Alchemy skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/6ea96afb-d645-482e-aaf7-47770d40a603)
 ***
-Alchemy is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by brewing potions. Leveling it up increases the Health and Wisdom stats. There are 5 abilities associated with this skill, geared toward making potions more effective.
+Alchemy is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by brewing potions. Leveling it up increases the [Health](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Health) and [Wisdom](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Wisdom) [stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats). There are 5 abilities associated with this skill, geared toward making potions more effective.
 ***
 ## Alchemist
 Alchemist is a passive ability unlocked at Alchemy 2. It increases the duration of potions you brew. At its base level, it increases the duration by 0.5%, and it scales up to 33.8% at Alchemist 20, acquired at Alchemy 97. <br><br>
