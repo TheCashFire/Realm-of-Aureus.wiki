@@ -1,6 +1,6 @@
 ![Description for the Agility skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/93b86b53-372c-4eef-945e-4f94d8e242e1)
 ***
-Agility is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by jumping and taking fall damage. Leveling it up increases the Wisdom and Regeneration stats. There are 5 abilities associated with this skill, geared toward making the player faster, and making falls less dangerous to you but more dangerous to your foes.
+Agility is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by jumping and taking fall damage. Leveling it up increases the [Wisdom](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Wisdom) and [Regeneration](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Regeneration) [stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats). There are 5 abilities associated with this skill, geared toward making the player faster, and making falls less dangerous to you but more dangerous to your foes.
 *** 
 ## Light Fall
 Light Fall is a passive ability unlocked at Agility 2. It reduces fall damage taken. At its base level, it reduces fall damage by 1%, and it scales up to 15.3% at Light Fall 20, acquired at Agility 98. <br><br>
