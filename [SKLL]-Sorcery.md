@@ -1,6 +1,5 @@
-![Description for the Sorcery skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/e5590a28-2c3c-42d4-8c5b-9ee54d4bdbf9)
+![Description for the Sorcery skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/1dae03d3-319a-4548-9dc2-16654629870c)
 ***
-
 Sorcery is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by using potions of all kinds, eating golden apples, and crafting [Runes](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-%5BRunes%5D-%5B!%5D). Leveling it up increases the Regeneration and Health stats. There are 5 abilities associated with this skill, geared toward giving greater healing and making Absorption more effective.
 ***
 ## Life Essence
