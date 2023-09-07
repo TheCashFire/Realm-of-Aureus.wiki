@@ -1,4 +1,4 @@
-[Description for the Farming skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/c6264c8b-15e7-496d-bf07-d6bf7fbfce4c)
+![Description for the Farming skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/c6264c8b-15e7-496d-bf07-d6bf7fbfce4c)
 ***
 Farming is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by breaking crops and some wild plants such as mushrooms and kelp. Leveling it up increases the Health and Strength stats. There are 6 abilities associated with this skill, geared toward making crops more effective to farm and consume, and making hoes into effective weapons.
 ***
