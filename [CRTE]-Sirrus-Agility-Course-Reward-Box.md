@@ -1,24 +1,80 @@
-![](https://i.imgur.com/4Oly5E1.png)
+![Sirrus Agility Course Reward Box, as seen in-game](https://i.imgur.com/4Oly5E1.png)
 ***
-The Sirrus Agility Course Reward Box is a crate that can be opened to obtain graceful equipment. Each crate produces one reward from the table below. The list of items this crate drops can be seen below;
+The Sirrus Agility Course Reward Box is a crate in Aureus. It can be obtained for completing jumps on the [Sirrus](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BLCTN%5D-Island-of-Sirrus) Agility Course. One box is rewarded for every 25 jumps successfully completed in a single run, and 10 boxes are granted for breaking the course record. Each crate gives one reward from the table below.
 
-* 3 Sugar (11% / roll)
-* 3 Birch Logs (11% / roll)
-* 3 Feathers (11% / roll)
-* 3 White Stained Glass (11% / roll)
-* 1 [Agility Experience Tome](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Experience-Tome-%5B!%5D) (10% / roll)
-* 1 [Endurance Experience Tome](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Experience-Tome-%5B!%5D) (10% / roll)
-* 1 [Empowered Redstone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Empowered-Redstone-%5B!%5D) (7.5% / roll)
-* 2 [Empowered Redstone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Empowered-Redstone-%5B!%5D) (2.5% / roll)
-* 1 [Magic String](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Magic-String) (10% / roll)
-* 2 [Magic String](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Magic-String) (4% / roll)
-* 1 [Strange Dust](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Strange-Dust-%5B!%5D) (1% / roll)
-* 1 [Iron Grappling Hook Claw](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Iron-Grappling-Hook-Claw) (5% / roll)
-* 1 [Gilded Grappling Hook Claw](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Gilded-Grappling-Hook-Claw) (2% / roll)
-* 1 [Graceful Hood](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Graceful-Armor-%5B!%5D) (1% / roll)
-* 1 [Graceful Tunic](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Graceful-Armor-%5B!%5D) (1% / roll)
-* 1 [Graceful Tights](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Graceful-Armor-%5B!%5D) (1% / roll)
-* 1 [Graceful Boots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Graceful-Armor-%5B!%5D) (1% / roll)
-
-***
-This item can be obtained from completing jumps on the Sirrus Agility Course. One box is rewarded per 25 jumps completed in a single run, and 10 boxes are granted for breaking the course record.
+<table>
+    <tbody>
+        <tr>
+            <th>Item</th>
+            <th>Drop Chance</th>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Graceful-Armor-%5B!%5D">Graceful Hood</a></td>
+            <td>0.5%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Graceful-Armor-%5B!%5D">Graceful Tunic</a></td>
+            <td>0.5%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Graceful-Armor-%5B!%5D">Graceful Tights</a></td>
+            <td>0.5%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BARMR%5D-Graceful-Armor-%5B!%5D">Graceful Boots</a></td>
+            <td>0.5%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Experience-Tome-%5B!%5D">Agility Experience Tome</a></td>
+            <td>10%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Experience-Tome-%5B!%5D">Endurance Experience Tome</a></td>
+            <td>10%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Empowered-Redstone-%5B!%5D">Empowered Redstone</a></td>
+            <td>8.5%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Empowered-Redstone-%5B!%5D">Empowered Redstone (2)</a></td>
+            <td>3.5%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Magic-String">Magic String</a></td>
+            <td>10%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Magic-String">Magic String (2)</a></td>
+            <td>4%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Strange-Dust-%5B!%5D">Strange Dust</a></td>
+            <td>1%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Iron-Grappling-Hook-Claw">Iron Grappling Hook Claw</a></td>
+            <td>5%</td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Gilded-Grappling-Hook-Claw">Gilded Grappling Hook Claw</a></td>
+            <td>2%</td>
+        </tr>
+        <tr>
+            <td>Sugar (3)</td>
+            <td>11%</td>
+        </tr>
+        <tr>
+            <td>White Stained Glass (3)</td>
+            <td>11%</td>
+        </tr>
+        <tr>
+            <td>Feather (3)</td>
+            <td>11%</td>
+        </tr>
+        <tr>
+            <td>Birch Log (3)</td>
+            <td>11%</td>
+        </tr>
+    </tbody>
+</table>
