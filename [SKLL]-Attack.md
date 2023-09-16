@@ -16,7 +16,7 @@ First Strike is a passive ability unlocked at Attack 5. It increases damage deal
 Bleed is a passive ability unlocked at Attack 6. It grants a chance to deal damage over time to an enemy, making them "bleed" for three ticks, taking a certain amount of damage every tick. At its base level, the chance to trigger a bleed effect on an enemy is 1% and they take 0.5 damage per tick, and it scales up to 19% and 2.3 damage at Bleed 19, acquired at Attack 96. <br><br>
 
 ### Lightning Blade
-Lightning Blade is a mana ability unlocked at Attack 7. It allows you to temporarily increase your attack speed by right-clicking with a sword in your hand and attacking a creature. At its base level, it increases your attack speed by 5% for 5 seconds, and it scales up to 70% for 57 seconds at Lightning Blade 14, acquired at Attack 98. At its base level, it costs 20 mana to activate and has a cooldown of 200 seconds. <br><br>
+Lightning Blade is a mana ability unlocked at Attack 7. It allows you to temporarily increase your attack speed by right-clicking with a sword in your hand and attacking a creature. At its base level, it increases your attack speed by 5% for 5 seconds, and it scales up to 70% for 57 seconds at Lightning Blade 14, acquired at Attack 98. <br><br>
 
 ### Fighter
 Fighter is a passive ability unlocked at Attack 20. It grants a permanent increase to the amount of Attack experience you earn. At its base level, you earn 1% more Attack experience, and it scales up to 31% at Fighter 16, acquired at Attack 95.
