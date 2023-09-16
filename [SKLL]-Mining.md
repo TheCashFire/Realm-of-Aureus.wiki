@@ -69,6 +69,7 @@ Mining is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-
         </tr>
     </tbody>
 </table>
+
 ***
 ## Lucky Miner
 Lucky Miner is a passive ability unlocked at Mining 2. It grants a chance to receive double drops from ores mined. At its base level, the chance for double drops is 1%, and it scales up to 5.8% at Lucky Miner 20, acquired at Mining 97. <br><br>
