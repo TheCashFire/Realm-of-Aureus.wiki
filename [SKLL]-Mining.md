@@ -1,6 +1,6 @@
 ![Description for the Mining skill, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/e5d42178-e134-4601-a7c5-08d43ad68b9e)
 ***
-Mining is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by mining most naturally-occurring solid blocks, such as stone, ores, and amethyst. The full list of blocks that can be broken for experience can be found below. Leveling it up increases the [Toughness]((https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Toughness) and [Luck]((https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Luck) [stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats). There are 6 abilities associated with this skill, geared toward making both mining and pickaxes more effective.
+Mining is a [skill](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Skills) in Aureus. It can be leveled up by mining most naturally-occurring solid blocks, such as stone, ores, and amethyst. The full list of blocks that can be broken for experience can be found below. Leveling it up increases the [Toughness](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Toughness) and [Luck](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BSTAT%5D-Luck) [stats](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5B!%5D-Stats). There are 6 abilities associated with this skill, geared toward making both mining and pickaxes more effective.
 <table>
     <tbody>
         <tr>
