@@ -1,3 +1,3 @@
-![Iron Grappling Hook Claw as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/a4075cc8-9650-4935-a662-ed69bf9ba83a)
+![Iron Grappling Hook Claw as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/f42a54fb-2ad7-41b3-9906-94eb0eb8e927)
 ***
 The Iron Grappling Hook Claw is an ingredient necessary to create the [Grappling Hook](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Grappling-Hook). Once used, the [Grappling Hook](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Grappling-Hook) will have 750 uses before crumbling to dust.
