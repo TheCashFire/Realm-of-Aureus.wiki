@@ -1,7 +1,7 @@
 ![Giant Mosquito as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/733c395b-abbb-4ca2-86ac-5e13b577846f)
 ### "As if the normal sized ones weren't bad enough."
 
-The Giant Mosquito is a hostile mob that spawns in the [Sirrus Sewers](link). It has a base health of 20 (10 hearts). It moves at a moderate speed and is immune to knockback.
+The Giant Mosquito is a hostile mob that spawns in the [Sirrus Sewers](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Sirrus-Sewers). It has a base health of 20 (10 hearts). It moves at a moderate speed and is immune to knockback.
 
 The Giant Mosquito attacks by draining the target of blood, dealing 5 damage on a hit, or 2.5 hearts, healing itself for the same amount of damage it deals.
 ***
