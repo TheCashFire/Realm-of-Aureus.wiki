@@ -5,4 +5,4 @@ Morbus is a Tier 2 sword. It can be used to craft [Raw Imperial Gold](https://gi
 ***
 This item can be obtained from the following sources with the corresponding drop rate:
 
-[PLACEHOLDER]
+* [Mimic](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Mimic) - (1/100) (1% / kill)
