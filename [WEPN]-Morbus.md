@@ -5,4 +5,4 @@ Morbus is a Tier 3 sword. It can be used to craft [Uncut Earthen Emerald](https:
 ***
 This item can be obtained from the following sources with the corresponding drop rate:
 
-* [Rusty Crate](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BCRTE%5D-Rusty-Crate) (1/100) (1% / roll)
+[PLACEHOLDER]
