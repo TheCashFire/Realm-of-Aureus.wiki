@@ -2,7 +2,7 @@
 ### "Unusually large rats. They make the rules down here."
 ***
 
-The Sewer Rat is a hostile mob that spawns in the [Sirrus Sewers](link). It has a base health of 30 (15 hearts). It moves at a moderate speed, has extremely high knockback resistance, and takes increased damage from the Bane of Arthropods enchantment.
+The Sewer Rat is a hostile mob that spawns in the [Sirrus Sewers](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Sirrus-Sewers). It has a base health of 30 (15 hearts). It moves at a moderate speed, has extremely high knockback resistance, and takes increased damage from the Bane of Arthropods enchantment.
 
 The Sewer Rat deals 5 damage on a hit, or 2.5 hearts.
 ***
