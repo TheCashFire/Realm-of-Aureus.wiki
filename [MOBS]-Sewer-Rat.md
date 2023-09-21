@@ -28,7 +28,7 @@ The Sewer Rat deals 5 damage on a hit, or 2.5 hearts.
               <th colspan=2>One of the following items will always drop.</th>
           </tr>
           <tr>
-              <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Scythe-of-Pestilence">Scythe of Pestilence</a></td>
+              <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Morbus">Morbus</a></td>
               <td>0.25%</td>
           </tr>
           <tr>
