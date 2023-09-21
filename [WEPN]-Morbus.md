@@ -5,4 +5,4 @@ Morbus is a Tier 3 sword. It can be used to craft [Uncut Earthen Emerald](https:
 ***
 This item can be obtained from the following sources with the corresponding drop rate:
 
-[PLACEHOLDER]
+* [Sewer Rat](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BMOBS%5D-Sewer-Rat) - (1/400) (0.25% / kill)
