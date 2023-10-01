@@ -1,6 +1,12 @@
-![](https://i.imgur.com/MqYr3lz.png)
+![Headhunter 1 book as seen in-game](https://i.imgur.com/MqYr3lz.png)
 ***
-The Headhunter enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a (3.0 * %level%)% chance to activate when an entity is killed. When successfully rolled, the entity will drop a decorative head of that creature, named (Head of %entity%). This enchantment may be added to melee weapons only. The only creature incapable of dropping a head is the Ender Dragon.
+Headhunter is a Tier 1 enchantment. It has a maximum level of 5. When applied to a weapon, it grants a chance to drop a player head for any entity killed (except for the Ender Dragon). This includes other players. This enchantment may be added to melee weapons only. 
+
+* Level 1 - 3% chance to trigger
+* Level 2 - 6% chance to trigger
+* Level 3 - 9% chance to trigger
+* Level 4 - 12% chance to trigger
+* Level 5 - 15% chance to trigger
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Vindicator - (1/25) (4% / kill)
