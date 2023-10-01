@@ -1,12 +1,12 @@
-![](https://i.imgur.com/HaVgICS.png)
+![Haste 1 book as seen in-game](https://i.imgur.com/HaVgICS.png)
 ***
-The Haste enchantment is a Tier 2 enchantment. It has a maximum level of 3. It has a 100% chance to activate when using a tool, and the formula for effect duration is (%level% * 4.0). The effect level is based on level and the chart below. When active, the potion effect Haste will be applied to you for the duration. This makes breaking blocks significantly faster. This enchantment may be added to all tools.
+Haste is a Tier 2 enchantment. It has a maximum level of 5. When applied to a tool, using that tool grants the Haste effect for a short duration, based on the level as seen below. The level of the effect is also dependent on the level. This enchantment may be added to all tools.
 
-* Level 1 - Haste level 1, Duration 4 seconds
-* Level 2 - Haste level 1, Duration 8 seconds
-* Level 3 - Haste level 2, Duration 12 seconds
-* Level 4 - Haste level 2, Duration 16 seconds
-* Level 5 - Haste level 3, Duration 20 seconds
+* Level 1 - Applies Haste 1 for 4 seconds
+* Level 2 - Applies Haste 1 for 8 seconds
+* Level 3 - Applies Haste 2 for 12 seconds
+* Level 4 - Applies Haste 2 for 16 seconds
+* Level 5 - Applies Haste 3 for 20 seconds
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
