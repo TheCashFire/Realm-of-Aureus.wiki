@@ -1,6 +1,12 @@
-![](https://i.imgur.com/qleylz8.png)
+![Hardened 1 book in-game](https://i.imgur.com/qleylz8.png)
 ***
-The Hardened enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (%level% * 8.0)% chance to activate when damaged, and the formula for effect duration is (2.0 * %level%). The effect level is 1 at levels 1 and 2, level 2 at levels 3 and 4, and level 3 at level 5. When rolled, you will have the effect Resistance applied to you for the duration. This enchantment may be added to chestplates only.
+Hardened is a Tier 2 enchantment. It has a maximum level of 5. When applied to a piece of armor, being damaged has a chance to apply the Resistance effect to you for a short duration, dependent on the level as seen below. The level of the effect is also dependent on the level. This enchantment may be added to chestplates only.
+
+* Level 1 - 8% chance to trigger, applies Resistance 1 for 2 seconds
+* Level 2 - 16% chance to trigger, applies Resistance 1 for 4 seconds
+* Level 3 - 24% chance to trigger, applies Resistance 2 for 6 seconds
+* Level 4 - 32% chance to trigger, applies Resistance 2 for 8 seconds
+* Level 5 - 40% chance to trigger, applies Resistance 3 for 10 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Hoglin - (1/50) (2% / kill)
