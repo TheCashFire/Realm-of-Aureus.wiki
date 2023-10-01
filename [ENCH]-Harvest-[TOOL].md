@@ -1,6 +1,11 @@
-![](https://i.imgur.com/1ayo76q.png)
+![Harvest 1 book as seen in-game](https://i.imgur.com/1ayo76q.png)
 ***
-The Harvest enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (20 * %level%)% chance to activate when breaking a crop. When used on a fully grown crop, the crop will automatically be replanted and the produce will be dropped. When a non-fully-grown crop is broken, it will revert back to its first growth stage, giving no produce. Upon right-clicking a farmland block with a hoe, you will automatically plant crops from your inventory. This behavior also works when breaking the crops. This enchantment may be added to hoes only. 
+Harvest is a Tier 2 enchantment. It has a maximum level of 5. When applied to a tool, it grants a chance to instantly replant a crop destroyed, dependent on the level as seen below. Additionally, right clicking farmland while holding a tool with Harvest will automatically plant a crop from your inventory if available. This enchantment may be added to hoes only. 
+* Level 1 - 20% chance to replant crops
+* Level 2 - 40% chance to replant crops
+* Level 3 - 60% chance to replant crops
+* Level 4 - 80% chance to replant crops
+* Level 5 - 100% chance to replant crops
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Mooshroom - (1/100) (1.0% chance / kill)
