@@ -5,7 +5,7 @@ Arkaetus's Scythe is an extremely rare, Tier 6 scythe. It is one of the stronges
 
 ***
 Arkaetus's Scythe can be crafted using the following ingredients:
-* 1 Eye of Ender
+* 1 [Astral Binding Stone](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Binding-Stone-%5B!%5D)
 * 2 Echo Shards
 * 2 [Pure Netherite Ingots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Pure-Netherite-Ingot-(!))
 * 1 [Morbus](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BWEPN%5D-Morbus)
