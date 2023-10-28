@@ -4,4 +4,4 @@ A Large Feather is an ingredient used in the crafting of skyborne devices. It is
 
 ***
 This ingredient can be obtained from the following sources with the corresponding drop rate;
-* Chicken - (1/500) (0.2% / kill)
+* Chicken - (1/400) (0.25% / kill)
