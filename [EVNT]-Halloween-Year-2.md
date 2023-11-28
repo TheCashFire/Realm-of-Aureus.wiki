@@ -1,0 +1,3 @@
+Halloween Year 2 was a server-wide event lasting from October 31st, 2023 to November 4th, 2023. During this time, zombies, skeletons, and ghasts were able to drop both the [Wild Pumpkin](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Wild-Pumpkin) and the [Golden Pumpkin](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRARE%5D-Golden-Pumpkin). 
+
+The event was originally only supposed to last for one weekend, but got increased in duration due to both a bug that prevented Bedrock players from connecting for a while, and an increase in the drop chances for the event-related items.
