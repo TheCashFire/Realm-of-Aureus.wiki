@@ -1,0 +1,9 @@
+![Wild Pumpkin, as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/e3cee422-eed3-429c-966e-4f03c50a0d5e)
+***
+The Wild Pumpkin is an event-only item that could be obtained during the [Halloween Year 2](placeholder) event. When used, it would
+
+***
+This item could be obtained from the following sources:
+* Zombie - 1/25 (4%)
+* Skeleton - 1/25 (4%)
+* Ghast - 1/25 (4%)
