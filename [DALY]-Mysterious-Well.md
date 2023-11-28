@@ -1,4 +1,4 @@
-![](https://i.imgur.com/HapqBsk.png)
+![The Mysterious Well, as seen in-game](https://i.imgur.com/HapqBsk.png)
 ***
 The Mysterious Well is a location in the [Sirrus Grove](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BAREA%5D-Sirrus-Grove). Once every 16 hours, you can reach your hand into the well to get a random item from the table below.
 
