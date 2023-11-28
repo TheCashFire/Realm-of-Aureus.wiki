@@ -1,1 +1,1 @@
-e
+<meta http-equiv="refresh" content="0; URL=https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BNPCS%5D-Abaforth,-the-Tradesman" />
