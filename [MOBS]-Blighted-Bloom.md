@@ -28,6 +28,9 @@ The Blighted Bloom deals 12 damage on a hit, or 6 hearts.
             <td>1%</td>
         </tr>
         <tr>
+            <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOOL%5D-May's-Treefeller">May's Treefeller</a></td>
+            <td>0.5%</td>
+        <tr>
             <td><a href="https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BRUNE%5D-Nature-Rune">Nature Rune (1-2)</a></td>
             <td>7.5%</td>
         </tr>
@@ -53,7 +56,7 @@ The Blighted Bloom deals 12 damage on a hit, or 6 hearts.
         </tr>
         <tr>
             <td>Sugar Cane (1-2)</td>
-            <td>17.5%</td>
+            <td>17%</td>
         </tr>
         <tr>
             <td>Beetroot (1-3)</td>
