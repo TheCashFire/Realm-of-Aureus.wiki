@@ -76,5 +76,6 @@ Tags in the wiki are currently marked as follows:
 * [MISC] - Other items that do not fit into these categories
 * [SKLL] - Skills
 * [STAT] - Stats
+* [EVNT] - Events
 
 **Note from the Wikians:** Thanks for using the wiki! We're glad you make use of our resources!
