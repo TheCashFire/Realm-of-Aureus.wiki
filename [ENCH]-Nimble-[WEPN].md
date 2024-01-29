@@ -1,7 +1,11 @@
-![](https://i.imgur.com/ij526Z0.png)
+![Nimble 1 book as seen in-game](https://i.imgur.com/ij526Z0.png)
 ***
-The Nimble enchantment is a Tier 3 enchantment. It has a maximum level of 5. This enchantment has a (20 * %level%)% chance to activate when slaying a creature. This enchantment will allow you to receive a slain mobs drops straight in your inventory, if there is space. If there is no space, it will not be picked up. This enchantment may be applied to swords and axes.
-
+Nimble is a Tier 3 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to directly add the drops of any slain mobs to your inventory. If there is no space available, the items will drop as normal. This enchantment may be applied to swords and axes.
+* Level 1 - 20% chance to trigger
+* Level 2 - 40% chance to trigger
+* Level 3 - 60% chance to trigger
+* Level 4 - 80% chance to trigger
+* Level 5 - 100% chance to trigger
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Fox - (1/100) (1.0% / kill)
