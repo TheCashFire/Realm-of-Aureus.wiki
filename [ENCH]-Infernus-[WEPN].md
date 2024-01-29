@@ -1,6 +1,11 @@
-![](https://i.imgur.com/JG4kQWX.png)
+![Infernus 1 book as seen in-game](https://i.imgur.com/JG4kQWX.png)
 ***
-The Infernus enchantment is a Tier 3 enchantment. It has a maximum level of 5. When it activates, your trident will ignite when thrown. It always has a 100% chance to activate, and the higher the level, the longer the burn. The formula for the burn time (in ticks, where 20 ticks = 1 second) is (40 + %level% * 30). This enchantment may be added to tridents only. 
+Infernus is a Tier 3 enchantment. It has a maximum level of 5. When applied to a trident, it will set targets on fire for a short duration, as seen below. The formula for the burn time (in ticks, where 20 ticks = 1 second) is (40 + %level% * 30). This enchantment may be added to tridents only. 
+* Level 1 - Effect lasts for 3.5 seconds
+* Level 2 - Effect lasts for 5 seconds
+* Level 3 - Effect lasts for 6.5 seconds
+* Level 4 - Effect lasts for 8 seconds
+* Level 5 - Effect lasts for 9.5 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Strider - (1/100) (1% / kill)
