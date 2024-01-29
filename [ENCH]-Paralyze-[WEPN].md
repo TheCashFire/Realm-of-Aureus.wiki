@@ -1,6 +1,11 @@
-![](https://i.imgur.com/nyBPsPt.png)
+![Paralyze 1 book as seen in-game](https://i.imgur.com/nyBPsPt.png)
 ***
-The Paralyze enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (4.0 * %level%)% chance to activate when an enemy is hit. The effect level is always 2. The potion effect Mining Fatigue will be applied for the duration (%level% * 2.0), in seconds. When successfully rolled, Mining Fatigue will be applied to the enemy for the duration. As the effect is always level 2, you can still mine or attack, but at a significantly decreased rate for the duration. This enchantment may be added to swords and axes.
+Paralyze is a Tier 2 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to inflict Mining Fatigue 2 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to all melee weapons.
+* Level 1 - 4% chance to trigger, effect lasts for 2 second
+* Level 2 - 8% chance to trigger, effect lasts for 4 seconds
+* Level 3 - 12% chance to trigger, effect lasts for 6 seconds
+* Level 4 - 16% chance to trigger, effect lasts for 8 seconds
+* Level 5 - 20% chance to trigger, effect lasts for 10 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Ravager - (1/8) (12.5% / kill)
