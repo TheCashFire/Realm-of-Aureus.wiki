@@ -1,3 +1,5 @@
+_For the regular version, see [Grappling Hook](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Grappling-Hook)._ <br> <br>
+
 ![Graceful Grappling Hook as seen in-game](https://i.imgur.com/dodnl8I.png)
 ***
 The Graceful Grappling Hook is a utility item that allows the user to swing through the air in the indicated direction of the hook. The farther the hook, the stronger the grapple. 
