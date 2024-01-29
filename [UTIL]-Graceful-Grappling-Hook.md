@@ -6,7 +6,7 @@ The Graceful Grappling Hook is a utility item that allows the user to swing thro
 
 To craft a Graceful Grappling Hook, use the crafting placement below. The required ingredients are;
 
-![](https://i.imgur.com/VYfwoYT.png)
+![The crafting recipe for the Graceful Grappling Hook as seen in-game](https://i.imgur.com/VYfwoYT.png)
 
 * 2 [Imperial Gold Ingots](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Imperial-Gold-%5B!%5D)
 * 3 [Magic String](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BINGR%5D-Magic-String)
