@@ -1,6 +1,9 @@
-![](https://i.imgur.com/Ivjd1BY.png)
+![Jump 1 book as seen in-game](https://i.imgur.com/Ivjd1BY.png)
 ***
-The Jump enchantment is a Tier 1 enchantment. It has a maximum level of 3. It has a 100% chance to activate when an item is worn, and the formula for effect duration is (%level% * 5.0). The effect level is (%level%). When active, the potion effect Jump Boost is applied for the duration. This enchantment may be added to boots only.
+Jump is a Tier 1 enchantment. It has a maximum level of 3. When applied to boots, it gives the wearer the Jump Boost effect. The level of the effect and the duration are dependent on the level of the enchantment as seen below. This enchantment may be added to boots only.
+* Level 1 - Effect lasts for 5 seconds, effect is level 1
+* Level 2 - Effect lasts for 10 seconds, effect is level 2
+* Level 3 - Effect lasts for 15 seconds, effect is level 3
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Rabbit - (1/75) (1.33% / kill)
