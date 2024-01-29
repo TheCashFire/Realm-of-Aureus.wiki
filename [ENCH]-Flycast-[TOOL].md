@@ -1,6 +1,6 @@
 ![Flycast 1 book in-game](https://i.imgur.com/Bgnq8GS.png)
 ***
-Flycast is a Tier 5 enchantment. It has a maximum level of 5. When applied to a fishing rod, it will permanently increase the velocity of the bobber by a certain amount, dependent on the level as seen below. This enchantment may be added to fishing rods and grappling hooks.
+Flycast is a Tier 5 enchantment. It has a maximum level of 5. When applied to a fishing rod, it will permanently increase the velocity of the bobber by a certain amount, dependent on the level as seen below. This enchantment may be added to fishing rods and [grappling hooks](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BUTIL%5D-Grappling-Hook).
 * Level 1 - 145% normal velocity
 * Level 2 - 165% normal velocity
 * Level 3 - 185% normal velocity
