@@ -6,16 +6,11 @@ Defender is a Tier 1 enchantment. It has a maximum level of 5. When applied to a
 * Level 3 - 60% more damage
 * Level 4 - 80% more damage
 * Level 5 - 100% more damage
+
+This enchantment is mutually exclusive with Smite, Sharpness, Bane of Arthropods, and [Bane of Netherspawn](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Bane-of-Netherspawn-%5BWEPN%5D).
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Iron Golem - (1/33) (3.333% / kill)
-
-This enchantment conflicts with the following enchantments;
-
-* Bane of Netherspawn
-* Smite
-* Sharpness
-* Bane of Arthropods
 
 ***
 This enchantment can also be obtained from naturally generated structures and loot chests. The chance of rolling an item (book, armor, etc.) with a special enchantment is 75%. Upon successfully hitting the special table, a second set of 3 rolls uses the probabilities below to determine what tier enchantments are added. For each of the three rolls, the table rolls each tier and picks the highest one to choose an enchantment from. If a special enchantment roll does not successfully roll any of the 6 tiers, it receives no enchantment for that roll. 
