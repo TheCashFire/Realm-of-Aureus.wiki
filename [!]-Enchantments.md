@@ -1,4 +1,4 @@
-The following is a list of all unique, modified, or otherwise special enchantments available to the player. This list includes all pages marked with the [ENCH] tag. included is also the corresponding [TOOL] or [WEPN] tag that indicates the type of item the enchantment belongs to. 
+The following is a list of all unique, modified, or otherwise special enchantments available to the player. This list includes all pages marked with the [ENCH] tag. Each item also has at least one other tag such as [TOOL], [WEPN], or [ARMR] that indicates the type of item that enchantment can be put on.
 ***
 
 ### Enchantments by Alphabetical order
