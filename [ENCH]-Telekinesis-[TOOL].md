@@ -1,8 +1,14 @@
-![](https://i.imgur.com/afgfsAx.png)
+_For the equivalent enchantment for weapons, see [Nimble](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Nimble-%5BWEPN%5D)._<br><br>
+![Telekinesis 1 book as seen in-game](https://i.imgur.com/afgfsAx.png)
 ***
-The Telekinesis enchantment is a Tier 5 enchantment. It has a maximum level of 5. It has a (20 * %level%)% chance to activate upon breaking a block. When successful, the mined block will be teleported into the inventory of the player wielding the enchantment. Experience mined from ores will still drop and will not be lost. 
+Telekinesis is a Tier 5 enchantment. It has a maximum level of 5. When applied to a tool, it has a chance to directly add the drops of any mined blocks to your inventory, dependent on the level as seen below. If there is no space available, the items will not drop. Experience will always drop. This enchantment may be added to pickaxes, shovels, and axes.
+* Level 1 - 20% chance to trigger
+* Level 2 - 40% chance to trigger
+* Level 3 - 60% chance to trigger
+* Level 4 - 80% chance to trigger
+* Level 5 - 100% chance to trigger
 
-Mutually exclusive with the Wealth enchantment.
+This enchantment is mutually exclusive with [Wealth](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Wealth-%5BTOOL%5D).
 
 ***
 This Enchantment can be obtained in book form via the following sources with corresponding drop rates;
