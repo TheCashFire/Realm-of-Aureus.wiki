@@ -1,6 +1,11 @@
-![](https://i.imgur.com/Yy02oAR.png)
+![Rage 1 book as seen in-game](https://i.imgur.com/Yy02oAR.png)
 ***
-The Rage enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (5.0 * %level%)% chance to activate when an entity is hit. The effect level is always 2. The formula for the effect duration is (%level% * 2.0), in seconds. When successfully rolled, the potion effect Strength will be applied to the user for the duration. This enchantment may be added to swords and axes only.
+Rage is a Tier 3 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to apply Strength 2 to the user on a hit. This enchantment may be added to all melee weapons.
+* Level 1 - 5% chance to trigger, effect lasts for 2 second
+* Level 2 - 10% chance to trigger, effect lasts for 4 seconds
+* Level 3 - 15% chance to trigger, effect lasts for 6 seconds
+* Level 4 - 20% chance to trigger, effect lasts for 8 seconds
+* Level 5 - 25% chance to trigger, effect lasts for 10 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Zombie Piglin - (1/100) (1% / kill)
