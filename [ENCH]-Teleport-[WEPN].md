@@ -1,8 +1,11 @@
-![](https://i.imgur.com/vB8umST.png)
+![Teleport 1 book as seen in-game](https://i.imgur.com/vB8umST.png)
 ***
-The Teleport enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (20.0 * %level%)% chance to activate when an arrow is fired. When successful, an enderpearl will be shot instead of an arrow, similarly to throwing an enderpearl. This effect does consume arrows, and may be combined with the Infinity enchantment. This enchantment may be added to bows only.
-
-As arrows typically fly farther than thrown enderpearls on account of the strength of the bow. Enderpearls summoned from this enchantment can be launched farther and with more precision than normal.
+Teleport is a Tier 2 enchantment. It has a maximum level of 5. When applied to a bow, it causes any arrow fired to have a chance to launch an ender pearl instead. This effect consumes arrows as normal. This enchantment may be added to bows only.
+* Level 1 - 20% chance to trigger
+* Level 2 - 40% chance to trigger
+* Level 3 - 60% chance to trigger
+* Level 4 - 80% chance to trigger
+* Level 5 - 100% chance to trigger
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Enderman - (1/1000) (0.1% / kill)
