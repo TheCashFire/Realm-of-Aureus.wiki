@@ -1,8 +1,13 @@
-![](https://i.imgur.com/lkpMYmK.png)
+![Precise 1 book in-game](https://i.imgur.com/lkpMYmK.png)
 ***
-The Precise enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (20.0 * %level%)% chance to activate when an ore is mined. The formula for the experience modifier is ( (%level% * 0.5) + 1). When successfully rolled, the ore mined will drop an increased amount of experience points used for enchanting. This enchantment maybe added to pickaxes only.
+Precise is a Tier 2 enchantment. It has a maximum level of 5. When applied to a pickaxe, it grants a chance for certain ores to drop increased experience points, dependent on the level as seen below. This enchantment can only be added to pickaxes.
+* Level 1 - 20% chance to trigger, 1.5x experience
+* Level 2 - 40% chance to trigger, 2x experience
+* Level 3 - 60% chance to trigger, 2.5x experience
+* Level 4 - 80% chance to trigger, 3x experience
+* Level 5 - 100% chance to trigger, 3.5x experience
 
-The ores that apply to this enchantment are;
+This enchantment works on the following ores:
 * Coal Ore
 * Quartz Ore
 * Diamond Ore
