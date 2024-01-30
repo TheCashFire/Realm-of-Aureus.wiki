@@ -1,6 +1,11 @@
-![](https://i.imgur.com/aFADH7d.png)
+![Regrowth 1 book as seen in-game](https://i.imgur.com/aFADH7d.png)
 ***
-The Regrowth enchantment is a Tier 4 enchantment. It has a maximum level of 5. It will activate every 15 seconds when wearing a piece of armor with said enchantment. When it activates, the player will regenerate (%level% * 0.5) hearts of health, up to a maximum of 100 health, after which it will not heal you until you dip below 100 health again. This enchantment may be added to chestplates only.
+Regrowth is a Tier 4 enchantment. It has a maximum level of 5. When applied to a chestplate, every 15 seconds it will regenerate health, dependent on the level as seen below. This enchantment will not function if you currently have 100 health (50 hearts) or more. This enchantment may be added to chestplates only.
+* Level 1 - Heals 1/2 heart
+* Level 2 - Heals 1 heart
+* Level 3 - Heals 1 1/2 hearts
+* Level 4 - Heals 2 hearts
+* Level 5 - Heals 2 1/2 hearts
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
