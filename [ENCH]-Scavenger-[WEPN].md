@@ -1,3 +1,4 @@
+_For the equivalent enchantment for tools, see [Wealth](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Wealth-%5BTOOL%5D)._<br><br>
 ![Scavenger 1 book as seen in-game](https://i.imgur.com/Te1vGKt.png)
 ***
 Scavenger is a Tier 5 enchantment. It has a maximum level of 5. When applied to a weapon, it gives slain mobs a chance to drop extra items, dependent on the level as seen below. This enchantment may be added to all melee weapons.
