@@ -1,6 +1,14 @@
-![](https://i.imgur.com/Dj8MM7e.png)
+_For the tool enchantment that causes blocks to explode, see [Shock](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Shock-%5BTOOL%5D)._ <br>
+_For the equivalent enchantment for bows, see [Spark Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Spark-Arrows-%5BWEPN%5D)._<br><br>
+![Thunder 1 book as seen in-game](https://i.imgur.com/Dj8MM7e.png)
 ***
-The Thunder enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (3.0 * %level%)% chance to activate when attacking an enemy. When successfully rolled, lightning will strike the affected target, dealing damage and applying effects. This enchantment may be added to swords and axes.
+Thunder is a Tier 2 enchantment. It has a maximum level of 5. When applied to a weapon, it grants a chance to cause lightning to strike when hitting an entity, dependent on the level as seen below. Blocks will not be broken from the lightning strike, though the ground will be set on fire.  This enchantment may be applied to all melee weapons.
+* Level 1 - 3% chance to trigger
+* Level 2 - 6% chance to trigger
+* Level 3 - 9% chance to trigger
+* Level 4 - 12% chance to trigger
+* Level 5 - 15% chance to trigger
+
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Redstone Ore - (1/100) (1% / ore)
