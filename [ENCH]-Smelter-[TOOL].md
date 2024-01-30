@@ -1,8 +1,13 @@
-![](https://i.imgur.com/pCqbKva.png)
+![Smelter 1 book as seen in-game](https://i.imgur.com/pCqbKva.png)
 ***
-The Smelter enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a (20.0 * %level%)% chance to activate when breaking a block on the effective list. This enchantment may be added to pickaxes, shovels, and axes.
+Smelter is a Tier 1 enchantment. It has a maximum level of 5. When applied to a tool, it grants a chance to automatically smelt that item's drop, dependent on the level as seen below. This enchantment may be added to pickaxes, shovels, and axes.
+* Level 1 - 20% chance to trigger
+* Level 2 - 40% chance to trigger
+* Level 3 - 60% chance to trigger
+* Level 4 - 80% chance to trigger
+* Level 5 - 100% chance to trigger
 
-The list of affected blocks can be seen below. Each block will drop one of its associated item.
+The full list of blocks that can drop items with Smelter, and those items, is as follows:
 * Copper Ore (_Copper Ingot_)
 * Deepslate Copper Ore (_Copper Ingot_)
 * Iron Ore (_Iron Ingot_)
@@ -20,8 +25,8 @@ The list of affected blocks can be seen below. Each block will drop one of its a
 * Dark Oak Log (_Charcoal_)
 * Crimson Stem (_Charcoal_)
 * Warped Stem (_Charcoal_)
-* Clay (block) (_Bricks (block)_)
-* Netherrack (_Nether Bricks (block)_)
+* Clay (block) (_Bricks_)
+* Netherrack (_Nether Bricks_)
 * Basalt (_Smooth Basalt_)
 * Wet Sponge (_Sponge_)
 * Stone (_Stone_)
