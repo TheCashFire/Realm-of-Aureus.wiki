@@ -1,6 +1,11 @@
-![](https://i.imgur.com/gNL21JT.png)
+![Seasoned 1 book as seen in-game](https://i.imgur.com/gNL21JT.png)
 ***
-The Seasoned enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a 100% chance to boost the enchantment experience gained from a successful catch. It will boost the amount of enchantment experience gained by (%level% * 20)%, effectively doubling the enchantment experience gained upon a successful catch. This enchantment may be added to fishing rods.
+The Seasoned enchantment is a Tier 1 enchantment. It has a maximum level of 5. When applied to a fishing rod, it will increase the experience gained whenever an item is caught, determined by the level as seen below. This enchantment may be applied to fishing rods.
+* Level 1 - 20% extra experience
+* Level 2 - 40% extra experience
+* Level 3 - 60% extra experience
+* Level 4 - 80% extra experience
+* Level 5 - 100% extra experience
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
