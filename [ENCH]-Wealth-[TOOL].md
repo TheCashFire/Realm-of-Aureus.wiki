@@ -1,10 +1,16 @@
-![](https://i.imgur.com/gKYdtJN.png)
+_For the equivalent enchantment for weapons, see [Scavenger](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Scavenger-%5BWEPN%5D)._<br><br>
+![Wealth 1 book as seen in-game](https://i.imgur.com/gKYdtJN.png)
 ***
-The Wealth enchantment is a Tier 4 enchantment. It has a maximum level of 5. It has a (20.0 * %level%)% chance to activate when a block on the effective list is broken. When the enchantment activates, the item corresponding to the block broken below will be dropped. 1 of the item will be dropped unless otherwise specified. This enchantment may be added to pickaxes, shovels, and axes.
+Wealth is a Tier 4 enchantment. It has a maximum level of 5. When applied to a tool, it gives mined blocks a chance to drop extra items, dependent on the level as seen below. This enchantment may be added to pickaxes, shovels, and axes.
+* Level 1 - 20% chance to trigger
+* Level 2 - 40% chance to trigger
+* Level 3 - 60% chance to trigger
+* Level 4 - 80% chance to trigger
+* Level 5 - 100% chance to trigger
 
-Mutually exclusive with the Telekinesis enchantment.
+This enchantment is mutually exclusive with [Telekinesis](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Telekinesis-%5BTOOL%5D).
 
-The list of items and their associated drops are seen below;
+The full list of blocks that can drop items with Wealth, and those items, is as follows:
 * Dirt (_Wheat Seeds_)
 * Gravel (_Flint_)
 * Glowstone (_Glowstone Dust_)
