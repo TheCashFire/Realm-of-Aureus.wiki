@@ -1,12 +1,15 @@
-![](https://i.imgur.com/kvKWKBH.png)
+![Sonic 1 book as seen in-game](https://i.imgur.com/kvKWKBH.png)
 ***
-The Sonic enchantment is a Tier 2 enchantment. It has a maximum level of 3. It has a 100% chance to activate when wearing boots with the enchantment. The effect is based on the level and chart below. The formula for the duration is (8.0 * %level%), in seconds. When active, the potion effect Speed will be applied for the duration. This enchantment may be added to boots only.
+Sonic is a Tier 2 enchantment. It has a maximum level of 3. When applied to boots, it gives the wearer the Speed effect. The level of the effect and the duration are dependent on the level of the enchantment as seen below. This enchantment may be added to boots only.
 
-* Level 1 - Speed level 1, Duration 8 seconds
-* Level 2 - Speed level 1, Duration 16 seconds
-* Level 3 - Speed level 2, Duration 24 seconds
-* Level 4 - Speed level 2, Duration 32 seconds
-* Level 5 - Speed level 3, Duration 40 seconds
+* Level 1 - Effect lasts for 8 seconds, effect is level 1
+* Level 2 - Effect lasts for 16 seconds, effect is level 1
+* Level 3 - Effect lasts for 24 seconds, effect is level 2
+* Level 4 - Effect lasts for 32 seconds, effect is level 2
+* Level 5 - Effect lasts for 40 seconds, effect is level 3
+
+
+It has a 100% chance to activate when wearing boots with the enchantment. The effect is based on the level and chart below. The formula for the duration is (8.0 * %level%), in seconds. When active, the potion effect Speed will be applied for the duration. This enchantment may be added to boots only.
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
