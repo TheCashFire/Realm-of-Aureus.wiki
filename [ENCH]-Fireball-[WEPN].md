@@ -9,7 +9,7 @@ Fireball is a Tier 2 enchantment. It has a maximum level of 5. When applied to a
 * Level 4 - 12% chance to trigger, fireball deals 6 hearts of damage
 * Level 5 - 15% chance to trigger, fireball deals 7.5 hearts of damage
 
-This enchantment conflicts with Teleport, and cannot be used together.
+This enchantment is mutually exclusive with [Teleport](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Teleport-%5BWEPN%5D).
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Ghast - (1/40) (2.5% / kill)
