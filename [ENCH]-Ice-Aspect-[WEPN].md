@@ -1,6 +1,6 @@
 ![Ice Aspect 1 book as seen in-game](https://i.imgur.com/qCgw1kL.png)
 ***
-Ice Aspect is a Tier 2 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to inflict Slowness 1 on a target for a short duration, dependent on the level as seen below. It has a (%level% * 5.0)% chance to activate when hitting an entity, and the formula for effect duration is (%level% * 1.5). This enchantment may be added to all melee weapons.
+Ice Aspect is a Tier 2 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to inflict Slowness 1 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to all melee weapons.
 * Level 1 - 5% chance to trigger, effect lasts for 1.5 seconds
 * Level 2 - 10% chance to trigger, effect lasts for 3 seconds
 * Level 3 - 15% chance to trigger, effect lasts for 4.5 seconds
