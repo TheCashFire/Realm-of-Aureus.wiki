@@ -1,6 +1,11 @@
-![](https://i.imgur.com/f4J3XdZ.png)
+![Survivalist 1 book as seen in-game](https://i.imgur.com/f4J3XdZ.png)
 ***
-The Survivalist enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (%level% * 20)% chance to automatically cook any raw, cookable fish caught. This enchantment may be added to fishing rods.
+Survivalist is a Tier 2 enchantment. It has a maximum level of 5. When applied to a fishing rod, it grants a chance to automatically cook any raw fish caught, dependent on the level as seen below. This enchantment may be added to fishing rods.
+* Level 1 - 20% chance to trigger
+* Level 2 - 40% chance to trigger
+* Level 3 - 60% chance to trigger
+* Level 4 - 80% chance to trigger
+* Level 5 - 100% chance to trigger
 
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
