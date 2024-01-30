@@ -6,8 +6,8 @@ Fireball is a Tier 2 enchantment. It has a maximum level of 5. When applied to a
 * Level 1 - 3% chance to trigger, fireball deals 1.5 hearts of damage
 * Level 2 - 6% chance to trigger, fireball deals 3 hearts of damage
 * Level 3 - 9% chance to trigger, fireball deals 4.5 hearts of damage
-* Level 4 - 12% chance to trigger, fireball deals 6 heart of damage
-* Level 5 - 15% chance to trigger, fireball deals 7.5 heart of damage
+* Level 4 - 12% chance to trigger, fireball deals 6 hearts of damage
+* Level 5 - 15% chance to trigger, fireball deals 7.5 hearts of damage
 
 This enchantment conflicts with Teleport, and cannot be used together.
 ***
