@@ -1,6 +1,6 @@
 ![Shadow 1 book in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/d23acd45-5be4-4594-a56a-37fdfacaff0a))
 ***
-Shadow is a Tier 3 enchantment. It has a maximum level of 5. When applied to a piece of armor, being damaged has a chance to inflict Darkness on an attacker for a short duration, dependent on the level as seen below. This enchantment may be added to chestplates only.
+Shadow is a Tier 3 enchantment. It has a maximum level of 5. When applied to a piece of armor, being damaged has a chance to inflict Darkness on an attacker for a short duration, dependent on the level as seen below. This enchantment may be applied to chestplates only.
 
 * Level 1 - 2% chance to trigger, effect lasts for 4 seconds
 * Level 2 - 4% chance to trigger, effect lasts for 5 seconds
