@@ -1,6 +1,12 @@
-![](https://i.imgur.com/mljsGsl.png)
+![Venom 1 book as seen in-game](https://i.imgur.com/mljsGsl.png)
 ***
-The Venom enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a (4.0 * %level%)% chance to activate when an entity is hit. The effect level is always 2. The formula for the effect duration is (3.0 * %level%). When successfully rolled, the target entity will be afflicted with the potion effect Poison for the duration. This enchantment may be applied to swords and axes only.
+Venom is a Tier 1 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to inflict Poison 2 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to all melee weapons.
+* Level 1 - 4% chance to trigger, effect lasts for 3 seconds
+* Level 2 - 8% chance to trigger, effect lasts for 6 seconds
+* Level 3 - 12% chance to trigger, effect lasts for 9 seconds
+* Level 4 - 16% chance to trigger, effect lasts for 12 seconds
+* Level 5 - 20% chance to trigger, effect lasts for 15 seconds
+
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Cave Spider - (1/75) (1.33% / kill)
