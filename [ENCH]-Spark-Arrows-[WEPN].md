@@ -1,4 +1,5 @@
-_For the tool enchantment that causes blocks to explode, see [Shock](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Shock-%5BTOOL%5D)._ <br> <br>
+_For the tool enchantment that causes blocks to explode, see [Shock](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Shock-%5BTOOL%5D)._ <br>
+_For the equivalent enchantment for melee weapons, see [Thunder](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Thunder-%5BWEPN%5D)._<br><br>
 ![Spark Arrows 1 book as seen in-game](https://i.imgur.com/POweFYu.png)
 ***
 Spark Arrows is a Tier 2 enchantment. It has a maximum level of 5. When applied to a bow, it grants a chance for arrows to cause lightning to strike when hitting an entity, dependent on the level as seen below. Blocks will not be broken from the lightning strike, though the ground will be set on fire. This enchantment may be added to bows and crossbows.
