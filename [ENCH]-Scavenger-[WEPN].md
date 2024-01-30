@@ -1,10 +1,15 @@
-![](https://i.imgur.com/Te1vGKt.png)
+![Scavenger 1 book as seen in-game](https://i.imgur.com/Te1vGKt.png)
 ***
-The Scavenger enchantment is a Tier 5 enchantment. It has a maximum level of 5. It has a (20.0 * %level%)% chance to activate when a creature from the list below is killed. When successfully rolled, the creature will drop one of the item associated with it. This enchantment may be added to swords and axes.
+Scavenger is a Tier 5 enchantment. It has a maximum level of 5. When applied to a weapon, it gives slain mobs a chance to drop extra items, dependent on the level as seen below. This enchantment may be added to all melee weapons.
+* Level 1 - 20% chance to trigger
+* Level 2 - 40% chance to trigger
+* Level 3 - 60% chance to trigger
+* Level 4 - 80% chance to trigger
+* Level 5 - 100% chance to trigger
 
-The list of creatures and their scavenger drops is seen below;
+The full list of creatures that can drop items with Scavenger, and those items, is as follows:
 * Bee (_Honeycomb_)
-* Blaze (_Brick_ (item))
+* Blaze (_Brick_)
 * Creeper (_Gunpowder_)
 * Glow Squid (_Glowstone Dust_)
 * Elder Guardian (_Trident_)
@@ -13,7 +18,7 @@ The list of creatures and their scavenger drops is seen below;
 * Piglin Brute (_Golden Axe_)
 * Pillager (_Crossbow_)
 * Shulker (_Shulker Shell_)
-* Silverfish (_Cobblestone_ (40%)_, Raw Copper_ (25%)_, Raw Iron_ (15%)_, Raw Gold_ (10%)_, Amethyst Shard_ (4%)_, Emerald_ (3.5%)_, Diamond_ (2.5%))
+* Silverfish (_Cobblestone_ (40%), _Raw Copper_ (25%), _Raw Iron_ (15%), _Raw Gold_ (10%), _Amethyst Shard_ (4%), _Emerald_ (3.5%), _Diamond_ (2.5%))
 * Turtle (_Turtle Egg_)
 * Villager (_Emerald_)
 * Vindicator (_Iron Axe_)
