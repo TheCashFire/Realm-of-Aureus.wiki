@@ -1,6 +1,11 @@
-![](https://i.imgur.com/ax4k2ax.png)
+![Poisoned Arrows 1 book in-game](https://i.imgur.com/ax4k2ax.png)
 ***
-The Poisoned Arrows enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (%level% * 4.0)% chance to activate when a bow is fired. The effect level is always 2. The formula for the effect duration is (%level% * 3.0), in seconds. When successfully rolled, an arrow poison its target if hit. You can tell a poison arrow from another by the distinctive green slime trail it leaves. This enchantment may be added to bows and crossbows.
+Poisoned Arrows is a Tier 2 enchantment. It has a maximum level of 5. When applied to a bow, any arrow fired has a chance to inflict Nausea 2 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to bows and crossbows.
+* Level 1 - 4% chance to trigger, effect lasts for 3 seconds
+* Level 2 - 8% chance to trigger, effect lasts for 6 seconds
+* Level 3 - 12% chance to trigger, effect lasts for 9 seconds
+* Level 4 - 16% chance to trigger, effect lasts for 12 seconds
+* Level 5 - 20% chance to trigger, effect lasts for 15 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Skeleton - (1/200) (0.5% / kill)
