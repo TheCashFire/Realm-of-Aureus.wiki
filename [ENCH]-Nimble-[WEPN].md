@@ -1,3 +1,4 @@
+_For the equivalent enchantment for tools, see [Telekinesis](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Telekinesis-%5BTOOL%5D)._<br><br>
 ![Nimble 1 book as seen in-game](https://i.imgur.com/ij526Z0.png)
 ***
 Nimble is a Tier 3 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to directly add the drops of any slain mobs to your inventory. If there is no space available, the items will drop as normal. This enchantment may be added to all melee weapons.
