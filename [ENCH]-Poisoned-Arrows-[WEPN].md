@@ -1,12 +1,12 @@
 _For the equivalent enchantment for melee weapons, see [Venom](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Venom-%5BWEPN%5D)._<br><br>
 ![Poisoned Arrows 1 book in-game](https://i.imgur.com/ax4k2ax.png)
 ***
-Poisoned Arrows is a Tier 2 enchantment. It has a maximum level of 5. When applied to a bow, any arrow fired has a chance to inflict Poison 2 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to bows and crossbows.
-* Level 1 - 4% chance to trigger, effect lasts for 3 seconds
-* Level 2 - 8% chance to trigger, effect lasts for 6 seconds
-* Level 3 - 12% chance to trigger, effect lasts for 9 seconds
-* Level 4 - 16% chance to trigger, effect lasts for 12 seconds
-* Level 5 - 20% chance to trigger, effect lasts for 15 seconds
+Poisoned Arrows is a Tier 2 enchantment. It has a maximum level of 5. When applied to a bow, any arrow fired has a chance to inflict Poison on a target for a short duration, dependent on the level as seen below. The level of the effect is also determined by the level of the enchantment. This enchantment may be added to bows and crossbows.
+* Level 1 - 4% chance to trigger, effect lasts for 3 seconds, effect level 1
+* Level 2 - 8% chance to trigger, effect lasts for 6 seconds, effect level 1
+* Level 3 - 12% chance to trigger, effect lasts for 9 seconds, effect level 2
+* Level 4 - 16% chance to trigger, effect lasts for 12 seconds, effect level 2
+* Level 5 - 20% chance to trigger, effect lasts for 15 seconds, effect level 3
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Skeleton - (1/200) (0.5% / kill)
