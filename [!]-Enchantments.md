@@ -21,6 +21,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 * [[ENCH] Confusion [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Confusion-%5BWEPN%5D)
 * [[ENCH] Cure [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Cure-%5BWEPN%5D)
 * [[ENCH] Curse of Breaking [ARMR] [TOOL] [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Curse-of-Breaking-%5BARMR%5D-%5BTOOL%5D-%5BWEPN%5D)
+* [[ENCH] Curse of Death [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Curse-of-Death-%5BWEPN%5D)
 * [[ENCH] Curse of Drowning [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Curse-of-Drowning-%5BTOOL%5D)
 * [[ENCH] Curse of Fragility [ARMR] [TOOL] [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Curse-of-Fragility-%5BARMR%5D-%5BTOOL%5D-%5BWEPN%5D)
 * [[ENCH] Curse of Mediocrity [ARMR] [TOOL] [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Curse-of-Mediocrity-%5BARMR%5D-%5BTOOL%5D-%5BWEPN%5D)
@@ -62,6 +63,9 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 ### **-J-**
 * [[ENCH] Jump [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Jump-%5BARMR%5D)
 ***
+### **-L-**
+* [[ENCH] Leech [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Leech-%5BWEPN%5D)
+***
 ### **-M-**
 * [[ENCH] Mending](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Mending)
 * [[TOME][ENCH] Mysterious Tome](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BTOME%5D-Mysterious-Tome)
@@ -77,6 +81,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 ### **-R-**
 * [[ENCH] Rage [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Rage-%5BWEPN%5D)
 * [[ENCH] Regrowth [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Regrowth-%5BARMR%5D)
+* [[ENCH] Restore [ARMR] [TOOL] [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Restore-%5BARMR%5D-%5BTOOL%5D-%5BWEPN%5D)
 * [[ENCH] Rocket [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Rocket-%5BWEPN%5D)
 ***
 ### **-S-**
@@ -88,6 +93,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 * [[ENCH] Sight [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Sight-%5BARMR%5D)
 * [[ENCH] Smelter [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Smelter-%5BTOOL%5D)
 * [[ENCH] Sonic [ARMR]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Sonic-%5BARMR%5D)
+* [[ENCH] Soulbound [ARMR] [TOOL] [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Soulbound-%5BARMR%5D-%5BTOOL%5D-%5BWEPN%5D)
 * [[ENCH] Spark Arrows [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Spark-Arrows-%5BWEPN%5D)
 * [[ENCH] Survivalist [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Survivalist-%5BTOOL%5D)
 ***
@@ -102,6 +108,7 @@ The following is a list of all unique, modified, or otherwise special enchantmen
 ***
 ### **-V-**
 * [[ENCH] Vampire [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Vampire-%5BWEPN%5D)
+* [[ENCH] Vampiric Arrows [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Vampiric-Arrows-%5BWEPN%5D)
 * [[ENCH] Veinmine [TOOL]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Veinmine-%5BTOOL%5D)
 * [[ENCH] Venom [WEPN]](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Venom-%5BWEPN%5D)
 ***
