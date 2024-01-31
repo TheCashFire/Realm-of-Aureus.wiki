@@ -1,6 +1,13 @@
-![](https://i.imgur.com/nQIq2nu.png)
+_For the equivalent enchantment for melee weapons, see [Wither](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Wither-%5BWEPN%5D)._<br><br>
+![Withered Arrows 1 book as seen in-game](https://i.imgur.com/nQIq2nu.png)
 ***
-The Withered Arrows enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (%level% * 3.0)% chance to activate when a bow is fired. The effect level is always 2. The formula for the effect duration is (2.0 * %level%), in seconds. When an entity is hit, the effect Wither will be applied for the duration. You can tell a withered arrow from another by the distinctive purple magic trail it leaves. This enchantment may be added to bows and crossbows only.
+Withered Arrows is a Tier 3 enchantment. It has a maximum level of 5.When applied to a bow, any arrow fired has a chance to inflict Wither 2 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to bows and crossbows.
+* Level 1 - 3% chance to trigger, effect lasts for 2 seconds
+* Level 2 - 6% chance to trigger, effect lasts for 4 seconds
+* Level 3 - 9% chance to trigger, effect lasts for 6 seconds
+* Level 4 - 12% chance to trigger, effect lasts for 8 seconds
+* Level 5 - 15% chance to trigger, effect lasts for 10 seconds
+
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Wither - (1/8) (12.5% / kill)
