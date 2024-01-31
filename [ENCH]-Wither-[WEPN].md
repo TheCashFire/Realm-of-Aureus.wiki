@@ -2,11 +2,11 @@ _For the equivalent enchantment for bows, see [Withered Arrows](https://github.c
 ![Wither 1 book as seen in-game](https://i.imgur.com/Xw61wXO.png)
 ***
 Wither is a Tier 2 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to inflict Wither 2 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to all melee weapons.
-Level 1 - 4% chance to trigger, effect lasts for 3 seconds
-Level 2 - 8% chance to trigger, effect lasts for 6 seconds
-Level 3 - 12% chance to trigger, effect lasts for 9 seconds
-Level 4 - 16% chance to trigger, effect lasts for 12 seconds
-Level 5 - 20% chance to trigger, effect lasts for 15 seconds
+* Level 1 - 4% chance to trigger, effect lasts for 3 seconds
+* Level 2 - 8% chance to trigger, effect lasts for 6 seconds
+* Level 3 - 12% chance to trigger, effect lasts for 9 seconds
+* Level 4 - 16% chance to trigger, effect lasts for 12 seconds
+* Level 5 - 20% chance to trigger, effect lasts for 15 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Wither Skeleton - (1/75) (1.33% / kill)
