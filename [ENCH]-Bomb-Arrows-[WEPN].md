@@ -10,4 +10,4 @@ Bomb Arrows is a Tier 3 enchantment. It has a maximum level of 5. When applied t
 * Level 5 - 15% chance to trigger, 2.5 second fuse
 
 ***
-This enchantment can not currently be obtained.
+This enchantment can not currently be obtained through normal means.
