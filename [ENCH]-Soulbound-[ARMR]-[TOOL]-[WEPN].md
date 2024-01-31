@@ -4,4 +4,4 @@ Soulbound is a Tier 6 enchantment. It has a maximum level of 1. When applied to 
 
 This enchantment is mutually exclusive with Curse of Vanishing.
 ***
-This enchantment can not currently be obtained through normal means.
+This enchantment can only be obtained by spending Mysterium Orbs.
