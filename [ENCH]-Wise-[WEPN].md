@@ -1,16 +1,14 @@
-![](https://i.imgur.com/i74RSPS.png)
+![Wise 1 book as seen in-game](https://i.imgur.com/i74RSPS.png)
 ***
-The Wise enchantment is a Tier 1 enchantment. It has a maximum level of 5. It has a 100% chance to activate per kill. When an entity (see list below) is killed by a weapon with this enchantment, it will drop an increased amount of experience based on the enchantment level. The level is as follows;
+Wise is a Tier 1 enchantment. It has a maximum level of 5. When applied to a weapon, it grants a chance for certain slain mobs to drop increased experience points, dependent on the level as seen below. This only applies to creatures that drop experience orbs instead of bottles. This enchantment may be added to all melee weapons.
 
-* At level 1, experience is multiplied by 1.1x.
-* At level 2, experience is multiplied by 1.2x.
-* At level 3, experience is multiplied by 1.3x.
-* At level 4, experience is multiplied by 1.4x.
-* At level 5, experience is multiplied by 1.5x.
+* Level 1 - 1.1x experience
+* Level 2 - 1.2x experience
+* Level 3 - 1.3x experience
+* Level 4 - 1.4x experience
+* Level 5 - 1.5x experience
 
-This enchantment may be added to all melee weapons.
-
-This enchantment only applies to creatures that drop experience orb entities, not experience bottles. This includes the following creatures;
+The full list of creatures that are affected by this enchantment is as follows:
 * Enderman
 * Guardian
 * Blaze
