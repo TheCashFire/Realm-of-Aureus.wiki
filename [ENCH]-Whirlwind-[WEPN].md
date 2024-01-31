@@ -1,6 +1,12 @@
-![](https://i.imgur.com/K4OCsWO.png)
+![Whirlwind 1 book as seen in-game](https://i.imgur.com/K4OCsWO.png)
 ***
-The Whirlwind enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (3.0 * %level%)% chance to activate when an enemy is hit. When successfully rolled, your enemy target will take two hits from your weapon instead of one. This enchantment may be added to melee weapons only.
+Whirlwind is a Tier 3 enchantment. It has a maximum level of 5. When applied to a weapon, hitting an enemy has chance to deal damage twice, dependent on the level as seen below. This enchantment may be added to all melee weapons.
+* Level 1 - 3% chance to trigger
+* Level 2 - 6% chance to trigger
+* Level 3 - 9% chance to trigger
+* Level 4 - 12% chance to trigger
+* Level 5 - 15% chance to trigger
+
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Villager - (1/25) (4% / kill)
