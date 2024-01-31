@@ -1,4 +1,4 @@
-_For the bow enchantment that absorbs health on a hit, see [Vampiric Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Spark-Arrows-%5BWEPN%5D)._ <br>
+_For the bow enchantment that absorbs health on a hit, see [Vampiric Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Vampiric-Arrows-%5BWEPN%5D)._ <br>
 _For the melee weapon enchantment that absorbs health on a hit, see [Vampire](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Vampire-%5BWEPN%5D)._ <br><br>
 ![Leech](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/b4f5aef2-ceab-4ff0-8f68-7989682db015)
 ***
