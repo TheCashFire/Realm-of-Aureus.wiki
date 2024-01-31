@@ -1,3 +1,4 @@
+_For the equivalent enchantment for melee weapons, see [Venom](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Venom-%5BWEPN%5D)._<br><br>
 ![Poisoned Arrows 1 book in-game](https://i.imgur.com/ax4k2ax.png)
 ***
 Poisoned Arrows is a Tier 2 enchantment. It has a maximum level of 5. When applied to a bow, any arrow fired has a chance to inflict Nausea 2 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to bows and crossbows.
