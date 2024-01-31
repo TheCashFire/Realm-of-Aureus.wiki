@@ -1,6 +1,12 @@
-![](https://i.imgur.com/Xw61wXO.png)
+_For the equivalent enchantment for bows, see [Withered Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Withered-Arrows-%5BWEPN%5D)._<br><br>
+![Wither 1 book as seen in-game](https://i.imgur.com/Xw61wXO.png)
 ***
-The Wither enchantment is a Tier 2 enchantment. It has a maximum level of 5. It has a (4.0 * %level%)% chance to activate when hitting an entity. The effect level will always be 2. The formula for the effect duration is (3.0 * %level%), in seconds. When successfully rolled, the entity hit will be afflicted with the effect Wither for the duration. The enchantment may be added to swords and axes.
+Wither is a Tier 2 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to inflict Wither 2 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to all melee weapons.
+Level 1 - 4% chance to trigger, effect lasts for 3 seconds
+Level 2 - 8% chance to trigger, effect lasts for 6 seconds
+Level 3 - 12% chance to trigger, effect lasts for 9 seconds
+Level 4 - 16% chance to trigger, effect lasts for 12 seconds
+Level 5 - 20% chance to trigger, effect lasts for 15 seconds
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Wither Skeleton - (1/75) (1.33% / kill)
