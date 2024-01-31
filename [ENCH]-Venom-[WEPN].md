@@ -1,3 +1,4 @@
+_For the equivalent enchantment for bows, see [Poisoned Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Poisoned-Arrows-%5BWEPN%5D)._<br><br>
 ![Venom 1 book as seen in-game](https://i.imgur.com/mljsGsl.png)
 ***
 Venom is a Tier 1 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to inflict Poison 2 on a target for a short duration, dependent on the level as seen below. This enchantment may be added to all melee weapons.
