@@ -1,4 +1,4 @@
-_For the weapon enchantment that steals experience, see [Leech]()._ <br>
+_For the weapon enchantment that steals experience, see [Leech](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Leech-%5BWEPN%5D)._ <br>
 _For the equivalent enchantment for melee weapons, see [Vampire](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Vampire-%5BWEPN%5D)._<br><br>
 ![Vampiric Arrows 1 book as seen in-game](https://github.com/TheCashFire/Realm-of-Aureus/assets/142370928/f214ef85-913d-47a1-9947-cd748c7e0b2b)
 ***
