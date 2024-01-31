@@ -1,6 +1,11 @@
-![](https://i.imgur.com/TzQz907.png)
+![Vampire 1 book as seen in-game](https://i.imgur.com/TzQz907.png)
 ***
-The Vampire enchantment is a Tier 3 enchantment. It has a maximum level of 5. It has a (5.0 * %level%)% chance to activate when hitting an entity. The healing modifier is equal to (%damage% * 0.2), where the damage is in hearts. When successfully be rolled, the wielder will be healed for the damage done to the enemy multiplied by the healing modifier. This enchantment may be added to swords and axes only.
+Vampire is a Tier 3 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to heal the wielder when hitting an entity, dependent on the level as seen below. The amount healed is directly based on how much damage is dealt. This enchantment may be added to all melee weapons.
+* Level 1 - 5% chance to trigger, 0.2 health healed per heart of damage
+* Level 2 - 10% chance to trigger, 0.4 health healed per heart of damage
+* Level 3 - 15% chance to trigger, 0.6 health healed per heart of damage
+* Level 4 - 20% chance to trigger, 0.8 health healed per heart of damage
+* Level 5 - 25% chance to trigger, 1 health healed per heart of damage
 ***
 This enchantment can be obtained in book form from the following sources with the corresponding drop rate;
 * Bat - (1/80) (1.25% / kill)
