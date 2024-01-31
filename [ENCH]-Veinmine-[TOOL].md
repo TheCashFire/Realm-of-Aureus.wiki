@@ -1,8 +1,13 @@
-![](https://i.imgur.com/Q4j13al.png)
+![Veinmine 1 book as seen in-game](https://i.imgur.com/Q4j13al.png)
 ***
-The Veinmine enchantment is a Tier 4 enchantment. It has a maximum level of 5. It has a 100% chance to activate, meaning it is permanently active. This enchantment will mine all blocks connected to an ore vein up to the block limit at that level. The limit for blocks mined in one swing is '3 + 2 * %level%' blocks for each level, meaning that 13 ores can be mined per swing at max level. This enchantment may be added to pickaxes only.
+Veinmine is a Tier 4 enchantment. It has a maximum level of 5. When applied to a pickaxe, mining an ore block will destroy additional connected blocks of the same type, depending on the level as seen below. This enchantment can only be added to pickaxes.
+* Level 1 - 5 blocks max
+* Level 2 - 7 blocks max
+* Level 3 - 9 blocks max
+* Level 4 - 11 blocks max
+* Level 5 - 13 blocks max
 
-The list of blocks affected by this enchantment are listed below;
+The full list of blocks this enchantment can destroy is as follows:
 * Coal Ore
 * Gold Ore
 * Iron Ore
