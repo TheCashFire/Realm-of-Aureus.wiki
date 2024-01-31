@@ -1,3 +1,6 @@
+_For the weapon enchantment that steals experience, see [Leech](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Leech-%5BWEPN%5D)._ <br>
+_For the equivalent enchantment for bows, see [Vampiric Arrows](https://github.com/TheCashFire/Realm-of-Aureus/wiki/%5BENCH%5D-Vampiric-Arrows-%5BWEPN%5D)._<br><br>
+
 ![Vampire 1 book as seen in-game](https://i.imgur.com/TzQz907.png)
 ***
 Vampire is a Tier 3 enchantment. It has a maximum level of 5. When applied to a weapon, it has a chance to heal the wielder when hitting an entity, dependent on the level as seen below. The amount healed is directly based on how much damage is dealt. This enchantment may be added to all melee weapons.
